@@ -15,7 +15,7 @@
 ;; Terms that SUMO already defines (Concrete, Cement, Brick, Lumber, Timber,
 ;; Wood, Veneer, Glue, Steel, Glass, Paint, Stone, ...) are reused, not
 ;; redefined.  This file depends on Merge.kif, Mid-level-ontology.kif,
-;; Economy.kif and Transportation.kif.
+;; Economy.kif, Transportation.kif and Weather.kif (for PressureMeasure).
 ;;
 ;; Access to and use of these products is governed by the GNU General Public
 ;; License <http://www.gnu.org/copyleft/gpl.html>.  By using these products,
@@ -37,6 +37,8 @@
 ;; Measurement conventions used in this file:
 ;;   (width ?O (MeasureFn ?N Inch))      the widest side-to-side span of ?O
 ;;   (thickness ?O (MeasureFn ?N Inch))  the smallest dimension of ?O
+;;   (age ?K (MeasureFn ?N DayDuration)) ?K Concrete: time since its curing
+;;                                       began
 ;;
 ;; Written with the help of a Frontier model LLM.
 ;; ===========================================================================
@@ -355,3 +357,395 @@ framed &%Walls. [from Wikipedia]")
         (instance ?W Wall)
         (result ?C ?W)
         (part ?B ?W)))))
+
+;; ---------------------------------------------------------------------------
+;; Pressure and strength
+;; ---------------------------------------------------------------------------
+
+(instance PoundForcePerSquareInch CompositeUnitOfMeasure)
+(documentation PoundForcePerSquareInch EnglishWrittenLanguage "A unit of
+pressure or stress, used mainly in the United States: the pressure of a
+force of one pound-force on an area of one square &%Inch.  One
+&%PoundForcePerSquareInch is 6894.757 &%Pascals (about 6.895 kilopascals).
+Symbol: psi. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage PoundForcePerSquareInch "pound per square inch")
+(termFormat EnglishWrittenLanguage PoundForcePerSquareInch "pound-force per square inch")
+(termFormat EnglishWrittenLanguage PoundForcePerSquareInch "psi")
+
+(equal
+  (MeasureFn ?NUMBER PoundForcePerSquareInch)
+  (MeasureFn
+    (MultiplicationFn ?NUMBER 6894.757) Pascal))
+
+(instance compressiveStrength BinaryPredicate)
+(instance compressiveStrength SingleValuedRelation)
+(domain compressiveStrength 1 Object)
+(domain compressiveStrength 2 PressureMeasure)
+(documentation compressiveStrength EnglishWrittenLanguage
+"(&%compressiveStrength ?O ?P) means that ?P, a &%PressureMeasure, is the
+greatest compressive stress the &%Object ?O can bear without failing.  See
+&%concreteGradeStrength for the strength of &%Concrete at a given age.")
+(termFormat EnglishWrittenLanguage compressiveStrength "compressive strength")
+(format EnglishWrittenLanguage compressiveStrength "the compressive strength of %1 is %n %2")
+
+(=>
+  (and
+    (compressiveStrength ?O ?P1)
+    (compressiveStrength ?O ?P2))
+  (equal ?P1 ?P2))
+
+(instance concreteGradeStrength BinaryPredicate)
+(domain concreteGradeStrength 1 Concrete)
+(domain concreteGradeStrength 2 PressureMeasure)
+(documentation concreteGradeStrength EnglishWrittenLanguage
+"(&%concreteGradeStrength ?K ?P) means that ?P is the &%compressiveStrength
+the &%Concrete ?K has 28 days after its &%ConcreteCuring begins, the value
+by which grades of &%Concrete are named.  Its &%age is counted from the
+beginning of that curing, so ?K has &%compressiveStrength ?P whenever its
+&%age is 28 days. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage concreteGradeStrength "28-day strength")
+(termFormat EnglishWrittenLanguage concreteGradeStrength "grade strength")
+(format EnglishWrittenLanguage concreteGradeStrength "the grade strength of %1 is %n %2")
+(relatedInternalConcept concreteGradeStrength compressiveStrength)
+
+(=>
+  (concreteGradeStrength ?K ?P)
+  (exists (?C ?I ?D)
+    (and
+      (instance ?C ConcreteCuring)
+      (patient ?C ?K)
+      (instance ?I TimeInterval)
+      (equal
+        (BeginFn ?I)
+        (BeginFn
+          (WhenFn ?C)))
+      (instance ?D TimeDuration)
+      (equal ?D
+        (MeasureFn 28 DayDuration))
+      (duration ?I ?D)
+      (holdsDuring
+        (EndFn ?I)
+        (compressiveStrength ?K ?P)))))
+
+(=>
+  (and
+    (concreteGradeStrength ?K ?P)
+    (instance ?D TimeDuration)
+    (equal ?D
+      (MeasureFn 28 DayDuration))
+    (age ?K ?D))
+  (compressiveStrength ?K ?P))
+
+;; ---------------------------------------------------------------------------
+;; Concrete
+;; ---------------------------------------------------------------------------
+
+(subclass ConcreteCuring ChemicalProcess)
+(documentation ConcreteCuring EnglishWrittenLanguage "The &%ChemicalProcess
+in which freshly placed &%Concrete hardens.  The &%Concrete is &%Fluid when
+the process begins and &%Solid when it ends, and it was poured
+(&%Pouring) no later than the process began. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ConcreteCuring "concrete curing")
+(termFormat EnglishWrittenLanguage ConcreteCuring "curing")
+
+(=>
+  (instance ?C ConcreteCuring)
+  (exists (?K)
+    (and
+      (instance ?K Concrete)
+      (patient ?C ?K))))
+
+(=>
+  (and
+    (instance ?C ConcreteCuring)
+    (patient ?C ?K)
+    (instance ?K Concrete))
+  (and
+    (holdsDuring
+      (BeginFn
+        (WhenFn ?C))
+      (attribute ?K Fluid))
+    (holdsDuring
+      (EndFn
+        (WhenFn ?C))
+      (attribute ?K Solid))))
+
+(=>
+  (and
+    (instance ?C ConcreteCuring)
+    (patient ?C ?K)
+    (instance ?K Concrete))
+  (exists (?P)
+    (and
+      (instance ?P Pouring)
+      (patient ?P ?K)
+      (beforeOrEqual
+        (BeginFn
+          (WhenFn ?P))
+        (BeginFn
+          (WhenFn ?C))))))
+
+(subclass Rebar BuildingMaterial)
+(documentation Rebar EnglishWrittenLanguage "A long, thin bar (&%LongAndThin),
+usually of &%Steel, whose purpose is to be a part of &%ReinforcedConcrete;
+the name is short for reinforcing bar.  A &%Rebar made of &%Steel can rust
+(&%Rusting). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Rebar "rebar")
+(termFormat EnglishWrittenLanguage Rebar "reinforcing bar")
+(termFormat EnglishWrittenLanguage Rebar "reinforcement bar")
+
+(=>
+  (instance ?R Rebar)
+  (attribute ?R LongAndThin))
+
+(=>
+  (instance ?R Rebar)
+  (modalAttribute
+    (material Steel ?R) Likely))
+
+(=>
+  (instance ?R Rebar)
+  (hasPurpose ?R
+    (exists (?K)
+      (and
+        (instance ?K ReinforcedConcrete)
+        (part ?R ?K)))))
+
+(=>
+  (and
+    (instance ?R Rebar)
+    (material Steel ?R))
+  (modalAttribute
+    (exists (?C)
+      (and
+        (instance ?C Rusting)
+        (patient ?C ?R))) Possibility))
+
+(subclass ReinforcedConcrete Concrete)
+(documentation ReinforcedConcrete EnglishWrittenLanguage "&%Concrete with a
+reinforcement embedded in it that is not itself &%Concrete; the
+reinforcement is usually &%Rebar.  It is also called ferroconcrete.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage ReinforcedConcrete "reinforced concrete")
+(termFormat EnglishWrittenLanguage ReinforcedConcrete "ferroconcrete")
+
+(=>
+  (instance ?K ReinforcedConcrete)
+  (exists (?R)
+    (and
+      (part ?R ?K)
+      (not
+        (instance ?R Concrete)))))
+
+(=>
+  (instance ?K ReinforcedConcrete)
+  (modalAttribute
+    (exists (?R)
+      (and
+        (instance ?R Rebar)
+        (part ?R ?K))) Likely))
+
+(subclass PrecastConcrete Concrete)
+(documentation PrecastConcrete EnglishWrittenLanguage "&%Concrete that is
+cast and cured (&%ConcreteCuring) away from the construction site, then
+moved there (&%Transportation) and put in place in &%Constructing.  Its
+curing ends before it is moved, and it is moved before it is built into the
+structure.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage PrecastConcrete "precast concrete")
+
+(=>
+  (instance ?K PrecastConcrete)
+  (exists (?C ?T ?B)
+    (and
+      (instance ?C ConcreteCuring)
+      (patient ?C ?K)
+      (instance ?T Transportation)
+      (patient ?T ?K)
+      (instance ?B Constructing)
+      (resource ?B ?K)
+      (earlier
+        (WhenFn ?C)
+        (WhenFn ?T))
+      (earlier
+        (WhenFn ?T)
+        (WhenFn ?B))
+      (earlier
+        (WhenFn ?C)
+        (WhenFn ?B)))))
+
+;; ---------------------------------------------------------------------------
+;; Masonry
+;; ---------------------------------------------------------------------------
+
+(subclass ConcreteBlock BoardOrBlock)
+(subclass ConcreteBlock BuildingMaterial)
+(documentation ConcreteBlock EnglishWrittenLanguage "A block made of
+&%Concrete, which people use to build &%Walls.  It may have hollow cores (&%Hollow).  It is also called a cinder
+block, a breeze block or a concrete masonry unit (CMU).  It differs from a
+&%Brick, which is made of fired &%Clay. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ConcreteBlock "concrete block")
+(termFormat EnglishWrittenLanguage ConcreteBlock "cinder block")
+(termFormat EnglishWrittenLanguage ConcreteBlock "breeze block")
+(termFormat EnglishWrittenLanguage ConcreteBlock "concrete masonry unit")
+(termFormat EnglishWrittenLanguage ConcreteBlock "CMU")
+(disjoint ConcreteBlock Brick)
+
+(=>
+  (instance ?B ConcreteBlock)
+  (and
+    (material Concrete ?B)
+    (modalAttribute
+      (exists (?H)
+        (and
+          (instance ?H Hollow)
+          (hole ?H ?B))) Possibility)))
+
+(=>
+  (instance ?B ConcreteBlock)
+  (hasPurpose ?B
+    (exists (?C ?H ?W)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?B)
+        (instance ?W Wall)
+        (result ?C ?W)
+        (part ?B ?W)))))
+
+(subclass MasonryMortar Mixture)
+(subclass MasonryMortar BuildingMaterial)
+(documentation MasonryMortar EnglishWrittenLanguage "A workable paste that
+hardens, used to join the building blocks of a &%Wall (&%Bricks,
+&%ConcreteBlocks or pieces of &%Stone) and fill the gaps between them.  It
+is &%Fluid at first and later &%Solid.  It is usually made with &%Sand and
+&%Cement.  It is not a &%Mortar, which in SUMO is a weapon.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage MasonryMortar "mortar")
+(termFormat EnglishWrittenLanguage MasonryMortar "masonry mortar")
+(termFormat EnglishWrittenLanguage MasonryMortar "cement mortar")
+(disjoint MasonryMortar Mortar)
+
+(=>
+  (instance ?M MasonryMortar)
+  (exists (?T1 ?T2)
+    (and
+      (earlier ?T1 ?T2)
+      (holdsDuring ?T1
+        (attribute ?M Fluid))
+      (holdsDuring ?T2
+        (attribute ?M Solid)))))
+
+(=>
+  (instance ?M MasonryMortar)
+  (and
+    (modalAttribute
+      (ingredient Sand ?M) Likely)
+    (modalAttribute
+      (ingredient Cement ?M) Likely)))
+
+(=>
+  (instance ?M MasonryMortar)
+  (hasPurpose ?M
+    (exists (?W ?B1 ?B2)
+      (and
+        (instance ?W Wall)
+        (part ?B1 ?W)
+        (part ?B2 ?W)
+        (not
+          (equal ?B1 ?B2))
+        (or
+          (instance ?B1 Brick)
+          (instance ?B1 ConcreteBlock)
+          (instance ?B1 Stone))
+        (or
+          (instance ?B2 Brick)
+          (instance ?B2 ConcreteBlock)
+          (instance ?B2 Stone))
+        (part ?M ?W)
+        (connects ?M ?B1 ?B2)))))
+
+;; ---------------------------------------------------------------------------
+;; Decay and preservation of wood
+;; ---------------------------------------------------------------------------
+
+(subclass WoodDecay ChemicalDecomposition)
+(documentation WoodDecay EnglishWrittenLanguage "The process in which a
+&%Fungus digests an &%Object made of &%Wood, or a &%WoodProduct, so that it
+rots.  The wood is
+&%Wet while it decays.  &%Lumber that is &%Wet can decay.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage WoodDecay "wood decay")
+(termFormat EnglishWrittenLanguage WoodDecay "rot")
+(termFormat EnglishWrittenLanguage WoodDecay "wood rot")
+
+(=>
+  (instance ?D WoodDecay)
+  (exists (?W ?F)
+    (and
+      (patient ?D ?W)
+      (or
+        (material Wood ?W)
+        (instance ?W WoodProduct))
+      (instance ?F Fungus)
+      (agent ?D ?F))))
+
+(=>
+  (and
+    (instance ?D WoodDecay)
+    (patient ?D ?W)
+    (or
+      (material Wood ?W)
+      (instance ?W WoodProduct)))
+  (holdsDuring
+    (WhenFn ?D)
+    (attribute ?W Wet)))
+
+(=>
+  (and
+    (instance ?L Lumber)
+    (attribute ?L Wet))
+  (modalAttribute
+    (exists (?D)
+      (and
+        (instance ?D WoodDecay)
+        (patient ?D ?L))) Possibility))
+
+(subclass WoodPreserving Protecting)
+(documentation WoodPreserving EnglishWrittenLanguage "&%Protecting an
+&%Object made of &%Wood, or a &%WoodProduct, whose purpose is that the wood not undergo
+&%WoodDecay.  It is also called timber treatment or
+pressure treatment. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage WoodPreserving "wood preservation")
+(termFormat EnglishWrittenLanguage WoodPreserving "timber treatment")
+(termFormat EnglishWrittenLanguage WoodPreserving "pressure treatment")
+
+(=>
+  (instance ?P WoodPreserving)
+  (exists (?W)
+    (and
+      (patient ?P ?W)
+      (or
+        (material Wood ?W)
+        (instance ?W WoodProduct))
+      (hasPurpose ?P
+        (not
+          (exists (?D)
+            (and
+              (instance ?D WoodDecay)
+              (patient ?D ?W))))))))
+
+(subclass TreatedLumber Lumber)
+(documentation TreatedLumber EnglishWrittenLanguage "&%Lumber that has
+undergone &%WoodPreserving, so that it resists &%WoodDecay; it is also
+called pressure-treated lumber. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage TreatedLumber "treated lumber")
+(termFormat EnglishWrittenLanguage TreatedLumber "pressure-treated lumber")
+
+(=>
+  (instance ?L TreatedLumber)
+  (exists (?P)
+    (and
+      (instance ?P WoodPreserving)
+      (patient ?P ?L))))

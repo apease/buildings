@@ -1,5 +1,14 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 18:56:09.670069928 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 18:56:09.875058960 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 19:52:35.089679839 -0800
+@@ -16461,7 +16461,7 @@
+ 03031422 06 n 03 cigar_lighter 0 cigarette_lighter 0 pocket_lighter 0 001 @ 03666591 n 0000 | a lighter for cigars or cigarettes &%Device+
+ 03031553 06 n 02 cimetidine 0 Tagamet 0 003 @ 03522239 n 0000 @ 14778019 n 0000 ;u 06845599 n 0201 | a drug (trade name Tagamet) used to treat peptic ulcers by decreasing the secretion of stomach acid &%Antacid+
+ 03031756 06 n 02 cinch 0 girth 0 004 @ 04295081 n 0000 #p 03494706 n 0000 + 01302982 v 0202 + 01302982 v 0101 | stable gear consisting of a band around a horse's belly that holds the saddle in place &%Device+
+-03031957 06 n 03 cinder_block 0 clinker_block 0 breeze_block 0 001 @ 02914813 n 0000 | a light concrete building block made with cinder aggregate; "cinder blocks are called breeze blocks in Britain" &%Artifact+
++03031957 06 n 03 cinder_block 0 clinker_block 0 breeze_block 0 001 @ 02914813 n 0000 | a light concrete building block made with cinder aggregate; "cinder blocks are called breeze blocks in Britain" &%ConcreteBlock+
+ 03032158 06 n 01 cinder_track 0 001 @ 04037625 n 0000 | a racetrack paved with fine cinders &%RunningTrack+
+ 03032252 06 n 05 cinema 0 movie_theater 0 movie_theatre 0 movie_house 0 picture_palace 0 004 @ 04417809 n 0000 ~ 02842219 n 0000 ~ 03362293 n 0000 ~ 03798982 n 0000 | a theater where films are shown &%Cinema=
+ 03032453 06 n 01 cinquefoil 0 001 @ 02973558 n 0000 | an ornamental carving consisting of five arcs arranged in a circle &%ArtWork+
 @@ -18178,7 +18178,7 @@
  03330947 06 n 02 fetter 0 hobble 0 003 @ 04181228 n 0000 + 01289633 v 0202 + 01288052 v 0101 | a shackle for the ankles or feet &%Device+
  03331077 06 n 02 fez 0 tarboosh 0 001 @ 02954340 n 0000 | a felt cap (usually red) for a man; shaped like a flat-topped cone with a tassel that hangs from the crown &%Hat+
@@ -27,6 +36,15 @@
  04503836 06 n 04 two-handed_saw 0 whipsaw 0 two-man_saw 0 lumberman's_saw 0 003 @ 04140064 n 0000 + 01559767 v 0201 ~ 03951800 n 0000 | a saw with handles at both ends; intended for use by two people &%Saw+
  04504038 06 n 01 two-man_tent 0 001 @ 04411264 n 0000 | a tent designed for occupancy by two persons &%Tent+
  04504141 06 n 03 two-piece 2 two-piece_suit 0 lounge_suit 0 001 @ 02925519 n 0000 | a business suit consisting of a matching jacket and skirt or trousers &%ClothingSuit+
+@@ -73478,7 +73478,7 @@
+ 13711060 23 n 04 standard_atmosphere 0 atmosphere 0 atm 0 standard_pressure 0 002 @ 13607985 n 0000 ~ 13780339 n 0000 | a unit of pressure: the pressure that will support a column of mercury 760 mm high at sea level and 0 degrees centigrade &%UnitOfMeasure@
+ 13711303 23 n 02 pascal 0 Pa 0 001 @ 13607985 n 0000 | a unit of pressure equal to one newton per square meter &%Pascal=
+ 13711416 23 n 03 torr 0 millimeter_of_mercury 0 mm_Hg 0 001 @ 13607985 n 0000 | a unit of pressure equal to 0.001316 atmosphere; named after Torricelli &%UnitOfMeasure@
+-13711570 23 n 02 pounds_per_square_inch 0 psi 0 001 @ 13607985 n 0000 | a unit of pressure &%UnitOfMeasure@
++13711570 23 n 02 pounds_per_square_inch 0 psi 0 001 @ 13607985 n 0000 | a unit of pressure &%PoundForcePerSquareInch=
+ 13711663 23 n 01 millibar 0 002 @ 13607985 n 0000 #p 13711855 n 0000 | a unit of atmospheric pressure equal to one thousandth of a bar; "atmospheric pressure at sea level is 1013 millibars" &%UnitOfMeasure@
+ 13711855 23 n 01 bar 0 004 @ 13607985 n 0000 ;c 06118563 n 0000 %p 13711663 n 0000 %p 13712120 n 0000 | (meteorology) a unit of pressure equal to a million dynes per square centimeter; "unfortunately some writers have used bar for one dyne per square centimeter" &%UnitOfMeasure@
+ 13712120 23 n 03 barye 0 bar_absolute 0 microbar 0 002 @ 13607985 n 0000 #p 13711855 n 0000 | the absolute unit of pressure equal to one dyne per square centimeter &%UnitOfMeasure@
 @@ -79312,7 +79312,7 @@
  14786110 27 n 01 buffer_solution 0 004 @ 14589223 n 0000 %s 14785941 n 0000 ~ 14786257 n 0000 ~ 14786361 n 0000 | a solution containing a buffer &%Solution+
  14786257 27 n 01 starting_buffer 0 001 @ 14786110 n 0000 | buffer solution at the start of a reaction &%Solution+
@@ -36,3 +54,21 @@
  14786943 27 n 01 lagging 0 002 @ 14920844 n 0000 + 01339050 v 0101 | used to wrap around pipes or boilers or laid in attics to prevent loss of heat &%Device+
  14787093 27 n 02 butylene 0 butene 0 003 @ 14877585 n 0000 ~ 14787270 n 0000 ~ 14787386 n 0000 | any of three isomeric hydrocarbons C4H8; all used in making synthetic rubbers &%CompoundSubstance+
  14787270 27 n 01 isobutylene 0 002 @ 14787093 n 0000 #s 15008025 n 0000 | used also in making gasoline components &%CompoundSubstance+
+@@ -79417,7 +79417,7 @@
+ 14804175 27 n 01 cement 0 007 @ 14786479 n 0000 #s 14820180 n 0000 #s 14955889 n 0000 + 02686439 a 0101 + 01366926 v 0101 + 01366653 v 0101 ~ 14804958 n 0000 | a building material that is a powder made of a mixture of calcined limestone and clay; used with water and sand or gravel to make concrete and mortar &%Cement=
+ 14804487 27 n 01 cement 3 001 @ 14820180 n 0000 | concrete pavement is sometimes referred to as cement; "they stood on the grey cement beside the pool" &%Concrete+
+ 14804641 27 n 01 cement 4 003 @ 14868243 n 0000 + 01366926 v 0101 + 01366653 v 0101 | any of various materials used by dentists to fill cavities in teeth &%Substance+
+-14804797 27 n 02 reinforced_concrete 0 ferroconcrete 0 001 @ 14820180 n 0000 | concrete with metal and/or mesh added to provide extra support against stresses &%Cement+
++14804797 27 n 02 reinforced_concrete 0 ferroconcrete 0 001 @ 14820180 n 0000 | concrete with metal and/or mesh added to provide extra support against stresses &%ReinforcedConcrete=
+ 14804958 27 n 02 hydraulic_cement 0 Portland_cement 0 001 @ 14804175 n 0000 | a cement that hardens under water; made by heating limestone and clay in a kiln and pulverizing the result &%Cement+
+ 14805145 27 n 02 cementite 0 iron_carbide 0 002 @ 14818238 n 0000 #s 14977845 n 0000 | a chemical compound that is a constituent of steel and cast iron; very hard and brittle &%Mixture+
+ 14805322 27 n 01 ceresin 0 001 @ 15094294 n 0000 | a white wax extracted from ozokerite &%Wax+
+@@ -80308,7 +80308,7 @@
+ 14955559 27 n 01 tartrate 0 003 @ 15010703 n 0000 ~ 14955391 n 0000 ~ 14955682 n 0000 | a salt or ester of tartaric acid &%ChemicalSalt+
+ 14955682 27 n 01 bitartrate 0 001 @ 14955559 n 0000 | an acid tartrate; a hydrogen tartrate &%CompoundSubstance+
+ 14955776 27 n 01 morganite 0 002 @ 15078050 n 0000 @ 14668539 n 0000 | a kind of pink beryl used as a gemstone &%Mineral+
+-14955889 27 n 01 mortar 0 003 @ 14786479 n 0000 + 01362291 v 0101 %s 14804175 n 0000 | used as a bond in masonry or for covering a wall &%Cement+
++14955889 27 n 01 mortar 0 003 @ 14786479 n 0000 + 01362291 v 0101 %s 14804175 n 0000 | used as a bond in masonry or for covering a wall &%MasonryMortar=
+ 14956027 27 n 01 mucoid 0 002 @ 14888310 n 0000 + 02903793 a 0101 | any of several glycoproteins similar to mucin &%Protein+
+ 14956143 27 n 01 mucopolysaccharide 0 002 @ 14994004 n 0000 ~ 14909895 n 0000 | complex polysaccharides containing an amino group; occur chiefly as components of connective tissue &%Carbohydrate+
+ 14956325 27 n 02 mud 0 clay 2 007 @ 14844693 n 0000 + 02548066 a 0105 + 01361884 v 0101 + 01534745 v 0103 ~ 14780605 n 0000 ~ 14780737 n 0000 ~ 14956523 n 0000 | water soaked soil; soft wet earth &%Mud=

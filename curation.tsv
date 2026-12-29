@@ -127,7 +127,7 @@ millwork	new	ArchitecturalMillwork	WoodProduct	BuildingComponents.kif	SUMO Millw
 mineral wool	new	MineralWool	BuildingInsulation	BuildingMaterials.kif
 molding	new	Molding	Artifact	BuildingComponents.kif	termFormat trim, moulding
 monk and nun	compositional	RoofTile
-mortar	new	MasonryMortar	Mixture	BuildingMaterials.kif	SUMO Mortar is a Weapon; disjoint
+mortar	new	MasonryMortar	Mixture	BuildingMaterials.kif	SUMO Mortar is a Weapon; disjoint; batch 2
 mosaic	new	Mosaic	ArtWork	BuildingComponents.kif	tile mosaic
 mud brick	new	MudBrick	BoardOrBlock	BuildingMaterials.kif	unfired, so not Brick
 neoprene	new	Neoprene	SyntheticRubber	BuildingMaterials.kif	low priority
@@ -148,7 +148,7 @@ plywood	new	Plywood	EngineeredWood	BuildingMaterials.kif
 polyester	new	Polyester	Plastic	BuildingMaterials.kif
 polyisocyanurate	new	Polyisocyanurate	Plastic	BuildingMaterials.kif	insulation board; low priority
 portable building	new	PortableBuilding	Building	BuildingComponents.kif
-precast/prestressed	new	PrecastConcrete	Concrete	BuildingMaterials.kif
+precast/prestressed	new	PrecastConcrete	Concrete	BuildingMaterials.kif	batch 2
 prefabricated building	new	PrefabricatedBuilding	Building	BuildingComponents.kif
 ptfe	new	Polytetrafluoroethylene	Plastic	BuildingMaterials.kif	low priority
 purlin	new	Purlin	StructuralMember	BuildingComponents.kif
@@ -157,7 +157,7 @@ quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif
 rafter	new	Rafter	StructuralMember	BuildingComponents.kif
 railing	new	Railing	StationaryArtifact	BuildingComponents.kif	termFormat handrail
 rammed earth	new	RammedEarth	Mixture	BuildingMaterials.kif
-rebar	reuse	Rebar			legacy Steel.kif; brought in under D1
+rebar	new	Rebar	BuildingMaterial	BuildingMaterials.kif	batch 2; redefined here from legacy Steel.kif (bar object, not a Steel subclass)
 red cedar	skip-species				wood species
 rice	skip-noise				thatch source plant
 roofing	new	RoofingMaterial	BuildingMaterial	BuildingMaterials.kif
@@ -244,8 +244,8 @@ metal roof	new	MetalRoof	Roof	BuildingComponents.kif
 sheet metal	new	SheetMetal	MetallicAlloy	BuildingMaterials.kif	check parent: also pure metals
 wall covering	new	WallCovering	Artifact	BuildingComponents.kif
 floor covering	new	FloorCovering	Artifact	BuildingComponents.kif
-concrete block	new	ConcreteBlock	BoardOrBlock	BuildingMaterials.kif	termFormat CMU, cinder block
-reinforced concrete	new	ReinforcedConcrete	Concrete	BuildingMaterials.kif	contains Rebar
+concrete block	new	ConcreteBlock	BoardOrBlock	BuildingMaterials.kif	termFormat CMU, cinder block; batch 2
+reinforced concrete	new	ReinforcedConcrete	Concrete	BuildingMaterials.kif	contains Rebar; batch 2
 doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif
 slate	new	Slate	Rock	BuildingMaterials.kif	also a gap in the coverage check
 granite	new	Granite	Rock	BuildingMaterials.kif	coverage-check gap
@@ -254,7 +254,7 @@ sandstone	new	Sandstone	Rock	BuildingMaterials.kif	coverage-check gap
 pipe	new	Pipe	Tube	BuildingComponents.kif	check Tube exists; coverage-check gap
 building code	new	BuildingCode	Policy	BuildingComponents.kif	PrescriptiveContent like Constitution; check Law.kif; deontic tests
 gypsum	reuse	Gypsum			legacy Cement.kif; brought in under D1
-pound per square inch	new	PoundForcePerSquareInch	CompositeUnitOfMeasure	BuildingMaterials.kif	instance, not subclass; psi for concrete-strength unit tests
+pound per square inch	new	PoundForcePerSquareInch	CompositeUnitOfMeasure	BuildingMaterials.kif	instance, not subclass; psi for concrete-strength unit tests; batch 2
 divan	deferred				Furniture and furnishings
 wardrobe	deferred				Furniture and furnishings
 armchair	deferred				Furniture and furnishings
@@ -596,3 +596,8 @@ smoker	deferred				Industrial and miscellaneous items
 reflector	deferred				Industrial and miscellaneous items
 two-by-four	new	TwoByFour	DimensionalLumber	BuildingMaterials.kif	batch 1; WordNet two-by-four mapped =
 thickness	new	thickness	linearExtent	BuildingMaterials.kif	batch 1; relation, subrelation of linearExtent
+compressive strength	new	compressiveStrength	BinaryPredicate	BuildingMaterials.kif	batch 2; legacy Cement.kif name, redefined
+grade strength	new	concreteGradeStrength	BinaryPredicate	BuildingMaterials.kif	batch 2; 28-day strength
+concrete curing	new	ConcreteCuring	ChemicalProcess	BuildingMaterials.kif	batch 2
+wood decay	new	WoodDecay	ChemicalDecomposition	BuildingMaterials.kif	batch 2
+wood preservation	new	WoodPreserving	Protecting	BuildingMaterials.kif	batch 2
