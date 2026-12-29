@@ -255,3 +255,342 @@ pipe	new	Pipe	Tube	BuildingComponents.kif	check Tube exists; coverage-check gap
 building code	new	BuildingCode	Policy	BuildingComponents.kif	PrescriptiveContent like Constitution; check Law.kif; deontic tests
 gypsum	reuse	Gypsum			legacy Cement.kif; brought in under D1
 pound per square inch	new	PoundForcePerSquareInch	CompositeUnitOfMeasure	BuildingMaterials.kif	instance, not subclass; psi for concrete-strength unit tests
+divan	deferred				Furniture and furnishings
+wardrobe	deferred				Furniture and furnishings
+armchair	deferred				Furniture and furnishings
+easy chair	deferred				Furniture and furnishings
+throne	deferred				Furniture and furnishings
+dresser	deferred				Furniture and furnishings
+bolster	deferred				Furniture and furnishings
+dining table	deferred				Furniture and furnishings
+pew	deferred				Furniture and furnishings
+folding chair	deferred				Furniture and furnishings
+drawer	deferred				Furniture and furnishings
+locker	deferred				Furniture and furnishings
+sideboard	deferred				Furniture and furnishings
+showcase	deferred				Furniture and furnishings
+writing desk	deferred				Furniture and furnishings
+conference table	deferred				Furniture and furnishings
+settee	deferred				Furniture and furnishings
+daybed	deferred				Furniture and furnishings
+dressing table	deferred				Furniture and furnishings
+headboard	deferred				Furniture and furnishings
+rocking chair	deferred				Furniture and furnishings
+ottoman	deferred				Furniture and furnishings
+footstool	deferred				Furniture and furnishings
+card table	deferred				Furniture and furnishings
+coffee table	deferred				Furniture and furnishings
+console table	deferred				Furniture and furnishings
+commode	deferred				Furniture and furnishings
+filing cabinet	deferred				Furniture and furnishings
+futon	deferred				Furniture and furnishings
+hassock	deferred				Furniture and furnishings
+reading desk	deferred				Furniture and furnishings
+reception desk	deferred				Furniture and furnishings
+magazine rack	deferred				Furniture and furnishings
+coat rack	deferred				Furniture and furnishings
+display case	deferred				Furniture and furnishings
+camp bed	deferred				Furniture and furnishings
+hospital bed	deferred				Furniture and furnishings
+beanbag	deferred				Furniture and furnishings
+armrest	deferred				Furniture and furnishings
+backrest	deferred				Furniture and furnishings
+footrest	deferred				Furniture and furnishings
+baldachin	deferred				Furniture and furnishings
+pigeonhole	deferred				Furniture and furnishings
+castor	deferred				Furniture and furnishings
+quilt	deferred				Furniture and furnishings
+duvet	deferred				Furniture and furnishings
+tapestry	deferred				Furniture and furnishings
+divider	deferred				Furniture and furnishings
+stand	deferred				Furniture and furnishings
+rack	deferred				Furniture and furnishings
+swag	deferred				Furniture and furnishings
+cooler	deferred				Household appliances and domestic items
+cooker	deferred				Household appliances and domestic items
+fryer	deferred				Household appliances and domestic items
+gas oven	deferred				Household appliances and domestic items
+hob	deferred				Household appliances and domestic items
+griddle	deferred				Household appliances and domestic items
+mincer	deferred				Household appliances and domestic items
+peeler	deferred				Household appliances and domestic items
+slicer	deferred				Household appliances and domestic items
+vacuum flask	deferred				Household appliances and domestic items
+water cooler	deferred				Household appliances and domestic items
+trouser press	deferred				Household appliances and domestic items
+shower curtain	deferred				Household appliances and domestic items
+soap dish	deferred				Household appliances and domestic items
+freshener	deferred				Household appliances and domestic items
+ashtray	deferred				Household appliances and domestic items
+spittoon	deferred				Household appliances and domestic items
+dustbin	deferred				Household appliances and domestic items
+bin	deferred				Household appliances and domestic items
+recycling bin	deferred				Household appliances and domestic items
+cleaner	deferred				Household appliances and domestic items
+cleaning equipment	deferred				Household appliances and domestic items
+sweeper	deferred				Household appliances and domestic items
+tablecloth	deferred				Household appliances and domestic items
+napkin	deferred				Household appliances and domestic items
+decanter	deferred				Household appliances and domestic items
+crockery	deferred				Household appliances and domestic items
+vaporizer	deferred				Household appliances and domestic items
+infrared lamp	deferred				Household appliances and domestic items
+storm lamp	deferred				Household appliances and domestic items
+lantern	deferred				Household appliances and domestic items
+dispenser	deferred				Household appliances and domestic items
+turntable	deferred				Household appliances and domestic items
+conditioner	deferred				Household appliances and domestic items
+shampoo	deferred				Household appliances and domestic items
+dusting powder	deferred				Household appliances and domestic items
+sunscreen	deferred				Household appliances and domestic items
+swing	deferred				Sports, play and recreation
+springboard	deferred				Sports, play and recreation
+hurdle	deferred				Sports, play and recreation
+basketball hoop	deferred				Sports, play and recreation
+volleyball net	deferred				Sports, play and recreation
+goalpost	deferred				Sports, play and recreation
+balance beam	deferred				Sports, play and recreation
+exercise bike	deferred				Sports, play and recreation
+punch bag	deferred				Sports, play and recreation
+climbing frame	deferred				Sports, play and recreation
+trampoline	deferred				Sports, play and recreation
+sandpit	deferred				Sports, play and recreation
+hoop	deferred				Sports, play and recreation
+tee	deferred				Sports, play and recreation
+piste	deferred				Sports, play and recreation
+chairlift	deferred				Sports, play and recreation
+cable car	deferred				Sports, play and recreation
+roundabout	deferred				Sports, play and recreation
+trainer	deferred				Sports, play and recreation
+backboard	deferred				Sports, play and recreation
+sports equipment	deferred				Sports, play and recreation
+feed	deferred				Agriculture, horticulture and animals
+manure	deferred				Agriculture, horticulture and animals
+compost	deferred				Agriculture, horticulture and animals
+bonemeal	deferred				Agriculture, horticulture and animals
+organic fertilizer	deferred				Agriculture, horticulture and animals
+bale	deferred				Agriculture, horticulture and animals
+roost	deferred				Agriculture, horticulture and animals
+dovecote	deferred				Agriculture, horticulture and animals
+terrarium	deferred				Agriculture, horticulture and animals
+planter	deferred				Agriculture, horticulture and animals
+window box	deferred				Agriculture, horticulture and animals
+hedge trimmer	deferred				Agriculture, horticulture and animals
+herbicide	deferred				Agriculture, horticulture and animals
+insecticide	deferred				Agriculture, horticulture and animals
+vermicide	deferred				Agriculture, horticulture and animals
+repellent	deferred				Agriculture, horticulture and animals
+bait	deferred				Agriculture, horticulture and animals
+peat	deferred				Agriculture, horticulture and animals
+oyster shell	deferred				Agriculture, horticulture and animals
+corm	deferred				Agriculture, horticulture and animals
+sprig	deferred				Agriculture, horticulture and animals
+inoculant	deferred				Agriculture, horticulture and animals
+poultice	deferred				Agriculture, horticulture and animals
+twine	deferred				Agriculture, horticulture and animals
+cart	deferred				Vehicles and transport
+vessel	deferred				Vehicles and transport
+pickup truck	deferred				Vehicles and transport
+lorry	deferred				Vehicles and transport
+buoy	deferred				Vehicles and transport
+paddle	deferred				Vehicles and transport
+fender	deferred				Vehicles and transport
+gangway	deferred				Vehicles and transport
+oil filter	deferred				Vehicles and transport
+torque converter	deferred				Vehicles and transport
+parking meter	deferred				Vehicles and transport
+signal	deferred				Vehicles and transport
+sleeper	deferred				Vehicles and transport
+fishplate	deferred				Vehicles and transport
+peripheral	deferred				Office, IT, audio and electronics
+desktop computer	deferred				Office, IT, audio and electronics
+computer monitor	deferred				Office, IT, audio and electronics
+workstation	deferred				Office, IT, audio and electronics
+projector	deferred				Office, IT, audio and electronics
+film projector	deferred				Office, IT, audio and electronics
+slide projector	deferred				Office, IT, audio and electronics
+enlarger	deferred				Office, IT, audio and electronics
+digital camera	deferred				Office, IT, audio and electronics
+photographic equipment	deferred				Office, IT, audio and electronics
+zoom lens	deferred				Office, IT, audio and electronics
+lense	deferred				Office, IT, audio and electronics
+cassette player	deferred				Office, IT, audio and electronics
+tuner	deferred				Office, IT, audio and electronics
+headset	deferred				Office, IT, audio and electronics
+pager	deferred				Office, IT, audio and electronics
+decoder	deferred				Office, IT, audio and electronics
+multiplexer	deferred				Office, IT, audio and electronics
+repeater	deferred				Office, IT, audio and electronics
+receiver	deferred				Office, IT, audio and electronics
+monitor	deferred				Office, IT, audio and electronics
+copyholder	deferred				Office, IT, audio and electronics
+franking machine	deferred				Office, IT, audio and electronics
+corkboard	deferred				Office, IT, audio and electronics
+stencil	deferred				Office, IT, audio and electronics
+marker	deferred				Office, IT, audio and electronics
+graphic	deferred				Office, IT, audio and electronics
+print	deferred				Office, IT, audio and electronics
+notice	deferred				Office, IT, audio and electronics
+signage	deferred				Office, IT, audio and electronics
+nameplate	deferred				Office, IT, audio and electronics
+plaque	deferred				Office, IT, audio and electronics
+display	deferred				Office, IT, audio and electronics
+card	deferred				Office, IT, audio and electronics
+simulator	deferred				Office, IT, audio and electronics
+console	deferred				Office, IT, audio and electronics
+analyzer	deferred				Scientific and laboratory instruments
+calorimeter	deferred				Scientific and laboratory instruments
+centrifuge	deferred				Scientific and laboratory instruments
+incubator	deferred				Scientific and laboratory instruments
+autoclave	deferred				Scientific and laboratory instruments
+sterilizer	deferred				Scientific and laboratory instruments
+reflectometer	deferred				Scientific and laboratory instruments
+strain gauge	deferred				Scientific and laboratory instruments
+inclinometer	deferred				Scientific and laboratory instruments
+piezometer	deferred				Scientific and laboratory instruments
+barometer	deferred				Scientific and laboratory instruments
+weather station	deferred				Scientific and laboratory instruments
+windsock	deferred				Scientific and laboratory instruments
+weathervane	deferred				Scientific and laboratory instruments
+metal detector	deferred				Scientific and laboratory instruments
+electrostatic precipitator	deferred				Scientific and laboratory instruments
+digester	deferred				Scientific and laboratory instruments
+reactor	deferred				Scientific and laboratory instruments
+scaler	deferred				Scientific and laboratory instruments
+indicator	deferred				Scientific and laboratory instruments
+sundial	deferred				Clocks and musical instruments
+water clock	deferred				Clocks and musical instruments
+electric clock	deferred				Clocks and musical instruments
+digital clock	deferred				Clocks and musical instruments
+longcase clock	deferred				Clocks and musical instruments
+pendulum clock	deferred				Clocks and musical instruments
+grand piano	deferred				Clocks and musical instruments
+upright piano	deferred				Clocks and musical instruments
+recorder	deferred				Clocks and musical instruments
+flannel	deferred				Textiles and clothing
+linen	deferred				Textiles and clothing
+sailcloth	deferred				Textiles and clothing
+shroud	deferred				Textiles and clothing
+tag	deferred				Textiles and clothing
+trimming	deferred				Textiles and clothing
+tucker	deferred				Textiles and clothing
+jumper	deferred				Textiles and clothing
+sheath	deferred				Textiles and clothing
+comb	deferred				Textiles and clothing
+braid	deferred				Textiles and clothing
+pigtail	deferred				Textiles and clothing
+pine	deferred				Wood species (relevant later to timber grades)
+maple	deferred				Wood species (relevant later to timber grades)
+cedar	deferred				Wood species (relevant later to timber grades)
+fir	deferred				Wood species (relevant later to timber grades)
+ash	deferred				Wood species (relevant later to timber grades)
+birch	deferred				Wood species (relevant later to timber grades)
+hemlock	deferred				Wood species (relevant later to timber grades)
+ebony	deferred				Wood species (relevant later to timber grades)
+elm	deferred				Wood species (relevant later to timber grades)
+poplar	deferred				Wood species (relevant later to timber grades)
+white poplar	deferred				Wood species (relevant later to timber grades)
+yellow pine	deferred				Wood species (relevant later to timber grades)
+white pine	deferred				Wood species (relevant later to timber grades)
+sycamore	deferred				Wood species (relevant later to timber grades)
+larch	deferred				Wood species (relevant later to timber grades)
+teak	deferred				Wood species (relevant later to timber grades)
+douglas fir	deferred				Wood species (relevant later to timber grades)
+chert	deferred				Geology and minerals not used as building stone here
+tufa	deferred				Geology and minerals not used as building stone here
+tuff	deferred				Geology and minerals not used as building stone here
+anthracite	deferred				Geology and minerals not used as building stone here
+rock salt	deferred				Geology and minerals not used as building stone here
+fuller's earth	deferred				Geology and minerals not used as building stone here
+diatomaceous earth	deferred				Geology and minerals not used as building stone here
+graphite	deferred				Geology and minerals not used as building stone here
+weir	deferred				Civil and industrial works outside buildings
+penstock	deferred				Civil and industrial works outside buildings
+flume	deferred				Civil and industrial works outside buildings
+water wheel	deferred				Civil and industrial works outside buildings
+tetrapod	deferred				Civil and industrial works outside buildings
+traffic island	deferred				Civil and industrial works outside buildings
+silo	deferred				Civil and industrial works outside buildings
+kiln	deferred				Civil and industrial works outside buildings
+incinerator	deferred				Civil and industrial works outside buildings
+capstan	deferred				Civil and industrial works outside buildings
+millstone	deferred				Civil and industrial works outside buildings
+mill	deferred				Civil and industrial works outside buildings
+hydraulic ram	deferred				Civil and industrial works outside buildings
+tun	deferred				Civil and industrial works outside buildings
+clump	deferred				Industrial and miscellaneous items
+drive	deferred				Industrial and miscellaneous items
+diaphragm	deferred				Industrial and miscellaneous items
+segment	deferred				Industrial and miscellaneous items
+hub	deferred				Industrial and miscellaneous items
+package	deferred				Industrial and miscellaneous items
+pack	deferred				Industrial and miscellaneous items
+spray	deferred				Industrial and miscellaneous items
+dropper	deferred				Industrial and miscellaneous items
+contact	deferred				Industrial and miscellaneous items
+ring	deferred				Industrial and miscellaneous items
+slot	deferred				Industrial and miscellaneous items
+sprocket	deferred				Industrial and miscellaneous items
+filament	deferred				Industrial and miscellaneous items
+electrode	deferred				Industrial and miscellaneous items
+loop	deferred				Industrial and miscellaneous items
+cage	deferred				Industrial and miscellaneous items
+grab	deferred				Industrial and miscellaneous items
+pod	deferred				Industrial and miscellaneous items
+feeder	deferred				Industrial and miscellaneous items
+restraint	deferred				Industrial and miscellaneous items
+guide	deferred				Industrial and miscellaneous items
+slide	deferred				Industrial and miscellaneous items
+span	deferred				Industrial and miscellaneous items
+thread	deferred				Industrial and miscellaneous items
+padding	deferred				Industrial and miscellaneous items
+by-product	deferred				Industrial and miscellaneous items
+chemical	deferred				Industrial and miscellaneous items
+waste	deferred				Industrial and miscellaneous items
+dust	deferred				Industrial and miscellaneous items
+sawdust	deferred				Industrial and miscellaneous items
+petrol	deferred				Industrial and miscellaneous items
+explosive	deferred				Industrial and miscellaneous items
+detonator	deferred				Industrial and miscellaneous items
+compressed air	deferred				Industrial and miscellaneous items
+coagulant	deferred				Industrial and miscellaneous items
+inducer	deferred				Industrial and miscellaneous items
+dye	deferred				Industrial and miscellaneous items
+injector	deferred				Industrial and miscellaneous items
+limiter	deferred				Industrial and miscellaneous items
+accumulator	deferred				Industrial and miscellaneous items
+convertor	deferred				Industrial and miscellaneous items
+converter	deferred				Industrial and miscellaneous items
+equalizer	deferred				Industrial and miscellaneous items
+changer	deferred				Industrial and miscellaneous items
+classifier	deferred				Industrial and miscellaneous items
+modifier	deferred				Industrial and miscellaneous items
+spile	deferred				Industrial and miscellaneous items
+fuel cell	deferred				Industrial and miscellaneous items
+breathing apparatus	deferred				Industrial and miscellaneous items
+shaping machine	deferred				Industrial and miscellaneous items
+milling machine	deferred				Industrial and miscellaneous items
+sharpener	deferred				Industrial and miscellaneous items
+lead glass	deferred				Industrial and miscellaneous items
+flint glass	deferred				Industrial and miscellaneous items
+opal glass	deferred				Industrial and miscellaneous items
+natural resin	deferred				Industrial and miscellaneous items
+nickel steel	deferred				Industrial and miscellaneous items
+manganese steel	deferred				Industrial and miscellaneous items
+spine	deferred				Industrial and miscellaneous items
+fin	deferred				Industrial and miscellaneous items
+bark	deferred				Industrial and miscellaneous items
+bead	deferred				Industrial and miscellaneous items
+cradle	deferred				Industrial and miscellaneous items
+capsule	deferred				Industrial and miscellaneous items
+pulpit	deferred				Industrial and miscellaneous items
+font	deferred				Industrial and miscellaneous items
+lectern	deferred				Industrial and miscellaneous items
+pouch	deferred				Industrial and miscellaneous items
+bubbler	deferred				Industrial and miscellaneous items
+fountain	deferred				Industrial and miscellaneous items
+buffer	deferred				Industrial and miscellaneous items
+press	deferred				Industrial and miscellaneous items
+cascade	deferred				Industrial and miscellaneous items
+smoker	deferred				Industrial and miscellaneous items
+reflector	deferred				Industrial and miscellaneous items

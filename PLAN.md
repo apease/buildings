@@ -74,6 +74,7 @@ buildings/
   tools/                       scripts, e.g. the Uniclass coverage check
                                (code only; they read Uniclass from a path
                                given on the command line)
+  notes/                       follow-on work, e.g. deferred Uniclass terms
   reports/                     validation and test-run reports
   local/                       gitignored: working lists derived from
                                Uniclass, never committed
@@ -634,9 +635,9 @@ change is about are committed.
   tools, products, elements; the default, which matches "supplies,
   materials and tools"), or also SL, En, Co and Ss (rooms, building types,
   complexes, systems)? Default applied 2026-12-28: Ma, TE, Pr and EF.
-- **D7.** The first coverage pass left 793 tier-3 lemmas drafted `new`, many
-  outside building materials (furniture, landscaping, agriculture,
-  vehicles). Cover all of them in this project, as the coverage goal says
-  (scope grows from about 550 to about 1,300 new terms), or cover the
-  building-related ones here and record the rest, with reasons, as
-  follow-on work for other SUMO domain files?
+- **D7.** Decided 2026-12-28: building-related coverage-check lemmas are
+  formalized here; the 339 that are not building-related are `deferred` in
+  `curation.tsv` and listed for later work in
+  `notes/non-building-uniclass.md`. The second coverage pass counts a
+  deferred lemma as recorded with a reason. That leaves 454 building-related
+  tier-3 lemmas, to be reviewed and formalized batch by batch.

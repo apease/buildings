@@ -48,11 +48,12 @@ once, so resolving them first closes the most titles.
 
 ## What the numbers do not say yet
 
-- The draft `new` actions for tier 3 are not reviewed. Many lemmas fall
-  outside building materials (furniture such as wardrobe, armchair and
-  divan; landscaping and agriculture such as compost and manure; vehicles).
-  They are still common-sense entities, and the goal says every one must
-  end up covered. See decision D7 in PLAN.md.
+- Decision D7: of the 793 draft `new` lemmas, 339 are not building-related
+  (furniture, appliances, sports and play, agriculture, vehicles, office and
+  laboratory equipment, wood species, works outside buildings). They are
+  `deferred` in `curation.tsv` and listed in `notes/non-building-uniclass.md`
+  for later work. The other 454 are building-related and are formalized in
+  this project; their individual review happens batch by batch.
 - The 543 titles with no WordNet match are not yet read by hand.
 - "Covered by a planned Wikipedia entry" counts entries that were later
   marked skip in `curation.tsv`. The second pass, run against the finished
