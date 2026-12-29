@@ -16,7 +16,7 @@ for line in open(sys.argv[2], encoding='latin-1'):
         for i in range(n):
             lem[p[4+2*i].lower().replace('_',' ')].append(m.groups() if m else None)
 def sing(w):
-    for a, b in (('ies','y'),('es',''),('s','')):
+    for a, b in (('ies','y'),('s',''),('es','')):
         if w.endswith(a) and w[:-len(a)]+b in lem: return w[:-len(a)]+b
     return w
 tot = collections.Counter()

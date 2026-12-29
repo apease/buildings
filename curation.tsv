@@ -1,0 +1,257 @@
+phrase	action	term	parent	file	note
+16 divisions	skip-abstract				CSI division scheme; decision D4
+acoustic	new	AcousticPanel	WallCovering	BuildingComponents.kif	acoustic wall covering
+ac power plugs and sockets	reuse	ElectricalPlug			also ElectricalOutlet
+acrylic based liquid roofing.	alias	LiquidRoofing			kind given by material, no own term
+adobe	new	Adobe	Mixture	BuildingMaterials.kif	clay, sand and straw mix; not AdobeComputerCorp
+alloy	reuse	MetallicAlloy
+alp	skip-noise				place name in roofing article
+''also:'' "concrete masonry units"	alias	ConcreteBlock			CMU
+also "gyp-board" or "drywall"	alias	GypsumBoard			termFormat drywall, gyp-board
+aluminium	reuse	Aluminum
+american colonial architecture	skip-noise				architectural style
+artificial stone	new	ArtificialStone	Artifact	BuildingMaterials.kif	cast or ceramic stone substitutes; relate Stone
+asbestos	reuse	Asbestos			hazardous material; health-risk modality in tests
+asphalt roll roofing	new	RollRoofing	RoofingMaterial	BuildingMaterials.kif
+asphalt shingle	new	AsphaltShingle	Shingle	BuildingMaterials.kif	material Asphalt
+australian	skip-noise
+bamboo	check-sense	Bamboo			Food.kif Bamboo is the plant; material use needs a substance term
+baseboard	new	Baseboard	Molding	BuildingComponents.kif	not ArtWork
+bay window	new	BayWindow	Window	BuildingComponents.kif
+biocomposite	new	Biocomposite	CompositeMaterial	BuildingMaterials.kif
+bookcase	new	Bookcase	Furniture	BuildingComponents.kif	relate Shelf
+brick	reuse	Brick			SUMO Brick is fired clay
+brickwork	new	Brickwork	MasonryStructure	BuildingComponents.kif
+building envelope	new	BuildingEnvelope	StationaryArtifact	BuildingComponents.kif	part of a Building
+building insulation	new	BuildingInsulation	InsulatorSubstance	BuildingMaterials.kif
+building restoration	skip-process
+building safety	skip-abstract				see BuildingCode
+butyl/rubber based liquid roofing.	alias	LiquidRoofing
+cabinet	reuse	ChestOrCabinet			not CabinetFn
+cable	reuse	Cable			electrical cable; wire rope is StructuralCable
+carpentry	skip-process	Carpentry			existing process
+carpet	new	Carpet	FloorCovering	BuildingComponents.kif	relate Rug; not Clothing
+case-building products	skip-abstract				grouping heading
+casement	new	CasementWindow	Window	BuildingComponents.kif
+casing	new	DoorCasing	Molding	BuildingComponents.kif	not CartridgeCase
+cement render	new	CementRender	Mixture	BuildingMaterials.kif	relate Stucco, Plaster
+ceramic tile	new	CeramicTile	Tile	BuildingMaterials.kif	material Ceramic
+chair rail	new	ChairRail	Molding	BuildingComponents.kif
+cinder block	alias	ConcreteBlock
+circuit breaker	reuse	CircuitBreaker
+clad	new	Cladding	Artifact	BuildingComponents.kif	part of BuildingEnvelope; termFormat siding
+coffer	new	CofferedCeiling	Ceiling	BuildingComponents.kif
+collyweston	skip-noise				place name
+collyweston stone slate	compositional	RoofTile			RoofTile with material Slate
+column	new	StructuralColumn	StructuralMember	BuildingComponents.kif	avoid SpinalColumn sense
+composite	alias	CompositeMaterial
+compressed earth block	new	CompressedEarthBlock	BoardOrBlock	BuildingMaterials.kif
+concrete	reuse	Concrete
+concrete roof boards	compositional	RoofTile			material Concrete
+conformal coating	skip-outofscope				electronics coating
+conveyor system	new	Conveyor	MaterialHandlingEquipment	BuildingComponents.kif	relate Escalator
+copper	reuse	Copper
+copper in architecture	compositional	MetalRoof			material Copper
+copper roofs	compositional	MetalRoof			material Copper
+corrugated galvanised iron	new	CorrugatedIron	SheetMetal	BuildingMaterials.kif	galvanized steel in fact
+cspe	compositional	RoofingMembrane
+curtainwall	new	CurtainWall	Wall	BuildingComponents.kif	non-load-bearing
+damp	skip-abstract	Damp			existing attribute, used in moisture tests
+decking	new	Deck	StationaryArtifact	BuildingComponents.kif	relate Porch, Balcony
+decorative	skip-abstract
+dimensional lumber	new	DimensionalLumber	Lumber	BuildingMaterials.kif	nominal vs actual size tests
+door	reuse	Door
+door hardware	new	DoorHardware	EngineeringComponent	BuildingComponents.kif	groups Hinge, Lock, Doorknob
+dormer	new	Dormer	StationaryArtifact	BuildingComponents.kif	contains a Window; part of a Roof
+double hung	new	DoubleHungWindow	Window	BuildingComponents.kif
+double tee	new	DoubleTee	StructuralMember	BuildingComponents.kif	precast; low priority
+drip edge	new	DripEdge	EngineeringComponent	BuildingComponents.kif	low priority
+dropped ceiling	new	DroppedCeiling	Ceiling	BuildingComponents.kif
+dutch roof tiles	compositional	RoofTile
+electrical connector	new	ElectricalConnector	EngineeringComponent	BuildingComponents.kif	ElectricalPlug becomes a subclass
+electrical wiring	new	ElectricalWiring	ElectricalCircuit	BuildingComponents.kif	building wiring
+elevator	reuse	Elevator
+engineered wood	new	EngineeredWood	WoodProduct	BuildingMaterials.kif
+england	skip-noise
+epdm	alias	EPDMRubber
+epdm rubber	new	EPDMRubber	SyntheticRubber	BuildingMaterials.kif	low priority
+escalator	new	Escalator	TransportationDevice	BuildingComponents.kif	sibling of Elevator
+estuary	skip-noise
+expanded polystyrene	new	ExpandedPolystyrene	Polystyrene	BuildingMaterials.kif
+extruded polystyrene	new	ExtrudedPolystyrene	Polystyrene	BuildingMaterials.kif
+fabric	reuse	Fabric
+fabrication	skip-process
+faux finishing	skip-process	Painting
+felt paper	alias	TarPaper
+fiberboard	new	Fiberboard	EngineeredWood	BuildingMaterials.kif
+fiberglass	new	Fiberglass	CompositeMaterial	BuildingMaterials.kif	glass-reinforced plastic; relate MineralWool
+fibreglass	alias	Fiberglass
+fire sheet	skip-unclear				meaning unclear in roofing article
+fire suppression	reuse	FireSprinklerSystem			also FireExtinguisher
+flat roof	new	FlatRoof	Roof	BuildingComponents.kif
+floor	reuse	Floor
+folding door	new	FoldingDoor	Door	BuildingComponents.kif
+framing	new	BuildingFrame	StationaryArtifact	BuildingComponents.kif
+furnishing	reuse	Furniture			out of scope beyond linking
+furniture	reuse	Furniture
+galvanised steel	new	GalvanizedSteel	Steel	BuildingMaterials.kif	zinc coated
+garage	reuse	Garage
+glass brick	new	GlassBrick	BoardOrBlock	BuildingMaterials.kif	not Brick, which is fired clay
+glassware	reuse	Tableware			out of scope
+glued laminated timber	new	GluedLaminatedTimber	EngineeredWood	BuildingMaterials.kif	termFormat glulam
+grating	new	Grating	EngineeringComponent	BuildingComponents.kif	metal floor grating, not optical
+grout	new	Grout	Mixture	BuildingMaterials.kif
+gypsum board	new	GypsumBoard	BoardOrBlock	BuildingMaterials.kif	material Gypsum (legacy Cement.kif)
+gyspum roof boards	compositional	GypsumBoard			source typo
+hardwood	reuse	Hardwood
+hempcrete	new	Hempcrete	CompositeMaterial	BuildingMaterials.kif	relate HempFiber, Lime
+hollow-core slab	new	HollowCoreSlab	StructuralMember	BuildingComponents.kif	precast; low priority
+house painting	skip-process	Painting
+housewrap	new	Housewrap	Artifact	BuildingMaterials.kif	weather-resistive barrier
+hvac	new	HVACSystem	PhysicalSystem	BuildingComponents.kif	relate CentralHeatingSystem, AirConditioner
+i-beam	new	IBeam	Beam	BuildingComponents.kif	material StructuralSteel
+ice and water shield	alias	Underlayment
+igbo	skip-noise
+imbrex and tegula	compositional	RoofTile
+joist	new	Joist	StructuralMember	BuildingComponents.kif
+keystone	new	ArchKeystone	StationaryArtifact	BuildingComponents.kif	SUMO Keystone is military doctrine
+ladder	reuse	Ladder
+log home	new	LogHome	House	BuildingComponents.kif
+mangalore tiles	compositional	RoofTile
+marble	reuse	Marble
+masonry	new	MasonryStructure	StationaryArtifact	BuildingComponents.kif
+masterformat	skip-abstract				decision D4
+metal	reuse	Metal
+mezzanine	new	Mezzanine	BuildingLevel	BuildingComponents.kif
+millwork	new	ArchitecturalMillwork	WoodProduct	BuildingComponents.kif	SUMO Millwork is a NAICS attribute
+mineral wool	new	MineralWool	BuildingInsulation	BuildingMaterials.kif
+molding	new	Molding	Artifact	BuildingComponents.kif	termFormat trim, moulding
+monk and nun	compositional	RoofTile
+mortar	new	MasonryMortar	Mixture	BuildingMaterials.kif	SUMO Mortar is a Weapon; disjoint
+mosaic	new	Mosaic	ArtWork	BuildingComponents.kif	tile mosaic
+mud brick	new	MudBrick	BoardOrBlock	BuildingMaterials.kif	unfired, so not Brick
+neoprene	new	Neoprene	SyntheticRubber	BuildingMaterials.kif	low priority
+neoprene based liquid roofing.	alias	LiquidRoofing
+noxer block	skip-tradename
+oriented strand board	new	OrientedStrandBoard	EngineeredWood	BuildingMaterials.kif	termFormat OSB
+ornamental woodwork	compositional	ArchitecturalMillwork
+paint	reuse	Paint
+panelling	new	Panelling	WallCovering	BuildingComponents.kif
+parallel strand lumber	new	ParallelStrandLumber	EngineeredWood	BuildingMaterials.kif
+pavers	new	Paver	BoardOrBlock	BuildingMaterials.kif
+plank	new	Plank	Lumber	BuildingMaterials.kif
+plaster	new	Plaster	Mixture	BuildingMaterials.kif
+plastic	reuse	Plastic
+plastic laminate	new	PlasticLaminate	Plastic	BuildingMaterials.kif
+plumbing	new	PlumbingSystem	PhysicalSystem	BuildingComponents.kif	relate Toilet, Faucet, Pipe
+plywood	new	Plywood	EngineeredWood	BuildingMaterials.kif
+polyester	new	Polyester	Plastic	BuildingMaterials.kif
+polyisocyanurate	new	Polyisocyanurate	Plastic	BuildingMaterials.kif	insulation board; low priority
+portable building	new	PortableBuilding	Building	BuildingComponents.kif
+precast/prestressed	new	PrecastConcrete	Concrete	BuildingMaterials.kif
+prefabricated building	new	PrefabricatedBuilding	Building	BuildingComponents.kif
+ptfe	new	Polytetrafluoroethylene	Plastic	BuildingMaterials.kif	low priority
+purlin	new	Purlin	StructuralMember	BuildingComponents.kif
+pvc	new	PolyvinylChloride	Plastic	BuildingMaterials.kif	not the disease sense
+quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif
+rafter	new	Rafter	StructuralMember	BuildingComponents.kif
+railing	new	Railing	StationaryArtifact	BuildingComponents.kif	termFormat handrail
+rammed earth	new	RammedEarth	Mixture	BuildingMaterials.kif
+rebar	reuse	Rebar			legacy Steel.kif; brought in under D1
+red cedar	skip-species				wood species
+rice	skip-noise				thatch source plant
+roofing	new	RoofingMaterial	BuildingMaterial	BuildingMaterials.kif
+rough carpentry	skip-process
+rye	skip-noise
+scandinavia	skip-noise
+seagrass	skip-noise
+security system	reuse	SecurityDevice			also SecurityAlarm
+shake	new	Shake	WoodShingle	BuildingMaterials.kif	split wood shingle, not Beverage
+sheathing	new	Sheathing	Artifact	BuildingComponents.kif	panels over framing
+shell	skip-noise
+shiplap	new	Shiplap	Lumber	BuildingMaterials.kif
+silicone based liquid roofing.	alias	LiquidRoofing
+sill	new	SillPlate	StructuralMember	BuildingComponents.kif	link target is sill plate
+skylight	reuse	Skylight
+sliding glass door	new	SlidingGlassDoor	Door	BuildingComponents.kif
+solar shingle	new	SolarShingle	Shingle	BuildingMaterials.kif	low priority
+spray foam	new	SprayFoamInsulation	BuildingInsulation	BuildingMaterials.kif
+staff	new	StaffPlaster	Plaster	BuildingMaterials.kif	the artificial stone; low priority
+stairway	reuse	Stairway			also Steps
+standing-seam metal roof	compositional	MetalRoof
+state government of victoria	skip-noise
+steel	reuse	Steel
+steel frame	new	SteelFrame	BuildingFrame	BuildingComponents.kif
+steel framing systems	compositional	SteelFrame			cold-formed steel
+stile and rail	new	PanelDoor	Door	BuildingComponents.kif
+stone	reuse	Stone
+stone-coated metal roofing	compositional	MetalRoof
+stone slab	compositional	RoofTile			material Stone
+straw	new	Straw	PlantSubstance	BuildingMaterials.kif	thatch and adobe ingredient; not Tube
+structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif
+strut channel	new	StrutChannel	EngineeringComponent	BuildingComponents.kif
+stucco	new	Stucco	Mixture	BuildingMaterials.kif	relate Plaster, CementRender
+stud	new	WallStud	StructuralMember	BuildingComponents.kif
+subfloor	new	Subfloor	StationaryArtifact	BuildingComponents.kif	part of a Floor
+surface finishing	skip-process
+switch	reuse	SwitchDevice			not Weapon
+synthetic rubber	new	SyntheticRubber	SyntheticSubstance	BuildingMaterials.kif	SUMO Rubber is a PlantSubstance
+synthetic underlayment	alias	Underlayment
+tableware	reuse	Tableware			out of scope
+tambour	new	TambourDoor	Door	BuildingComponents.kif	low priority
+tar paper	new	TarPaper	Underlayment	BuildingMaterials.kif	termFormat roofing felt, felt paper
+t-beam	new	TBeam	Beam	BuildingComponents.kif	low priority
+telecommunication	skip-outofscope
+terra cotta	new	TerraCotta	Ceramic	BuildingMaterials.kif
+terrazzo	new	Terrazzo	CompositeMaterial	BuildingMaterials.kif	marble chips in cement
+thatching	new	Thatch	RoofingMaterial	BuildingMaterials.kif	material Straw
+thermal protection	alias	BuildingInsulation
+thermoplastic	new	Thermoplastic	Plastic	BuildingMaterials.kif
+thermoset membrane	alias	RoofingMembrane
+timber	reuse	Timber
+timber framing	new	TimberFrame	BuildingFrame	BuildingComponents.kif
+tongue and groove	new	TongueAndGrooveBoard	Lumber	BuildingMaterials.kif
+tpo	compositional	RoofingMembrane
+treated lumber	new	TreatedLumber	Lumber	BuildingMaterials.kif	rot resistance; modal tests
+trim	alias	Molding
+truss	reuse	Truss			structural truss, ElectricalEngineering.kif
+urbanite	new	Urbanite	Concrete	BuildingMaterials.kif	broken concrete reused
+veneer	reuse	Veneer
+vinyl roof membrane	compositional	RoofingMembrane
+wallpaper	reuse	Wallpaper
+wheat	skip-noise				thatch source plant
+white cedar	skip-species
+window	reuse	Window
+wire rope	reuse	StructuralCable			StructuralCable is wire rope
+wood	reuse	Wood
+wood fiber insulation	compositional	BuildingInsulation			material Wood
+wood finishing	skip-process
+wood shingle	new	WoodShingle	Shingle	BuildingMaterials.kif
+wood stain	new	WoodStain	Mixture	BuildingMaterials.kif	relate Paint
+woodwork	alias	ArchitecturalMillwork
+zinc	reuse	Zinc
+building material	new	BuildingMaterial	Object	BuildingMaterials.kif	root; parent to settle in phase 3 (role vs class)
+composite material	new	CompositeMaterial	Mixture	BuildingMaterials.kif
+structural member	new	StructuralMember	EngineeringComponent	BuildingComponents.kif	parent of beams, joists, studs
+beam	new	Beam	StructuralMember	BuildingComponents.kif
+tile	new	Tile	BoardOrBlock	BuildingMaterials.kif
+roof tile	new	RoofTile	Tile	BuildingMaterials.kif
+shingle	new	Shingle	RoofingMaterial	BuildingMaterials.kif
+underlayment	new	Underlayment	RoofingMaterial	BuildingMaterials.kif
+roofing membrane	new	RoofingMembrane	RoofingMaterial	BuildingMaterials.kif
+liquid roofing	new	LiquidRoofing	RoofingMaterial	BuildingMaterials.kif
+metal roof	new	MetalRoof	Roof	BuildingComponents.kif
+sheet metal	new	SheetMetal	MetallicAlloy	BuildingMaterials.kif	check parent: also pure metals
+wall covering	new	WallCovering	Artifact	BuildingComponents.kif
+floor covering	new	FloorCovering	Artifact	BuildingComponents.kif
+concrete block	new	ConcreteBlock	BoardOrBlock	BuildingMaterials.kif	termFormat CMU, cinder block
+reinforced concrete	new	ReinforcedConcrete	Concrete	BuildingMaterials.kif	contains Rebar
+doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif
+slate	new	Slate	Rock	BuildingMaterials.kif	also a gap in the coverage check
+granite	new	Granite	Rock	BuildingMaterials.kif	coverage-check gap
+limestone	new	Limestone	Rock	BuildingMaterials.kif	coverage-check gap
+sandstone	new	Sandstone	Rock	BuildingMaterials.kif	coverage-check gap
+pipe	new	Pipe	Tube	BuildingComponents.kif	check Tube exists; coverage-check gap
+building code	new	BuildingCode	Policy	BuildingComponents.kif	PrescriptiveContent like Constitution; check Law.kif; deontic tests
+gypsum	reuse	Gypsum			legacy Cement.kif; brought in under D1
+pound per square inch	new	PoundForcePerSquareInch	CompositeUnitOfMeasure	BuildingMaterials.kif	instance, not subclass; psi for concrete-strength unit tests
