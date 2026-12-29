@@ -1,0 +1,419 @@
+;; ===========================================================================
+;; BuildingComponents.kif
+;;
+;; An ontology of building components that extends SUMO: framing members,
+;; floors, stairs and building codes.  Terms were taken from the Wikipedia
+;; "List of building materials"
+;; <https://en.wikipedia.org/wiki/List_of_building_materials> (revision
+;; 1386218326) and the articles it links to.  The articles used, with the
+;; revision of each, are Joist (1359308920), Rafter (1388139796), Wall stud
+;; (1378679622), Floor (1391412822), Staircase (1393708188), Stairs
+;; (1393057680), Beam (structure) (1359179589) and Building code
+;; (1384485444).  Documentation marked [from Wikipedia] uses or adapts
+;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
+;; 4.0 License.
+;;
+;; Terms that SUMO already defines (Wall, Floor, Ceiling, Roof, Stairway,
+;; Truss, Policy, policyOwner, conforms, confersNorm, ...) are reused, not
+;; redefined.  This file depends on Merge.kif, Mid-level-ontology.kif,
+;; Geography.kif (for Stone), ElectricalEngineering.kif (for Truss) and
+;; BuildingMaterials.kif.
+;;
+;; Access to and use of these products is governed by the GNU General Public
+;; License <http://www.gnu.org/copyleft/gpl.html>.  By using these products,
+;; you agree to be bound by the terms of the GPL.
+;;
+;; Author: Adam Pease
+;;
+;; We ask that people using or referencing this work cite our primary paper
+;; and book:
+;;
+;; Niles, I., and Pease, A.  2001.  Towards a Standard Upper Ontology.  In
+;; Proceedings of the 2nd International Conference on Formal Ontology in
+;; Information Systems (FOIS-2001), Chris Welty and Barry Smith, eds,
+;; Ogunquit, Maine, October 17-19, 2001.  See also http://www.ontologyportal.org
+;;
+;; Pease, A., (2011). Ontology: A Practical Guide. Articulate Software Press,
+;; Angwin, CA. ISBN 978-1-889455-10-5.
+;;
+;; Written with the help of a Frontier model LLM.
+;; ===========================================================================
+
+;; ---------------------------------------------------------------------------
+;; Framing members
+;; ---------------------------------------------------------------------------
+
+(subclass StructuralMember Artifact)
+(subclass StructuralMember CorpuscularObject)
+(documentation StructuralMember EnglishWrittenLanguage "A long and thin
+(&%LongAndThin) &%Artifact, such as a &%Beam, a &%Joist, a &%Rafter or a
+&%WallStud, that is made to be a part of the frame of a
+&%StationaryArtifact that a &%Human builds.  A &%Truss is built of such
+members.")
+(termFormat EnglishWrittenLanguage StructuralMember "structural member")
+(termFormat EnglishWrittenLanguage StructuralMember "framing member")
+(relatedInternalConcept StructuralMember Truss)
+
+(=>
+  (instance ?M StructuralMember)
+  (attribute ?M LongAndThin))
+
+(=>
+  (instance ?M StructuralMember)
+  (hasPurpose ?M
+    (exists (?C ?H ?S)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?M)
+        (instance ?S StationaryArtifact)
+        (result ?C ?S)
+        (part ?M ?S)))))
+
+(=>
+  (instance ?M StructuralMember)
+  (capability Constructing resource ?M))
+
+(subclass Beam StructuralMember)
+(documentation Beam EnglishWrittenLanguage "A &%StructuralMember designed to
+carry loads across its long axis, as opposed to a column, which carries a
+load along its length.  Historically a beam is a squared timber, but it may
+also be made of &%Steel or &%Stone.  In light frame construction &%Joists
+may rest on beams. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Beam "beam")
+(termFormat EnglishWrittenLanguage Beam "girder")
+
+(=>
+  (instance ?B Beam)
+  (modalAttribute
+    (material Wood ?B) Possibility))
+
+(=>
+  (instance ?B Beam)
+  (modalAttribute
+    (material Steel ?B) Possibility))
+
+(=>
+  (instance ?B Beam)
+  (modalAttribute
+    (material Stone ?B) Possibility))
+
+(=>
+  (instance ?B Beam)
+  (modalAttribute
+    (exists (?J)
+      (and
+        (instance ?J Joist)
+        (meetsSpatially ?J ?B)))
+    Possibility))
+
+(subclass Joist StructuralMember)
+(documentation Joist EnglishWrittenLanguage "A horizontal &%StructuralMember
+used in framing to span an open space under a &%Floor or over a
+&%Ceiling.  In a floor, joists stiffen the &%Subfloor that rests on them.
+A joist may be made of &%Wood or &%Steel. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Joist "joist")
+(termFormat EnglishWrittenLanguage Joist "floor joist")
+(relatedInternalConcept Joist Beam)
+
+(=>
+  (instance ?J Joist)
+  (exists (?F)
+    (and
+      (or
+        (instance ?F Floor)
+        (instance ?F Ceiling))
+      (part ?J ?F))))
+
+(=>
+  (and
+    (instance ?J Joist)
+    (instance ?F Floor)
+    (part ?J ?F))
+  (exists (?S)
+    (and
+      (instance ?S Subfloor)
+      (part ?S ?F)
+      (meetsSpatially ?S ?J))))
+
+(=>
+  (instance ?J Joist)
+  (modalAttribute
+    (material Wood ?J) Possibility))
+
+(=>
+  (instance ?J Joist)
+  (modalAttribute
+    (material Steel ?J) Possibility))
+
+(subclass Rafter StructuralMember)
+(documentation Rafter EnglishWrittenLanguage "One of a series of sloped
+&%StructuralMembers of a &%Roof that run from its ridge down to the top of
+the walls and support the roof covering.  In a &%House, rafters are normally
+made of &%Wood. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Rafter "rafter")
+(relatedInternalConcept Rafter Truss)
+
+(=>
+  (instance ?R Rafter)
+  (exists (?ROOF)
+    (and
+      (instance ?ROOF Roof)
+      (part ?R ?ROOF))))
+
+(=>
+  (and
+    (instance ?R Rafter)
+    (part ?R ?ROOF)
+    (instance ?ROOF Roof)
+    (part ?ROOF ?B)
+    (instance ?B House))
+  (modalAttribute
+    (material Wood ?R) Likely))
+
+(subclass WallStud StructuralMember)
+(documentation WallStud EnglishWrittenLanguage "A vertical
+&%StructuralMember in the frame of a &%Wall, running between the wall's top
+and bottom plates.  &%Wood is the most common material for studs, and
+&%Steel is also used. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage WallStud "wall stud")
+(termFormat EnglishWrittenLanguage WallStud "stud")
+
+(=>
+  (instance ?S WallStud)
+  (exists (?W)
+    (and
+      (instance ?W Wall)
+      (part ?S ?W))))
+
+(=>
+  (instance ?S WallStud)
+  (modalAttribute
+    (material Wood ?S) Likely))
+
+(=>
+  (instance ?S WallStud)
+  (modalAttribute
+    (material Steel ?S) Possibility))
+
+(disjoint Joist Rafter)
+(disjoint Joist WallStud)
+(disjoint Rafter WallStud)
+
+;; ---------------------------------------------------------------------------
+;; Floors
+;; ---------------------------------------------------------------------------
+
+(subclass Subfloor StationaryArtifact)
+(documentation Subfloor EnglishWrittenLanguage "The layer of a &%Floor that
+gives it its support, under the floor covering.  A subfloor rests on the
+&%Joists of the floor, and it is usually made of sheets of &%Plywood or
+&%OrientedStrandBoard. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Subfloor "subfloor")
+(relatedInternalConcept Subfloor Floor)
+
+(=>
+  (instance ?S Subfloor)
+  (exists (?F)
+    (and
+      (instance ?F Floor)
+      (part ?S ?F))))
+
+(=>
+  (instance ?S Subfloor)
+  (modalAttribute
+    (exists (?P)
+      (and
+        (or
+          (instance ?P Plywood)
+          (instance ?P OrientedStrandBoard))
+        (part ?P ?S)))
+    Likely))
+
+;; ---------------------------------------------------------------------------
+;; Stairs
+;; ---------------------------------------------------------------------------
+
+(subclass StairStep StationaryArtifact)
+(documentation StairStep EnglishWrittenLanguage "One step of a &%Stairway.
+A step is made of a &%StairTread, which a person steps on, and usually a
+&%StairRiser, the near-vertical piece between one step and the next; a stair
+without risers is called an open-riser stair.  The rise of a step
+(&%stepRise) is what a person climbs with each step. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage StairStep "step")
+(termFormat EnglishWrittenLanguage StairStep "stair")
+
+(=>
+  (instance ?S StairStep)
+  (exists (?W)
+    (and
+      (instance ?W Stairway)
+      (part ?S ?W))))
+
+(=>
+  (instance ?S StairStep)
+  (exists (?T)
+    (and
+      (instance ?T StairTread)
+      (part ?T ?S))))
+
+(=>
+  (instance ?S StairStep)
+  (modalAttribute
+    (not
+      (exists (?R)
+        (and
+          (instance ?R StairRiser)
+          (part ?R ?S))))
+    Possibility))
+
+(subclass StairTread StationaryArtifact)
+(documentation StairTread EnglishWrittenLanguage "The part of a &%StairStep
+that a person steps on when climbing or going down a &%Stairway. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage StairTread "tread")
+(termFormat EnglishWrittenLanguage StairTread "stair tread")
+
+(=>
+  (instance ?T StairTread)
+  (exists (?S)
+    (and
+      (instance ?S StairStep)
+      (part ?T ?S))))
+
+(=>
+  (instance ?T StairTread)
+  (hasPurpose ?T
+    (exists (?A ?H)
+      (and
+        (instance ?A Ambulating)
+        (instance ?H Human)
+        (agent ?A ?H)
+        (located ?H ?T)))))
+
+(subclass StairRiser StationaryArtifact)
+(documentation StairRiser EnglishWrittenLanguage "The near-vertical part of
+a &%StairStep that fills the space between one &%StairTread and the next.
+Its height is less than or equal to the &%stepRise, because the rise also
+counts the thickness of the tread. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage StairRiser "riser")
+(termFormat EnglishWrittenLanguage StairRiser "stair riser")
+
+(=>
+  (instance ?R StairRiser)
+  (exists (?S)
+    (and
+      (instance ?S StairStep)
+      (part ?R ?S))))
+
+(=>
+  (instance ?R StairRiser)
+  (exists (?T)
+    (and
+      (instance ?T StairTread)
+      (meetsSpatially ?R ?T))))
+
+(disjoint StairTread StairRiser)
+
+(instance stepRise BinaryPredicate)
+(instance stepRise SingleValuedRelation)
+(domain stepRise 1 StairStep)
+(domain stepRise 2 LengthMeasure)
+(documentation stepRise EnglishWrittenLanguage "(&%stepRise ?STEP ?LENGTH)
+means that the vertical distance from the top of the &%StairTread of the
+&%StairStep ?STEP to the top of the tread of the next step is ?LENGTH.  It is
+the distance a person moves up with each step.  It is not the height of the
+&%StairRiser, which leaves out the thickness of the tread. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage stepRise "rise")
+(termFormat EnglishWrittenLanguage stepRise "rise height")
+
+(=>
+  (and
+    (stepRise ?S ?L1)
+    (stepRise ?S ?L2))
+  (equal ?L1 ?L2))
+
+(=>
+  (and
+    (stepRise ?S ?RISE)
+    (instance ?RISE LengthMeasure)
+    (equal ?RISE
+      (MeasureFn ?N ?U))
+    (instance ?R StairRiser)
+    (part ?R ?S)
+    (height ?R ?H)
+    (instance ?H LengthMeasure)
+    (equal ?H
+      (MeasureFn ?M ?U)))
+  (lessThanOrEqualTo ?M ?N))
+
+;; ---------------------------------------------------------------------------
+;; Building codes
+;; ---------------------------------------------------------------------------
+
+(subclass BuildingCode Policy)
+(documentation BuildingCode EnglishWrittenLanguage "A &%Policy that sets the
+standards for building &%Buildings and other &%StationaryArtifacts.  A
+building code becomes law (&%Law) where it is adopted by a
+&%Government, and an object that does not meet one of its limits, such as the
+&%maximumStepRise, does not conform (&%conforms) to it. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage BuildingCode "building code")
+(termFormat EnglishWrittenLanguage BuildingCode "building regulations")
+(termFormat EnglishWrittenLanguage BuildingCode "building control")
+(relatedInternalConcept BuildingCode Constructing)
+
+(=>
+  (and
+    (instance ?C BuildingCode)
+    (policyOwner ?G ?C)
+    (instance ?G Government))
+  (property ?C Law))
+
+(instance maximumStepRise BinaryPredicate)
+(domain maximumStepRise 1 BuildingCode)
+(domain maximumStepRise 2 LengthMeasure)
+(documentation maximumStepRise EnglishWrittenLanguage "(&%maximumStepRise
+?CODE ?LENGTH) means that the &%BuildingCode ?CODE forbids (&%Prohibition)
+building a &%StairStep whose &%stepRise is more than ?LENGTH.  The
+&%Organization that adopts the code (&%policyOwner) confers that norm, and a
+step that rises more than ?LENGTH does not conform (&%conforms) to the
+code.")
+(termFormat EnglishWrittenLanguage maximumStepRise "maximum step rise")
+(termFormat EnglishWrittenLanguage maximumStepRise "maximum riser height")
+
+(=>
+  (and
+    (maximumStepRise ?C ?MAX)
+    (holdsDuring ?T
+      (policyOwner ?A ?C)))
+  (holdsDuring ?T
+    (confersNorm ?A Prohibition
+      (exists (?B ?S ?RISE ?N ?M ?U)
+        (and
+          (instance ?B Constructing)
+          (instance ?S StairStep)
+          (result ?B ?S)
+          (stepRise ?S ?RISE)
+          (instance ?RISE LengthMeasure)
+          (equal ?RISE
+            (MeasureFn ?N ?U))
+          (equal ?MAX
+            (MeasureFn ?M ?U))
+          (greaterThan ?N ?M))))))
+
+(=>
+  (and
+    (maximumStepRise ?C ?MAX)
+    (instance ?MAX LengthMeasure)
+    (equal ?MAX
+      (MeasureFn ?M ?U))
+    (instance ?S StairStep)
+    (stepRise ?S ?RISE)
+    (instance ?RISE LengthMeasure)
+    (equal ?RISE
+      (MeasureFn ?N ?U))
+    (greaterThan ?N ?M))
+  (not
+    (conforms ?S ?C)))

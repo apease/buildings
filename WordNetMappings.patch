@@ -1,5 +1,14 @@
---- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 18:56:09.670069928 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 19:52:35.089679839 -0800
+--- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.288766196 -0800
+@@ -15140,7 +15140,7 @@
+ 02815600 06 n 02 beads 0 string_of_beads 0 003 @ 04338359 n 0000 ~ 04109335 n 0000 ~ 04549407 n 0000 | several beads threaded together on a string &%ArtWork+
+ 02815749 06 n 01 beaker 0 001 @ 03147509 n 0000 | a cup (usually without a handle) &%Artifact+
+ 02815834 06 n 01 beaker 1 001 @ 03593526 n 0000 | a flatbottomed jar made of glass or plastic; used for chemistry &%Artifact+
+-02815950 06 n 01 beam 0 018 @ 04341414 n 0000 @ 03932203 n 0000 ~ 02884859 n 0000 ~ 02953056 n 0000 ~ 03437941 n 0000 ~ 03502897 n 0000 ~ 03503233 n 0000 ~ 03601840 n 0000 ~ 03609542 n 0000 ~ 03609959 n 0000 ~ 04045644 n 0000 ~ 04088982 n 0000 ~ 04089152 n 0000 ~ 04204468 n 0000 ~ 04433377 n 0000 ~ 04436185 n 0000 ~ 04475496 n 0000 %s 15098161 n 0000 | long thick piece of wood or metal or concrete, etc., used in construction &%BoardOrBlock+
++02815950 06 n 01 beam 0 018 @ 04341414 n 0000 @ 03932203 n 0000 ~ 02884859 n 0000 ~ 02953056 n 0000 ~ 03437941 n 0000 ~ 03502897 n 0000 ~ 03503233 n 0000 ~ 03601840 n 0000 ~ 03609542 n 0000 ~ 03609959 n 0000 ~ 04045644 n 0000 ~ 04088982 n 0000 ~ 04089152 n 0000 ~ 04204468 n 0000 ~ 04433377 n 0000 ~ 04436185 n 0000 ~ 04475496 n 0000 %s 15098161 n 0000 | long thick piece of wood or metal or concrete, etc., used in construction &%Beam=
+ 02816381 06 n 01 beam 2 001 @ 04213626 n 0000 | the broad side of a ship; "they sighted land on the port beam" &%Device+
+ 02816494 06 n 01 beam_balance 0 002 @ 02777100 n 0000 ~ 02708555 n 0000 | a balance consisting of a lever with two equal arms and a pan suspended from each arm &%Device+
+ 02816656 06 n 01 beanbag 0 001 @ 02773037 n 0000 | a small cloth bag filled with dried beans; thrown in games &%Bag+
 @@ -16461,7 +16461,7 @@
  03031422 06 n 03 cigar_lighter 0 cigarette_lighter 0 pocket_lighter 0 001 @ 03666591 n 0000 | a lighter for cigars or cigarettes &%Device+
  03031553 06 n 02 cimetidine 0 Tagamet 0 003 @ 03522239 n 0000 @ 14778019 n 0000 ;u 06845599 n 0201 | a drug (trade name Tagamet) used to treat peptic ulcers by decreasing the secretion of stomach acid &%Antacid+
@@ -18,6 +27,24 @@
  03331599 06 n 02 fiber_optic_cable 0 fibre_optic_cable 0 003 @ 02934168 n 0000 #p 03331820 n 0000 %p 03852031 n 0000 | a cable made of optical fibers that can transmit large amounts of information at the speed of light &%FiberOpticCable=
  03331820 06 n 03 fiber-optic_transmission_system 0 fibre-optic_transmission_system 0 FOTS 0 002 @ 03077958 n 0000 %p 03331599 n 0000 | a communication system using fiber optic cables &%CommunicationSystem+
  03332005 06 n 01 fiberscope 0 002 @ 03739693 n 0000 %p 03852031 n 0000 | a flexible medical instrument involving fiber optics that is used to examine internal organs &%Device+
+@@ -18823,7 +18823,7 @@
+ 03437581 06 n 01 gimbal 0 001 @ 02729965 n 0000 | an appliance that allows an object (such as a ship's compass) to remain horizontal even as its support tips &%Device+
+ 03437741 06 n 01 gingham 0 001 @ 03309808 n 0000 | a clothing fabric in a plaid weave &%Fabric+
+ 03437829 06 n 02 girandole 0 girandola 0 001 @ 02948557 n 0000 | an ornate candle holder; often with a mirror &%Device+
+-03437941 06 n 01 girder 0 002 @ 02815950 n 0000 ~ 03556173 n 0000 | a beam made usually of steel; a main support in a structure &%BoardOrBlock+
++03437941 06 n 01 girder 0 002 @ 02815950 n 0000 ~ 03556173 n 0000 | a beam made usually of steel; a main support in a structure &%Beam+
+ 03438071 06 n 05 girdle 1 cincture 0 sash 1 waistband 0 waistcloth 0 002 @ 02784218 n 0000 ~ 03147397 n 0000 | a band of material around the waist that strengthens a skirt or trousers &%Clothing+
+ 03438257 06 n 02 glass 0 drinking_glass 0 017 @ 03094503 n 0000 + 00188580 v 0101 ~ 02823750 n 0000 ~ 02918831 n 0000 ~ 03443371 n 0000 ~ 03518135 n 0000 ~ 03676623 n 0000 ~ 03890233 n 0000 ~ 04119360 n 0000 ~ 04147291 n 0000 ~ 04168472 n 0000 ~ 04206225 n 0000 ~ 04249882 n 0000 ~ 04496872 n 0000 ~ 04559910 n 0000 ~ 04592099 n 0000 %p 14881303 n 0000 | a container for holding liquids while drinking &%Cup=
+ 03438661 06 n 01 glass 4 002 @ 03439064 n 0000 + 00188580 v 0101 | glassware collectively; "She collected old glass" &%Artifact+
+@@ -19808,7 +19808,7 @@
+ 03601335 06 n 01 joint 2 002 @ 04286128 n 0000 ~ 03603199 n 0000 | a disreputable place of entertainment &%StationaryArtifact+
+ 03601442 06 n 02 Joint_Direct_Attack_Munition 0 JDAM 0 001 @ 03465818 n 0000 | a pinpoint bomb guidance device that can be strapped to a gravity bomb thus converting dumb bombs into smart bombs &%EngineeringComponent+
+ 03601638 06 n 04 jointer 0 jointer_plane 0 jointing_plane 0 long_plane 0 002 @ 03954731 n 0000 + 02354287 v 0101 | a long carpenter's plane used to shape the edges of boards so they will fit together &%Planer+
+-03601840 06 n 01 joist 0 003 @ 02815950 n 0000 ~ 03366974 n 0000 ~ 04483584 n 0000 | beam used to support floors or roofs &%EngineeringComponent+
++03601840 06 n 01 joist 0 003 @ 02815950 n 0000 ~ 03366974 n 0000 ~ 04483584 n 0000 | beam used to support floors or roofs &%Joist=
+ 03601964 06 n 01 joker 0 001 @ 03963982 n 0000 | a playing card that is usually printed with a picture of a jester &%PlayingCard+
+ 03602081 06 n 02 jolly_boat 0 jolly 0 001 @ 04612504 n 0000 | a yawl used by a ship's sailors for general work &%TransportationDevice+
+ 03602194 06 n 01 jorum 0 001 @ 02881193 n 0000 | a large drinking bowl &%Bowl+
 @@ -21997,7 +21997,7 @@
  03970673 06 n 02 plutonium_trigger 0 plutonium_pit 0 002 @ 04483073 n 0000 #p 02753044 n 0000 | a steel or beryllium sphere containing plutonium 239 that triggers nuclear fission when compressed by explosives &%Device+
  03970884 06 n 01 ply 0 002 @ 03650173 n 0000 ;u 06307152 n 0000 | (usually in combinations) one of several layers of cloth or paper or wood as in plywood &%Object+
@@ -27,6 +54,60 @@
  03971321 06 n 01 pneumatic_drill 0 001 @ 03995372 n 0000 | a power drill powered by compressed air &%Device+
  03971422 06 n 02 pneumatic_tire 0 pneumatic_tyre 0 010 @ 04440749 n 0000 #p 02974003 n 0000 #p 02836035 n 0000 %p 02977822 n 0000 ~ 03359950 n 0000 %p 03573005 n 0000 ~ 04040247 n 0000 ~ 04252814 n 0000 %p 04477091 n 0000 ~ 04494762 n 0000 | a tire made of reinforced rubber and filled with compressed air; used on motor vehicles and bicycles etc &%Tire+
  03971771 06 n 02 pneumococcal_vaccine 0 Pneumovax 0 002 @ 04517535 n 0000 ;u 06845599 n 0201 | vaccine (trade name Pneumovax) effective against the 23 most common strains of pneumococcus &%Vaccine+
+@@ -22437,7 +22437,7 @@
+ 04045085 06 n 01 radio_transmitter 0 003 @ 04472726 n 0000 #p 04041544 n 0000 ~ 04269668 n 0000 | transmitter that is the part of a radio system that transmits signals &%RadioTransmitter=
+ 04045255 06 n 02 radome 0 radar_dome 0 002 @ 03546766 n 0000 #p 02691156 n 0000 | a housing for a radar antenna; transparent to radio waves &%EngineeringComponent+
+ 04045397 06 n 01 raft 0 006 @ 03364340 n 0000 + 01654156 v 0101 + 01842508 v 0101 + 01949966 v 0101 ~ 02783900 n 0000 ~ 03663781 n 0000 | a flat float (usually made of logs or planks) that can be used for transport or as a platform for swimmers &%TransportationDevice+
+-04045644 06 n 03 rafter 0 balk 0 baulk 0 002 @ 02815950 n 0000 + 02337870 v 0101 | one of several parallel sloping beams that support a roof &%EngineeringComponent+
++04045644 06 n 03 rafter 0 balk 0 baulk 0 002 @ 02815950 n 0000 + 02337870 v 0101 | one of several parallel sloping beams that support a roof &%Rafter=
+ 04045787 06 n 01 raft_foundation 0 001 @ 03387016 n 0000 | a foundation (usually on soft ground) consisting of an extended layer of reinforced concrete &%StationaryArtifact+
+ 04045941 06 n 05 rag 0 shred 0 tag 1 tag_end 0 tatter 0 003 @ 03932670 n 0000 + 01573891 v 0201 ~ 03942397 n 0000 | a small piece of cloth or paper &%Fabric+
+ 04046091 06 n 01 ragbag 0 001 @ 02773037 n 0000 | a bag in which rags are kept &%Bag+
+@@ -22719,7 +22719,7 @@
+ 04094250 06 n 01 ripping_bar 0 002 @ 03659292 n 0000 %p 04094438 n 0000 | a steel lever with one end formed into a ripping chisel and the other a gooseneck with a claw for pulling nails &%Lever+
+ 04094438 06 n 01 ripping_chisel 0 002 @ 03020692 n 0000 #p 04094250 n 0000 | a long chisel with a slightly bent cutting end; used for heavy prying or cleaning mortises &%CuttingDevice+
+ 04094608 06 n 02 ripsaw 0 splitsaw 0 001 @ 03488188 n 0000 | a handsaw for cutting with the grain of the wood &%Device+
+-04094720 06 n 01 riser 0 002 @ 04341414 n 0000 #p 04314914 n 0000 | structural member consisting of the vertical part of a stair or step &%Artifact+
++04094720 06 n 01 riser 0 002 @ 04341414 n 0000 #p 04314914 n 0000 | structural member consisting of the vertical part of a stair or step &%StairRiser=
+ 04094859 06 n 04 riser 1 riser_pipe 0 riser_pipeline 0 riser_main 0 001 @ 03944672 n 0000 | a vertical pipe in a building &%Device+
+ 04094983 06 n 02 ritonavir 0 Norvir 0 001 @ 04013993 n 0000 | a protease inhibitor (trade name Norvir) used in treating HIV &%Medicine+
+ 04095109 06 n 01 Ritz 0 002 @ 03542333 n 0000 ;u 07075172 n 0000 | an ostentatiously elegant hotel &%TravelerAccommodation@
+@@ -23026,7 +23026,7 @@
+ 04142731 06 n 02 scanner 0 electronic_scanner 0 002 @ 03181293 n 0000 + 01318659 v 0101 | a radio receiver that moves automatically across some selected range of frequencies looking for some signal or condition; "they used scanners to monitor police radio channels" &%ReceiverDevice+
+ 04142999 06 n 01 scanner 1 002 @ 03207305 n 0000 + 01318659 v 0101 | a radar dish that rotates or oscillates in order to scan a broad area &%Device+
+ 04143140 06 n 03 scanner 2 digital_scanner 0 image_scanner 0 003 @ 03277771 n 0000 @ 03163973 n 0000 + 01855447 v 0101 | an electronic device that generates a digital representation of an image for data input to a computer &%ComputerInputDevice+
+-04143365 06 n 02 scantling 0 stud 0 003 @ 04515129 n 0000 #p 02913152 n 0000 + 01358023 v 0201 | an upright in house framing &%EngineeringComponent+
++04143365 06 n 02 scantling 0 stud 0 003 @ 04515129 n 0000 #p 02913152 n 0000 + 01358023 v 0201 | an upright in house framing &%WallStud=
+ 04143492 06 n 02 scapular 0 scapulary 0 002 @ 03419014 n 0000 #p 03781467 n 0000 | garment consisting of a long wide piece of woolen cloth worn over the shoulders with an opening for the head; part of a monastic habit &%Clothing+
+ 04143712 06 n 05 scarecrow 0 straw_man 0 strawman 0 bird-scarer 0 scarer 0 002 @ 03265874 n 0000 + 01779165 v 0503 | an effigy in the shape of a man to frighten birds away from seeds &%Device+
+ 04143897 06 n 01 scarf 0 013 @ 03419014 n 0000 + 00051060 v 0101 ~ 03325584 n 0000 ~ 03332173 n 0000 ~ 03610992 n 0000 ~ 03635236 n 0000 ~ 03719743 n 0000 ~ 03797182 n 0000 ~ 03900028 n 0000 ~ 04060448 n 0000 ~ 04122262 n 0000 ~ 04325704 n 0000 ~ 04495698 n 0000 | a garment worn around the head or neck or shoulders for warmth or decoration &%Clothing+
+@@ -24078,7 +24078,7 @@
+ 04314522 06 n 01 Sten_gun 0 002 @ 04347519 n 0000 ;r 08860123 n 0000 | a lightweight British submachine gun &%Gun+
+ 04314632 06 n 01 stenograph 0 001 @ 04505036 n 0000 | a machine for typewriting shorthand characters &%Device+
+ 04314735 06 n 01 stent 0 001 @ 04493505 n 0000 | a slender tube inserted inside a tubular body part (as a blood vessel) to provide support during and after surgical anastomosis &%Tube+
+-04314914 06 n 02 step 0 stair 0 006 @ 04359589 n 0000 #p 04298308 n 0000 + 02330247 v 0101 ~ 03105810 n 0000 %p 04094720 n 0000 %p 04476831 n 0000 | support consisting of a place to rest the foot while ascending or descending a stairway; "he paused on the bottom step" &%Device+
++04314914 06 n 02 step 0 stair 0 006 @ 04359589 n 0000 #p 04298308 n 0000 + 02330247 v 0101 ~ 03105810 n 0000 %p 04094720 n 0000 %p 04476831 n 0000 | support consisting of a place to rest the foot while ascending or descending a stairway; "he paused on the bottom step" &%StairStep=
+ 04315185 06 n 01 step 1 002 @ 02852523 n 0000 + 01256487 v 0101 | a solid block joined to the beams in which the heel of a ship's mast or capstan is fixed &%BoardOrBlock+
+ 04315342 06 n 01 step-down_transformer 0 001 @ 04471315 n 0000 | a transformer that reduces voltage &%ElectricalTransformer+
+ 04315444 06 n 02 stepper 0 stepping_motor 0 001 @ 03789946 n 0000 | a motor (especially an electric motor) that moves or rotates in small discrete steps &%StepperMotor=
+@@ -24229,7 +24229,7 @@
+ 04340935 06 n 02 stronghold 0 fastness 0 006 @ 03171356 n 0000 ~ 02806088 n 0000 ~ 02854378 n 0000 ~ 03525372 n 0000 ~ 03610098 n 0000 ~ 04066388 n 0000 | a strongly fortified defensive structure &%StationaryArtifact+
+ 04341133 06 n 01 strongroom 0 003 @ 04329477 n 0000 ;r 08860123 n 0000 ~ 04523831 n 0000 | a burglarproof and fireproof room in which valuables are kept &%Room+
+ 04341288 06 n 01 strop 0 003 @ 04333129 n 0000 @ 04185071 n 0000 + 01246959 v 0101 | a leather strap used to sharpen razors &%Strap+
+-04341414 06 n 01 structural_member 0 009 @ 04359589 n 0000 #p 04341686 n 0000 ~ 02815950 n 0000 ~ 02886599 n 0000 ~ 03960490 n 0000 ~ 04094720 n 0000 ~ 04220036 n 0000 ~ 04476831 n 0000 ~ 04515129 n 0000 | support that is a constituent part of any structure or building &%Device+
++04341414 06 n 01 structural_member 0 009 @ 04359589 n 0000 #p 04341686 n 0000 ~ 02815950 n 0000 ~ 02886599 n 0000 ~ 03960490 n 0000 ~ 04094720 n 0000 ~ 04220036 n 0000 ~ 04476831 n 0000 ~ 04515129 n 0000 | support that is a constituent part of any structure or building &%StructuralMember=
+ 04341686 06 n 02 structure 0 construction 0 068 @ 00021939 n 0000 ~ 02687821 n 0000 ~ 02699494 n 0000 ~ 02733213 n 0000 ~ 02733524 n 0000 ~ 02735688 n 0000 ~ 02777734 n 0000 ~ 02777927 n 0000 ~ 02797535 n 0000 ~ 02857365 n 0000 ~ 02861886 n 0000 ~ 02898711 n 0000 ~ 02913152 n 0000 ~ 02914991 n 0000 ~ 02983357 n 0000 ~ 03065424 n 0000 ~ 03071160 n 0000 ~ 03074380 n 0000 ~ 03109693 n 0000 ~ 03135532 n 0000 ~ 03167337 n 0000 ~ 03171356 n 0000 ~ 03222318 n 0000 ~ 03290195 n 0000 ~ 03295140 n 0000 ~ 03297735 n 0000 ~ 03319296 n 0000 ~ 03365991 n 0000 %p 03387016 n 0000 ~ 03388043 n 0000 ~ 03466027 n 0000 ~ 03545756 n 0000 ~ 03546340 n 0000 ~ 03548626 n 0000 ~ 03603442 n 0000 ~ 03635932 n 0000 ~ 03638321 n 0000 ~ 03688943 n 0000 ~ 03725717 n 0000 ~ 03743902 n 0000 ~ 03792048 n 0000 ~ 03839993 n 0000 ~ 03894379 n 0000 %p 03960490 n 0000 ~ 03962525 n 0000 ~ 03984381 n 0000 ~ 03988926 n 0000 ~ 03999064 n 0000 ~ 04008947 n 0000 ~ 04019335 n 0000 ~ 04128413 n 0000 ~ 04176747 n 0000 ~ 04191595 n 0000 ~ 04200390 n 0000 ~ 04217882 n 0000 ~ 04295881 n 0000 %p 04341414 n 0000 ~ 04358874 n 0000 ~ 04361095 n 0000 ~ 04460130 n 0000 ~ 04471148 n 0000 ~ 04480141 n 0000 ~ 04523993 n 0000 ~ 04565039 n 0000 ~ 04573045 n 0000 ~ 04591359 n 0000 ~ 09218315 n 0000 ~ 13897996 n 0000 | a thing constructed; a complex entity constructed of many parts; "the structure consisted of a series of arches"; "she wore her hair in an amazing construction of whirls and ribbons" &%Artifact+
+ 04343148 06 n 01 strut 0 001 @ 02886599 n 0000 | brace consisting of a bar or rod used to resist longitudinal compression &%EngineeringComponent+
+ 04343272 06 n 01 stub_nail 0 001 @ 03804744 n 0000 | a short thick nail &%Nail+
+@@ -25029,7 +25029,7 @@
+ 04476259 06 n 01 tray 0 009 @ 04060904 n 0000 ~ 02698244 n 0000 ~ 02936176 n 0000 ~ 03012159 n 0000 ~ 03558739 n 0000 ~ 03572205 n 0000 ~ 04131929 n 0000 ~ 04399046 n 0000 ~ 04501837 n 0000 | an open receptacle for holding or displaying or serving articles or food &%Tray=
+ 04476526 06 n 01 tray_cloth 0 001 @ 04380617 n 0000 | table linen consisting of a small cloth for a tray &%Fabric+
+ 04476633 06 n 03 trazodone 0 trazodone_hydrochloride 0 Desyrel 0 002 @ 03829085 n 0000 ;u 06845599 n 0301 | oral antidepressant (trade name Desyrel) that is a nontricyclic drug used as a sedative &%Antidepressant+
+-04476831 06 n 01 tread 0 002 @ 04341414 n 0000 #p 04314914 n 0000 | structural member consisting of the horizontal part of a stair or step &%Artifact+
++04476831 06 n 01 tread 0 002 @ 04341414 n 0000 #p 04314914 n 0000 | structural member consisting of the horizontal part of a stair or step &%StairTread=
+ 04476972 06 n 01 tread 1 001 @ 03093792 n 0000 | the part (as of a wheel or shoe) that makes contact with the ground &%Artifact+
+ 04477091 06 n 01 tread 2 003 @ 04362025 n 0000 #p 03971422 n 0000 + 02309513 v 0101 | the grooved surface of a pneumatic tire &%Artifact+
+ 04477219 06 n 03 treadmill 0 treadwheel 0 tread-wheel 0 001 @ 03765561 n 0000 | a mill that is powered by men or animals walking on a circular belt or climbing steps &%Machine+
 @@ -25200,7 +25200,7 @@
  04503413 06 n 01 twin_bed 0 001 @ 02818832 n 0000 | one of a pair of identical beds &%SingleBed+
  04503499 06 n 01 twinjet 0 001 @ 03595860 n 0000 | a jet plane propelled by two jet engines &%JetAirplane+
@@ -36,6 +117,15 @@
  04503836 06 n 04 two-handed_saw 0 whipsaw 0 two-man_saw 0 lumberman's_saw 0 003 @ 04140064 n 0000 + 01559767 v 0201 ~ 03951800 n 0000 | a saw with handles at both ends; intended for use by two people &%Saw+
  04504038 06 n 01 two-man_tent 0 001 @ 04411264 n 0000 | a tent designed for occupancy by two persons &%Tent+
  04504141 06 n 03 two-piece 2 two-piece_suit 0 lounge_suit 0 001 @ 02925519 n 0000 | a business suit consisting of a matching jacket and skirt or trousers &%ClothingSuit+
+@@ -36106,7 +36106,7 @@
+ 06667792 10 n 01 legal_code 0 007 @ 06667317 n 0000 ;c 08441203 n 0000 ~ 06534659 n 0000 ~ 06534918 n 0000 ~ 06539178 n 0000 ~ 06668019 n 0000 ~ 06668147 n 0000 | a code of laws adopted by a state or nation; "a code of laws" &%Law+
+ 06668019 10 n 01 penal_code 0 002 @ 06667792 n 0000 ;c 08441203 n 0000 | the legal code governing crimes and their punishment &%Law+
+ 06668147 10 n 02 United_States_Code 0 U._S._Code 0 002 @ 06667792 n 0000 ;c 08441203 n 0000 | a consolidation and codification by subject matter of the general and permanent laws of the United States; is prepared and published by a unit of the United States House of Representatives &%Law+
+-06668432 10 n 01 building_code 0 002 @ 06667317 n 0000 ;c 08441203 n 0000 | set of standards established and enforced by local government for the structural safety of buildings &%Law+
++06668432 10 n 01 building_code 0 002 @ 06667317 n 0000 ;c 08441203 n 0000 | set of standards established and enforced by local government for the structural safety of buildings &%BuildingCode=
+ 06668611 10 n 01 dress_code 0 001 @ 06667317 n 0000 | a set of rules specifying the correct manner of dress while on the premises of the institution (or specifying what manner of dress is prohibited) &%NormativeAttribute+
+ 06668813 10 n 01 fire_code 0 002 @ 06667317 n 0000 ;c 08441203 n 0000 | set of standards established and enforced by government for fire prevention and safety in case of fire as in fire escapes etc &%Law+
+ 06669013 10 n 01 omerta 0 002 @ 06667317 n 0000 ;c 08245802 n 0000 | a code of silence practiced by the Mafia; a refusal to give evidence to the police about criminal activities &%Obligation+
 @@ -73478,7 +73478,7 @@
  13711060 23 n 04 standard_atmosphere 0 atmosphere 0 atm 0 standard_pressure 0 002 @ 13607985 n 0000 ~ 13780339 n 0000 | a unit of pressure: the pressure that will support a column of mercury 760 mm high at sea level and 0 degrees centigrade &%UnitOfMeasure@
  13711303 23 n 02 pascal 0 Pa 0 001 @ 13607985 n 0000 | a unit of pressure equal to one newton per square meter &%Pascal=

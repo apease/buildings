@@ -34,6 +34,47 @@ Secondary sources, fetched in phase 1 and pinned to a revision the same way:
   the tools part of the ontology, restricted to construction trades;
 - "List of commercially available roofing material" (See also), for roofing.
 
+Later source, used only after the Wikipedia sources above are finished
+(phase 8):
+
+- Washington State Building Code Council, 2021 International Building Code
+  insert pages (first printing),
+  <https://sbcc.wa.gov/sites/default/files/2023-04/2021%20IBC%20Insert%20Pages%201st%20Printing_0.pdf>.
+  It is to be read for the code provisions that building components must
+  meet, such as stair rise and tread limits, which become `BuildingCode`
+  limits and norm tests. Its license is checked before any text is used:
+  the IBC base text is the International Code Council's copyrighted work,
+  so unless the license allows more, provisions are restated in our own
+  words with a citation of the section, and no code text is copied.
+
+Test-question sources, used after the IBC provisions are formalized
+(phase 9). These are contractor-license and ICC certification practice
+exams, a guide to which code and material facts real exams ask about, and
+how hard the questions are:
+
+- Building Code Academy, free practice tests
+  <https://buildingcodeacademy.org/free-practice-test> and the practice
+  questions blog <https://buildingcodeacademy.org/blog/free-icc-practice-questions>
+  (2024 IBC and IRC, with worked calculations);
+- Building Code Masters, sample quizzes and PDF practice tests with code
+  section citations
+  <https://www.buildingcodemasters.com/post/free-icc-certifications-practice-test-2026-10-000-questions>;
+- Keystone Inspector Prep, B3 Building Plans Examiner practice test, 2021
+  IBC <https://keystoneinspectorprep.com/pages/free-icc-b3-practice-test-2021>;
+- GoConqr, ICC Building Codes and Standards (BC) exam quick check
+  <https://www.goconqr.com/en/exams/us/icc-building-codes-and-standards-examination/>;
+- Livesay Consulting, 2021 IBC chapter tests (5 free questions for each of
+  33 chapters) <https://tests.livesayconsulting.com/quiz/IBC-2021>;
+- ICC Digital Codes, free view-only IBC text for checking answers
+  <https://codes.iccsafe.org/content/IBCSTC2021P1> (the Study Companion
+  questions themselves are paid and are not used).
+
+These practice questions are other people's copyrighted work. They are
+used only to choose topics and difficulty. Each TQ is written from scratch
+as a SUMO scenario, with its answer checked against the code section it
+cites. No question, answer or explanation is copied, and the sites' terms
+of use are read before any of them are used.
+
 Uniclass 2015 (the October 2026 release, held locally in
 `~/Downloads/uniclass-all-2026-10`) is **not** a source. Its license forbids
 derivatives, so it is used only as a coverage check (section 5.5). No
@@ -222,6 +263,11 @@ above was by name and synonym only.
 - Codes: `BuildingCode`, only after checking existing legal and normative
   terms (`confersNorm`, `Law`, regulation-like classes in `Law.kif` and
   `Government.kif`).
+- Stairs (batch 3): `StairStep`, `StairTread`, `StairRiser` and the
+  relation `stepRise`. Building codes limit the rise of a step (top of one
+  tread to the top of the next), not the height of the riser board, so the
+  code limit is `maximumStepRise` over `stepRise`, and BLD088 below became
+  BLD049, phrased with `conforms`.
 
 ### 5.3 Tools and equipment (ConstructionTools.kif)
 
@@ -615,11 +661,13 @@ these show the shape and the difficulty spread, not final axioms.
 | 1 | Pin the article revisions; fetch linked articles and the tools list | `sources/` (done; linked-article revisions pinned, texts read per term in phases 3-5) |
 | 2 | Inventory every list entry: existing term, action, parent, frequency rank; review the legacy SigmaKEE files; first Uniclass coverage pass (section 5.5) adds missing everyday terms | `inventory.tsv`, `curation.tsv`, `reports/phase2-inventory.md`, `reports/legacy-sigmakee-review.md`, `reports/uniclass-coverage-1.md` (done; tier 1 reviewed, tiers 2 and 3 reviewed batch by batch in phases 4 and 5) |
 | 3 | Materials, highest-frequency first, in batches of about ten terms, each batch validated before the next | `BuildingMaterials.kif` (batch 1, engineered wood and dimensional lumber: `reports/batch1.md`; batch 2, concrete, masonry and wood decay: `reports/batch2.md`) |
-| 4 | Components and systems | `BuildingComponents.kif` |
+| 4 | Components and systems | `BuildingComponents.kif` (batch 3, framing members, subfloors, stairs and building codes: `reports/batch3.md`) |
 | 5 | Tools and equipment | `ConstructionTools.kif` |
 | 6 | WordNet mapping changes; second Uniclass coverage pass, which must leave no uncovered common-sense title without a stated reason | `WordNetMappings.patch`, `reports/uniclass-coverage-2.md` |
 | 7 | Tests, written alongside each batch, then a full run and report | `tests/Buildings/`, `reports/` |
-| 8 | Move into the sumo repository on a branch, with `config.xml` entries | sumo PR |
+| 8 | Building code provisions from the Washington State 2021 IBC insert pages (section 2), after the Wikipedia sources are done: code limits on the components already formalized, with norm and unit tests | `BuildingComponents.kif` additions, tests, `reports/` |
+| 9 | Test questions modeled on contractor-license and ICC practice exams (section 2): topics and difficulty taken from the exams, every TQ written from scratch and checked against the cited code section | `tests/Buildings/`, `reports/` |
+| 10 | Move into the sumo repository on a branch, with `config.xml` entries | sumo PR |
 
 Commits follow AGENTS s8: no assistant, model or vendor names anywhere;
 where attribution is needed the message ends with "Written with the help of
