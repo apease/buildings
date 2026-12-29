@@ -1,0 +1,357 @@
+;; ===========================================================================
+;; BuildingMaterials.kif
+;;
+;; An ontology of building materials and manufactured building stock that
+;; extends SUMO: engineered wood, lumber, masonry, concrete, finishes,
+;; roofing and insulation.  Terms were taken from the Wikipedia "List of
+;; building materials" <https://en.wikipedia.org/wiki/List_of_building_materials>
+;; (revision 1386218326), the "List of commercially available roofing
+;; materials" (revision 1391628144) and the articles they link to; the
+;; revision of each linked article used is recorded in
+;; sources/wikipedia-linked-revisions.tsv of the buildings repository.
+;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
+;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
+;;
+;; Terms that SUMO already defines (Concrete, Cement, Brick, Lumber, Timber,
+;; Wood, Veneer, Glue, Steel, Glass, Paint, Stone, ...) are reused, not
+;; redefined.  This file depends on Merge.kif, Mid-level-ontology.kif,
+;; Economy.kif and Transportation.kif.
+;;
+;; Access to and use of these products is governed by the GNU General Public
+;; License <http://www.gnu.org/copyleft/gpl.html>.  By using these products,
+;; you agree to be bound by the terms of the GPL.
+;;
+;; Author: Adam Pease
+;;
+;; We ask that people using or referencing this work cite our primary paper
+;; and book:
+;;
+;; Niles, I., and Pease, A.  2001.  Towards a Standard Upper Ontology.  In
+;; Proceedings of the 2nd International Conference on Formal Ontology in
+;; Information Systems (FOIS-2001), Chris Welty and Barry Smith, eds,
+;; Ogunquit, Maine, October 17-19, 2001.  See also http://www.ontologyportal.org
+;;
+;; Pease, A., (2011). Ontology: A Practical Guide. Articulate Software Press,
+;; Angwin, CA. ISBN 978-1-889455-10-5.
+;;
+;; Measurement conventions used in this file:
+;;   (width ?O (MeasureFn ?N Inch))      the widest side-to-side span of ?O
+;;   (thickness ?O (MeasureFn ?N Inch))  the smallest dimension of ?O
+;;
+;; Written with the help of a Frontier model LLM.
+;; ===========================================================================
+
+;; ---------------------------------------------------------------------------
+;; Building materials in general
+;; ---------------------------------------------------------------------------
+
+(subclass BuildingMaterial Object)
+(documentation BuildingMaterial EnglishWrittenLanguage "An &%Object whose
+purpose is to be a &%resource of &%Constructing, in which a &%Human makes a
+&%StationaryArtifact such as a &%Building, a &%Wall, a &%Floor or a &%Roof.
+A &%BuildingMaterial is defined by this use, not by what it is made of: it
+may be a &%Mixture such as &%Concrete or a shaped piece such as a &%Brick or
+a sheet of &%Plywood.")
+(termFormat EnglishWrittenLanguage BuildingMaterial "building material")
+(termFormat EnglishWrittenLanguage BuildingMaterial "construction material")
+(relatedInternalConcept BuildingMaterial Constructing)
+
+(=>
+  (instance ?M BuildingMaterial)
+  (hasPurpose ?M
+    (exists (?C ?H ?S)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?M)
+        (instance ?S StationaryArtifact)
+        (result ?C ?S)))))
+
+(=>
+  (instance ?M BuildingMaterial)
+  (capability Constructing resource ?M))
+
+(subclass Concrete BuildingMaterial)
+(subclass Brick BuildingMaterial)
+(subclass Lumber BuildingMaterial)
+
+;; ---------------------------------------------------------------------------
+;; Dimensions
+;; ---------------------------------------------------------------------------
+
+(instance thickness BinaryPredicate)
+(instance thickness SingleValuedRelation)
+(subrelation thickness linearExtent)
+(domain thickness 1 Object)
+(domain thickness 2 LengthMeasure)
+(documentation thickness EnglishWrittenLanguage "(&%thickness ?O ?L) means
+that ?L is the distance through the &%Object ?O along its smallest
+dimension, as with the thickness of a board, a sheet of &%Plywood or a
+panel of gypsum board.  Measured in the same unit, the &%thickness of an
+&%Object is never greater than its &%width.")
+(termFormat EnglishWrittenLanguage thickness "thickness")
+(format EnglishWrittenLanguage thickness "the thickness of %1 is %n %2")
+(relatedInternalConcept thickness width)
+
+(=>
+  (and
+    (thickness ?O ?L1)
+    (thickness ?O ?L2))
+  (equal ?L1 ?L2))
+
+(=>
+  (and
+    (instance ?U UnitOfLength)
+    (instance ?LT LengthMeasure)
+    (instance ?LW LengthMeasure)
+    (equal ?LT
+      (MeasureFn ?T ?U))
+    (equal ?LW
+      (MeasureFn ?W ?U))
+    (thickness ?O ?LT)
+    (width ?O ?LW))
+  (lessThanOrEqualTo ?T ?W))
+
+;; ---------------------------------------------------------------------------
+;; Engineered wood
+;; ---------------------------------------------------------------------------
+
+(subclass EngineeredWood WoodProduct)
+(subclass EngineeredWood BuildingMaterial)
+(documentation EngineeredWood EnglishWrittenLanguage "A &%WoodProduct that
+is the &%result of &%Manufacture in which two or more pieces of &%Wood,
+such as strands, veneers or boards, are bound or fixed together.  It is
+also called manufactured board, composite wood or mass timber.  Nothing is
+both &%EngineeredWood and &%Lumber.  Kinds of
+&%EngineeredWood include &%Plywood, &%OrientedStrandBoard and
+&%GluedLaminatedTimber. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage EngineeredWood "engineered wood")
+(termFormat EnglishWrittenLanguage EngineeredWood "manufactured board")
+(termFormat EnglishWrittenLanguage EngineeredWood "composite wood")
+(termFormat EnglishWrittenLanguage EngineeredWood "mass timber")
+(disjoint EngineeredWood Lumber)
+
+(=>
+  (instance ?E EngineeredWood)
+  (exists (?MF ?W1 ?W2)
+    (and
+      (instance ?MF Manufacture)
+      (result ?MF ?E)
+      (part ?W1 ?E)
+      (part ?W2 ?E)
+      (material Wood ?W1)
+      (material Wood ?W2)
+      (not
+        (equal ?W1 ?W2))
+      (connected ?W1 ?W2))))
+
+(subclass Plywood EngineeredWood)
+(documentation Plywood EnglishWrittenLanguage "&%EngineeredWood made of
+thin layers, or plies, of wood &%Veneer stacked and joined with &%Glue.
+People use sheets of it to build &%Walls, &%Floors and &%Roofs.  It
+differs from &%OrientedStrandBoard, which is made of strands of wood rather
+than whole veneers, and from &%GluedLaminatedTimber, which is made of
+&%DimensionalLumber. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Plywood "plywood")
+(disjoint Plywood OrientedStrandBoard)
+(disjoint Plywood GluedLaminatedTimber)
+
+(=>
+  (instance ?P Plywood)
+  (exists (?V1 ?V2 ?G)
+    (and
+      (instance ?V1 Veneer)
+      (instance ?V2 Veneer)
+      (not
+        (equal ?V1 ?V2))
+      (part ?V1 ?P)
+      (part ?V2 ?P)
+      (material Wood ?V1)
+      (material Wood ?V2)
+      (instance ?G Glue)
+      (part ?G ?P)
+      (connects ?G ?V1 ?V2))))
+
+(=>
+  (instance ?P Plywood)
+  (hasPurpose ?P
+    (exists (?C ?H ?S)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?P)
+        (result ?C ?S)
+        (or
+          (instance ?S Wall)
+          (instance ?S Floor)
+          (instance ?S Roof))))))
+
+(subclass OrientedStrandBoard EngineeredWood)
+(documentation OrientedStrandBoard EnglishWrittenLanguage "&%EngineeredWood
+formed by adding &%Glue to layers of long, thin strands of &%Wood laid in
+particular orientations and pressing them together; it is also called OSB.
+People use sheets of it, as they use &%Plywood, to build &%Walls, &%Floors
+and &%Roofs.  It differs from &%Plywood, whose layers are whole veneers.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage OrientedStrandBoard "oriented strand board")
+(termFormat EnglishWrittenLanguage OrientedStrandBoard "OSB")
+(disjoint OrientedStrandBoard GluedLaminatedTimber)
+
+(=>
+  (instance ?B OrientedStrandBoard)
+  (exists (?S1 ?S2 ?G)
+    (and
+      (part ?S1 ?B)
+      (part ?S2 ?B)
+      (not
+        (equal ?S1 ?S2))
+      (material Wood ?S1)
+      (material Wood ?S2)
+      (attribute ?S1 LongAndThin)
+      (attribute ?S2 LongAndThin)
+      (instance ?G Glue)
+      (part ?G ?B)
+      (connects ?G ?S1 ?S2))))
+
+(=>
+  (instance ?B OrientedStrandBoard)
+  (hasPurpose ?B
+    (exists (?C ?H ?S)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?B)
+        (result ?C ?S)
+        (or
+          (instance ?S Wall)
+          (instance ?S Floor)
+          (instance ?S Roof))))))
+
+(subclass GluedLaminatedTimber EngineeredWood)
+(documentation GluedLaminatedTimber EnglishWrittenLanguage "Structural
+&%EngineeredWood made by joining layers of &%DimensionalLumber with
+&%Glue; it is also called glulam.  People use it as a structural part of
+&%Roofs and of &%Bridges.  It differs from
+&%Plywood, whose layers are thin veneers rather than boards.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage GluedLaminatedTimber "glued laminated timber")
+(termFormat EnglishWrittenLanguage GluedLaminatedTimber "glulam")
+
+(=>
+  (instance ?GL GluedLaminatedTimber)
+  (exists (?L1 ?L2 ?G)
+    (and
+      (instance ?L1 DimensionalLumber)
+      (instance ?L2 DimensionalLumber)
+      (not
+        (equal ?L1 ?L2))
+      (part ?L1 ?GL)
+      (part ?L2 ?GL)
+      (instance ?G Glue)
+      (part ?G ?GL)
+      (connects ?G ?L1 ?L2))))
+
+(=>
+  (instance ?GL GluedLaminatedTimber)
+  (hasPurpose ?GL
+    (exists (?C ?H ?S)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?GL)
+        (result ?C ?S)
+        (or
+          (instance ?S Roof)
+          (instance ?S Bridge))
+        (part ?GL ?S)))))
+
+;; ---------------------------------------------------------------------------
+;; Dimensional lumber
+;; ---------------------------------------------------------------------------
+
+(subclass DimensionalLumber Lumber)
+(documentation DimensionalLumber EnglishWrittenLanguage "&%Lumber cut to a
+standard width and thickness, which are named by nominal sizes in inches,
+such as the &%TwoByFour.  People use it to build the frames of
+&%Buildings: the studs of &%Walls, the joists of &%Floors and the rafters
+of &%Roofs.  The actual sizes of green and of dressed &%TwoByFours are
+stated with that class. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage DimensionalLumber "dimensional lumber")
+(termFormat EnglishWrittenLanguage DimensionalLumber "dimension lumber")
+
+(=>
+  (instance ?L DimensionalLumber)
+  (hasPurpose ?L
+    (exists (?C ?H ?S ?B)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?L)
+        (result ?C ?S)
+        (part ?L ?S)
+        (or
+          (instance ?S Wall)
+          (instance ?S Floor)
+          (instance ?S Roof))
+        (instance ?B Building)
+        (part ?S ?B)))))
+
+(subclass TwoByFour DimensionalLumber)
+(documentation TwoByFour EnglishWrittenLanguage "&%DimensionalLumber whose
+nominal size is 2 by 4 inches (&%Inch).  A green, rough &%TwoByFour (one
+that is &%Damp and &%Rough) is actually 2 inches thick and 4 inches wide.
+A dried and planed one (&%Dry and &%Smooth) has the standard dressed size
+of 1.5 inches thick and 3.5 inches wide.  People use them as parts of
+framed &%Walls. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage TwoByFour "two-by-four")
+(termFormat EnglishWrittenLanguage TwoByFour "2x4")
+
+(=>
+  (and
+    (instance ?B TwoByFour)
+    (attribute ?B Dry)
+    (attribute ?B Smooth))
+  (exists (?LT ?LW)
+    (and
+      (instance ?LT LengthMeasure)
+      (instance ?LW LengthMeasure)
+      (equal ?LT
+        (MeasureFn 1.5 Inch))
+      (equal ?LW
+        (MeasureFn 3.5 Inch))
+      (thickness ?B ?LT)
+      (width ?B ?LW))))
+
+(=>
+  (and
+    (instance ?B TwoByFour)
+    (attribute ?B Damp)
+    (attribute ?B Rough))
+  (exists (?LT ?LW)
+    (and
+      (instance ?LT LengthMeasure)
+      (instance ?LW LengthMeasure)
+      (equal ?LT
+        (MeasureFn 2 Inch))
+      (equal ?LW
+        (MeasureFn 4 Inch))
+      (thickness ?B ?LT)
+      (width ?B ?LW))))
+
+(=>
+  (instance ?B TwoByFour)
+  (hasPurpose ?B
+    (exists (?C ?H ?W)
+      (and
+        (instance ?C Constructing)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?B)
+        (instance ?W Wall)
+        (result ?C ?W)
+        (part ?B ?W)))))

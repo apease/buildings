@@ -212,7 +212,7 @@ timber	reuse	Timber
 timber framing	new	TimberFrame	BuildingFrame	BuildingComponents.kif
 tongue and groove	new	TongueAndGrooveBoard	Lumber	BuildingMaterials.kif
 tpo	compositional	RoofingMembrane
-treated lumber	new	TreatedLumber	Lumber	BuildingMaterials.kif	rot resistance; modal tests
+treated lumber	new	TreatedLumber	Lumber	BuildingMaterials.kif	rot resistance; modal tests; batch 2, needs a wood-decay process
 trim	alias	Molding
 truss	reuse	Truss			structural truss, ElectricalEngineering.kif
 urbanite	new	Urbanite	Concrete	BuildingMaterials.kif	broken concrete reused
@@ -594,3 +594,5 @@ press	deferred				Industrial and miscellaneous items
 cascade	deferred				Industrial and miscellaneous items
 smoker	deferred				Industrial and miscellaneous items
 reflector	deferred				Industrial and miscellaneous items
+two-by-four	new	TwoByFour	DimensionalLumber	BuildingMaterials.kif	batch 1; WordNet two-by-four mapped =
+thickness	new	thickness	linearExtent	BuildingMaterials.kif	batch 1; relation, subrelation of linearExtent

@@ -1,0 +1,38 @@
+--- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 18:56:09.670069928 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-28 18:56:09.875058960 -0800
+@@ -18178,7 +18178,7 @@
+ 03330947 06 n 02 fetter 0 hobble 0 003 @ 04181228 n 0000 + 01289633 v 0202 + 01288052 v 0101 | a shackle for the ankles or feet &%Device+
+ 03331077 06 n 02 fez 0 tarboosh 0 001 @ 02954340 n 0000 | a felt cap (usually red) for a man; shaped like a flat-topped cone with a tassel that hangs from the crown &%Hat+
+ 03331244 06 n 03 fiber 1 fibre 1 vulcanized_fiber 0 001 @ 03309808 n 0000 | a leatherlike material made by compressing layers of paper or cloth &%Fabric+
+-03331390 06 n 03 fiberboard 0 fibreboard 0 particle_board 0 002 @ 04547991 n 0000 ~ 03725506 n 0000 | wallboard composed of wood chips or shavings bonded together with resin and compressed into rigid sheets &%Artifact+
++03331390 06 n 03 fiberboard 0 fibreboard 0 particle_board 0 002 @ 04547991 n 0000 ~ 03725506 n 0000 | wallboard composed of wood chips or shavings bonded together with resin and compressed into rigid sheets &%EngineeredWood+
+ 03331599 06 n 02 fiber_optic_cable 0 fibre_optic_cable 0 003 @ 02934168 n 0000 #p 03331820 n 0000 %p 03852031 n 0000 | a cable made of optical fibers that can transmit large amounts of information at the speed of light &%FiberOpticCable=
+ 03331820 06 n 03 fiber-optic_transmission_system 0 fibre-optic_transmission_system 0 FOTS 0 002 @ 03077958 n 0000 %p 03331599 n 0000 | a communication system using fiber optic cables &%CommunicationSystem+
+ 03332005 06 n 01 fiberscope 0 002 @ 03739693 n 0000 %p 03852031 n 0000 | a flexible medical instrument involving fiber optics that is used to examine internal organs &%Device+
+@@ -21997,7 +21997,7 @@
+ 03970673 06 n 02 plutonium_trigger 0 plutonium_pit 0 002 @ 04483073 n 0000 #p 02753044 n 0000 | a steel or beryllium sphere containing plutonium 239 that triggers nuclear fission when compressed by explosives &%Device+
+ 03970884 06 n 01 ply 0 002 @ 03650173 n 0000 ;u 06307152 n 0000 | (usually in combinations) one of several layers of cloth or paper or wood as in plywood &%Object+
+ 03971040 06 n 01 ply 1 001 @ 04332783 n 0000 | one of the strands twisted together to make yarn or rope or thread; often used in combination; "three-ply cord"; "four-ply yarn" &%String+
+-03971218 06 n 02 plywood 0 plyboard 0 001 @ 03635668 n 0000 | a laminate made of thin layers of wood &%Artifact+
++03971218 06 n 02 plywood 0 plyboard 0 001 @ 03635668 n 0000 | a laminate made of thin layers of wood &%Plywood=
+ 03971321 06 n 01 pneumatic_drill 0 001 @ 03995372 n 0000 | a power drill powered by compressed air &%Device+
+ 03971422 06 n 02 pneumatic_tire 0 pneumatic_tyre 0 010 @ 04440749 n 0000 #p 02974003 n 0000 #p 02836035 n 0000 %p 02977822 n 0000 ~ 03359950 n 0000 %p 03573005 n 0000 ~ 04040247 n 0000 ~ 04252814 n 0000 %p 04477091 n 0000 ~ 04494762 n 0000 | a tire made of reinforced rubber and filled with compressed air; used on motor vehicles and bicycles etc &%Tire+
+ 03971771 06 n 02 pneumococcal_vaccine 0 Pneumovax 0 002 @ 04517535 n 0000 ;u 06845599 n 0201 | vaccine (trade name Pneumovax) effective against the 23 most common strains of pneumococcus &%Vaccine+
+@@ -25200,7 +25200,7 @@
+ 04503413 06 n 01 twin_bed 0 001 @ 02818832 n 0000 | one of a pair of identical beds &%SingleBed+
+ 04503499 06 n 01 twinjet 0 001 @ 03595860 n 0000 | a jet plane propelled by two jet engines &%JetAirplane+
+ 04503593 06 n 02 twist_bit 0 twist_drill 0 001 @ 02844307 n 0000 | a bit or drill having deep helical grooves &%EngineeringComponent+
+-04503705 06 n 01 two-by-four 0 001 @ 04436185 n 0000 | a timber measuring (slightly under) 2 inches by 4 inches in cross section &%Artifact+
++04503705 06 n 01 two-by-four 0 001 @ 04436185 n 0000 | a timber measuring (slightly under) 2 inches by 4 inches in cross section &%TwoByFour=
+ 04503836 06 n 04 two-handed_saw 0 whipsaw 0 two-man_saw 0 lumberman's_saw 0 003 @ 04140064 n 0000 + 01559767 v 0201 ~ 03951800 n 0000 | a saw with handles at both ends; intended for use by two people &%Saw+
+ 04504038 06 n 01 two-man_tent 0 001 @ 04411264 n 0000 | a tent designed for occupancy by two persons &%Tent+
+ 04504141 06 n 03 two-piece 2 two-piece_suit 0 lounge_suit 0 001 @ 02925519 n 0000 | a business suit consisting of a matching jacket and skirt or trousers &%ClothingSuit+
+@@ -79312,7 +79312,7 @@
+ 14786110 27 n 01 buffer_solution 0 004 @ 14589223 n 0000 %s 14785941 n 0000 ~ 14786257 n 0000 ~ 14786361 n 0000 | a solution containing a buffer &%Solution+
+ 14786257 27 n 01 starting_buffer 0 001 @ 14786110 n 0000 | buffer solution at the start of a reaction &%Solution+
+ 14786361 27 n 02 phosphate_buffer_solution 0 PBS 0 001 @ 14786110 n 0000 | a solution containing a phosphate buffer &%Solution+
+-14786479 27 n 01 building_material 0 021 @ 00021939 n 0000 ~ 02897820 n 0000 ~ 02914813 n 0000 ~ 04326084 n 0000 ~ 14785065 n 0000 ~ 14804175 n 0000 ~ 14820180 n 0000 ~ 14825062 n 0000 ~ 14859100 n 0000 ~ 14871370 n 0000 ~ 14892510 n 0000 ~ 14920844 n 0000 ~ 14930312 n 0000 ~ 14943580 n 0000 ~ 14955889 n 0000 ~ 15005716 n 0000 ~ 15039445 n 0000 ~ 15041050 n 0000 ~ 15050320 n 0000 ~ 15060569 n 0000 ~ 15060688 n 0000 | material used for constructing buildings &%SelfConnectedObject+
++14786479 27 n 01 building_material 0 021 @ 00021939 n 0000 ~ 02897820 n 0000 ~ 02914813 n 0000 ~ 04326084 n 0000 ~ 14785065 n 0000 ~ 14804175 n 0000 ~ 14820180 n 0000 ~ 14825062 n 0000 ~ 14859100 n 0000 ~ 14871370 n 0000 ~ 14892510 n 0000 ~ 14920844 n 0000 ~ 14930312 n 0000 ~ 14943580 n 0000 ~ 14955889 n 0000 ~ 15005716 n 0000 ~ 15039445 n 0000 ~ 15041050 n 0000 ~ 15050320 n 0000 ~ 15060569 n 0000 ~ 15060688 n 0000 | material used for constructing buildings &%BuildingMaterial+
+ 14786943 27 n 01 lagging 0 002 @ 14920844 n 0000 + 01339050 v 0101 | used to wrap around pipes or boilers or laid in attics to prevent loss of heat &%Device+
+ 14787093 27 n 02 butylene 0 butene 0 003 @ 14877585 n 0000 ~ 14787270 n 0000 ~ 14787386 n 0000 | any of three isomeric hydrocarbons C4H8; all used in making synthetic rubbers &%CompoundSubstance+
+ 14787270 27 n 01 isobutylene 0 002 @ 14787093 n 0000 #s 15008025 n 0000 | used also in making gasoline components &%CompoundSubstance+

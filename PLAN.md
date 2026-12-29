@@ -314,11 +314,11 @@ templates; each draft is reviewed claim by claim against its documentation
 
 ```
 (subclass Plywood EngineeredWood)
-(documentation Plywood EnglishLanguage "&%Plywood is a sheet of
+(documentation Plywood EnglishWrittenLanguage "&%Plywood is a sheet of
 &%EngineeredWood made of thin layers of wood &%Veneer glued together, each
 layer's grain at a right angle to the next. People use it for &%Sheathing,
 &%Subfloor and cabinet panels. [from Wikipedia]")
-(termFormat EnglishLanguage Plywood "plywood")
+(termFormat EnglishWrittenLanguage Plywood "plywood")
 (disjoint Plywood OrientedStrandBoard)
 ```
 
@@ -361,16 +361,27 @@ convert units. For example, a nominal 2x4 is actually 1.5 by 3.5 inches:
 
 ```
 (=>
-  (instance ?B Nominal2x4)
   (and
-    (width ?B
-      (MeasureFn 3.5 Inch))
-    (thickness ?B
-      (MeasureFn 1.5 Inch))))
+    (instance ?B TwoByFour)
+    (attribute ?B Dry)
+    (attribute ?B Smooth))
+  (exists (?LT ?LW)
+    (and
+      (instance ?LT LengthMeasure)
+      (instance ?LW LengthMeasure)
+      (equal ?LT
+        (MeasureFn 1.5 Inch))
+      (equal ?LW
+        (MeasureFn 3.5 Inch))
+      (thickness ?B ?LT)
+      (width ?B ?LW))))
 ```
 
-(`thickness` does not exist; check `height`, `width`, `length`,
-`linearExtent` and the legacy `Steel.kif` before deciding how to state it.)
+A measure is bound to a variable typed `LengthMeasure` and equated to the
+`MeasureFn` term, as `USNavyEquipment.kif` does. `MeasureFn`'s declared
+range, `PhysicalQuantity`, is too broad for `width`'s domain, and
+`sumo validate` rejects the direct form. `thickness` is new, a subrelation of
+`linearExtent` (batch 1).
 
 **Time**: curing, drying, service life and corrosion over time, with
 `WhenFn`, `duration`, `BeginFn`, `EndFn`, `holdsDuring` and `earlier`. For
@@ -583,7 +594,8 @@ these show the shape and the difficulty spread, not final axioms.
 
 ### 9.3 Running and judging
 
-- `sumo test tests/Buildings/` with Vampire first, then a tq-batch run over
+- `sumo test --backend subprocess tests/Buildings/` with Vampire first (this
+  installation's default backend is the native prover), then a tq-batch run over
   all provers, Leo-III included (AGENTS s7).
 - Every Theorem / Unsatisfiable result is checked for the negated conjecture
   among the proof's leaves. Proofs without it are reported separately as
@@ -602,7 +614,7 @@ these show the shape and the difficulty spread, not final axioms.
 | 0 | Private repository, this plan | `buildings` on GitHub (done) |
 | 1 | Pin the article revisions; fetch linked articles and the tools list | `sources/` (done; linked-article revisions pinned, texts read per term in phases 3-5) |
 | 2 | Inventory every list entry: existing term, action, parent, frequency rank; review the legacy SigmaKEE files; first Uniclass coverage pass (section 5.5) adds missing everyday terms | `inventory.tsv`, `curation.tsv`, `reports/phase2-inventory.md`, `reports/legacy-sigmakee-review.md`, `reports/uniclass-coverage-1.md` (done; tier 1 reviewed, tiers 2 and 3 reviewed batch by batch in phases 4 and 5) |
-| 3 | Materials, highest-frequency first, in batches of about ten terms, each batch validated before the next | `BuildingMaterials.kif` |
+| 3 | Materials, highest-frequency first, in batches of about ten terms, each batch validated before the next | `BuildingMaterials.kif` (batch 1, engineered wood and dimensional lumber, done: `reports/batch1.md`) |
 | 4 | Components and systems | `BuildingComponents.kif` |
 | 5 | Tools and equipment | `ConstructionTools.kif` |
 | 6 | WordNet mapping changes; second Uniclass coverage pass, which must leave no uncovered common-sense title without a stated reason | `WordNetMappings.patch`, `reports/uniclass-coverage-2.md` |
