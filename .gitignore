@@ -1,0 +1,4 @@
+local/
+*.lmdb
+__pycache__/
+*.pyc
