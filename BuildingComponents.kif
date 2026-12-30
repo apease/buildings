@@ -11,7 +11,8 @@
 ;; (1393057680), Beam (structure) (1359179589), Building code
 ;; (1384485444), Lath and plaster (1391426935), Column (1388665400), Lintel
 ;; (1389084129), Sill plate (1373704821), Foundation (engineering)
-;; (1368412007), Purlin (1286431168) and I-beam (1391865056).  Documentation marked [from Wikipedia] uses or adapts
+;; (1368412007), Purlin (1286431168), I-beam (1391865056) and Metal roof
+;; (1391802792).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
@@ -393,6 +394,42 @@ water instead. [from Wikipedia]")
         (instance ?L LandArea)
         (meetsSpatially ?F ?L)))
     Likely))
+
+;; ---------------------------------------------------------------------------
+;; Roofs
+;; ---------------------------------------------------------------------------
+
+(subclass MetalRoof Roof)
+(documentation MetalRoof EnglishWrittenLanguage "A &%Roof covered with
+pieces of metal, such as &%Steel, &%Copper, &%Aluminum, &%Zinc or &%Lead,
+which do not let water through.  A metal roof covering has a
+&%serviceLife of at least 30 years (&%YearDuration), longer than one of
+&%AsphaltShingles. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage MetalRoof "metal roof")
+
+(=>
+  (instance ?R MetalRoof)
+  (exists (?P)
+    (and
+      (part ?P ?R)
+      (or
+        (material Steel ?P)
+        (material Copper ?P)
+        (material Aluminum ?P)
+        (material Zinc ?P)
+        (material Lead ?P)))))
+
+(=>
+  (and
+    (instance ?R MetalRoof)
+    (serviceLife ?R ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 30 YearDuration)
+      (MeasureFn ?MIN ?U)))
+  (greaterThanOrEqualTo ?N ?MIN))
 
 ;; ---------------------------------------------------------------------------
 ;; Lath

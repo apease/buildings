@@ -13,7 +13,7 @@ american colonial architecture	skip-noise				architectural style
 artificial stone	new	ArtificialStone	Artifact	BuildingMaterials.kif	cast or ceramic stone substitutes; relate Stone
 asbestos	reuse	Asbestos			hazardous material; health-risk modality in tests
 asphalt roll roofing	new	RollRoofing	RoofingMaterial	BuildingMaterials.kif
-asphalt shingle	new	AsphaltShingle	Shingle	BuildingMaterials.kif	material Asphalt
+asphalt shingle	new	AsphaltShingle	Shingle	BuildingMaterials.kif	batch 6; an Asphalt part; service life 12 to 30 years
 australian	skip-noise
 bamboo	check-sense	Bamboo			Food.kif Bamboo is the plant; material use needs a substance term
 baseboard	new	Baseboard	Molding	BuildingComponents.kif	not ArtWork
@@ -160,13 +160,13 @@ rammed earth	new	RammedEarth	Mixture	BuildingMaterials.kif
 rebar	new	Rebar	BuildingMaterial	BuildingMaterials.kif	batch 2; redefined here from legacy Steel.kif (bar object, not a Steel subclass)
 red cedar	skip-species				wood species
 rice	skip-noise				thatch source plant
-roofing	new	RoofingMaterial	BuildingMaterial	BuildingMaterials.kif
+roofing	new	RoofingMaterial	BuildingMaterial	BuildingMaterials.kif	batch 6; purpose: keep precipitation off the rooms below
 rough carpentry	skip-process
 rye	skip-noise
 scandinavia	skip-noise
 seagrass	skip-noise
 security system	reuse	SecurityDevice			also SecurityAlarm
-shake	new	Shake	WoodShingle	BuildingMaterials.kif	split wood shingle, not Beverage
+shake	new	Shake	WoodShingle	BuildingMaterials.kif	batch 6; split (Separating) from wood; not Beverage
 sheathing	new	Sheathing	Artifact	BuildingComponents.kif	panels over framing
 shell	skip-noise
 shiplap	new	Shiplap	Lumber	BuildingMaterials.kif
@@ -187,7 +187,7 @@ stile and rail	new	PanelDoor	Door	BuildingComponents.kif
 stone	reuse	Stone
 stone-coated metal roofing	compositional	MetalRoof
 stone slab	compositional	RoofTile			material Stone
-straw	new	Straw	PlantSubstance	BuildingMaterials.kif	thatch and adobe ingredient; not Tube
+straw	new	Straw	PlantSubstance	BuildingMaterials.kif	batch 6; once part of a CerealGrass; not Tube
 structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif	batch 5
 strut channel	new	StrutChannel	EngineeringComponent	BuildingComponents.kif
 stucco	new	Stucco	Mixture	BuildingMaterials.kif	batch 4; distinguished from Plaster by purpose (outside surface of a Building)
@@ -199,12 +199,12 @@ synthetic rubber	new	SyntheticRubber	SyntheticSubstance	BuildingMaterials.kif	SU
 synthetic underlayment	alias	Underlayment
 tableware	reuse	Tableware			out of scope
 tambour	new	TambourDoor	Door	BuildingComponents.kif	low priority
-tar paper	new	TarPaper	Underlayment	BuildingMaterials.kif	termFormat roofing felt, felt paper
+tar paper	new	TarPaper	Underlayment	BuildingMaterials.kif	batch 6; also a Paper with an Asphalt part
 t-beam	new	TBeam	Beam	BuildingComponents.kif	low priority
 telecommunication	skip-outofscope
 terra cotta	new	TerraCotta	Ceramic	BuildingMaterials.kif
 terrazzo	new	Terrazzo	CompositeMaterial	BuildingMaterials.kif	marble chips in cement
-thatching	new	Thatch	RoofingMaterial	BuildingMaterials.kif	material Straw
+thatching	new	Thatch	RoofingMaterial	BuildingMaterials.kif	batch 6; likely material Straw
 thermal protection	alias	BuildingInsulation
 thermoplastic	new	Thermoplastic	Plastic	BuildingMaterials.kif
 thermoset membrane	alias	RoofingMembrane
@@ -226,7 +226,7 @@ wire rope	reuse	StructuralCable			StructuralCable is wire rope
 wood	reuse	Wood
 wood fiber insulation	compositional	BuildingInsulation			material Wood
 wood finishing	skip-process
-wood shingle	new	WoodShingle	Shingle	BuildingMaterials.kif
+wood shingle	new	WoodShingle	Shingle	BuildingMaterials.kif	batch 6; Flammable
 wood stain	new	WoodStain	Mixture	BuildingMaterials.kif	relate Paint
 woodwork	alias	ArchitecturalMillwork
 zinc	reuse	Zinc
@@ -235,19 +235,19 @@ composite material	new	CompositeMaterial	Mixture	BuildingMaterials.kif
 structural member	new	StructuralMember	Artifact	BuildingComponents.kif	batch 3; parent of beams, joists, rafters, studs (under Artifact and CorpuscularObject, not the Device class EngineeringComponent)
 beam	new	Beam	StructuralMember	BuildingComponents.kif	batch 3; girder is a termFormat
 tile	new	Tile	BoardOrBlock	BuildingMaterials.kif
-roof tile	new	RoofTile	Tile	BuildingMaterials.kif
-shingle	new	Shingle	RoofingMaterial	BuildingMaterials.kif
-underlayment	new	Underlayment	RoofingMaterial	BuildingMaterials.kif
+roof tile	new	RoofTile	RoofingMaterial	BuildingMaterials.kif	batch 6; parent RoofingMaterial (no Tile class yet); clay or slate tiles last over 100 years
+shingle	new	Shingle	RoofingMaterial	BuildingMaterials.kif	batch 6
+underlayment	new	Underlayment	RoofingMaterial	BuildingMaterials.kif	batch 6
 roofing membrane	new	RoofingMembrane	RoofingMaterial	BuildingMaterials.kif
 liquid roofing	new	LiquidRoofing	RoofingMaterial	BuildingMaterials.kif
-metal roof	new	MetalRoof	Roof	BuildingComponents.kif
+metal roof	new	MetalRoof	Roof	BuildingComponents.kif	batch 6; service life at least 30 years
 sheet metal	new	SheetMetal	MetallicAlloy	BuildingMaterials.kif	check parent: also pure metals
 wall covering	new	WallCovering	Artifact	BuildingComponents.kif
 floor covering	new	FloorCovering	Artifact	BuildingComponents.kif
 concrete block	new	ConcreteBlock	BoardOrBlock	BuildingMaterials.kif	termFormat CMU, cinder block; batch 2
 reinforced concrete	new	ReinforcedConcrete	Concrete	BuildingMaterials.kif	contains Rebar; batch 2
 doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif
-slate	new	Slate	Rock	BuildingMaterials.kif	also a gap in the coverage check
+slate	new	Slate	Rock	BuildingMaterials.kif	batch 6; slate shingles last at least 60 years
 granite	new	Granite	Rock	BuildingMaterials.kif	coverage-check gap
 limestone	new	Limestone	Rock	BuildingMaterials.kif	coverage-check gap
 sandstone	new	Sandstone	Rock	BuildingMaterials.kif	coverage-check gap
@@ -612,3 +612,4 @@ fire-resistance rating	new	fireResistanceRating		BuildingMaterials.kif	batch 4; 
 lath	new	Lath	Artifact	BuildingComponents.kif	batch 4; Wood or Steel strips under plaster
 header	new	Header	Beam	BuildingComponents.kif	batch 5; lintel
 foundation	new	BuildingFoundation	StationaryArtifact	BuildingComponents.kif	batch 5; not Foundation, which reads as the organization
+service life	new	serviceLife		BuildingMaterials.kif	batch 6; relation Object to TimeDuration; older than it -> likely Removing

@@ -10,8 +10,9 @@
 ;; revision of each linked article used is recorded in
 ;; sources/wikipedia-linked-revisions.tsv of the buildings repository.
 ;; Articles used that the lists do not link to: Gypsum (revision
-;; 1388565530), Plank (wood) (1343698071) and Structural steel
-;; (1365653645).
+;; 1388565530), Plank (wood) (1343698071), Structural steel (1365653645),
+;; Roof shingle (1393899476), Roof tiles (1391274191) and Slate
+;; (1386012228).
 ;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
 ;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
@@ -1071,3 +1072,298 @@ structural steel is made of &%Steel. [from Wikipedia]")
       (and
         (instance ?M StructuralMember)
         (part ?S ?M)))))
+
+;; ---------------------------------------------------------------------------
+;; Service life
+;; ---------------------------------------------------------------------------
+
+(instance serviceLife BinaryPredicate)
+(instance serviceLife SingleValuedRelation)
+(domain serviceLife 1 Object)
+(domain serviceLife 2 TimeDuration)
+(documentation serviceLife EnglishWrittenLanguage "(&%serviceLife ?OBJ
+?TIME) means that ?OBJ, such as a roof covering, is expected to last ?TIME
+in use before it has to be replaced.  An object whose &%age is greater
+than its service life is likely (&%Likely) to be removed (&%Removing).")
+(termFormat EnglishWrittenLanguage serviceLife "service life")
+(termFormat EnglishWrittenLanguage serviceLife "lifespan")
+
+(=>
+  (and
+    (serviceLife ?O ?L1)
+    (serviceLife ?O ?L2))
+  (equal ?L1 ?L2))
+
+(=>
+  (and
+    (serviceLife ?O ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (age ?O ?AGE)
+    (instance ?AGE TimeDuration)
+    (equal ?AGE
+      (MeasureFn ?M ?U))
+    (greaterThan ?M ?N))
+  (modalAttribute
+    (exists (?R)
+      (and
+        (instance ?R Removing)
+        (patient ?R ?O)))
+    Likely))
+
+;; ---------------------------------------------------------------------------
+;; Roofing
+;; ---------------------------------------------------------------------------
+
+(subclass RoofingMaterial BuildingMaterial)
+(documentation RoofingMaterial EnglishWrittenLanguage "A &%BuildingMaterial
+that covers a &%Roof.  Its purpose is to keep &%Precipitation such as rain
+from wetting (&%Wetting) the &%Rooms of the &%Building under the roof.
+&%Shingles, &%RoofTiles, &%Underlayment and &%Thatch are roofing materials.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage RoofingMaterial "roofing material")
+(termFormat EnglishWrittenLanguage RoofingMaterial "roofing")
+(termFormat EnglishWrittenLanguage RoofingMaterial "roof covering")
+
+(=>
+  (instance ?M RoofingMaterial)
+  (hasPurpose ?M
+    (exists (?R)
+      (and
+        (instance ?R Roof)
+        (part ?M ?R)))))
+
+(=>
+  (and
+    (instance ?M RoofingMaterial)
+    (part ?M ?R)
+    (instance ?R Roof)
+    (part ?R ?B)
+    (instance ?B Building))
+  (hasPurpose ?M
+    (not
+      (exists (?P ?W ?ROOM)
+        (and
+          (instance ?P Precipitation)
+          (instance ?W Wetting)
+          (causes ?P ?W)
+          (instance ?ROOM Room)
+          (part ?ROOM ?B)
+          (patient ?W ?ROOM))))))
+
+(subclass Shingle RoofingMaterial)
+(subclass Shingle CorpuscularObject)
+(documentation Shingle EnglishWrittenLanguage "A flat piece of
+&%RoofingMaterial laid in overlapping rows on a &%Roof, each row overlapping
+the one below.  Shingles may be made of &%Wood (&%WoodShingle), &%Slate or
+asphalt (&%AsphaltShingle); slate shingles last at least 60 years. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Shingle "shingle")
+(termFormat EnglishWrittenLanguage Shingle "roof shingle")
+
+(=>
+  (and
+    (instance ?S Shingle)
+    (part ?S ?R)
+    (instance ?R Roof))
+  (modalAttribute
+    (exists (?S2)
+      (and
+        (instance ?S2 Shingle)
+        (part ?S2 ?R)
+        (not
+          (equal ?S ?S2))
+        (overlapsSpatially ?S ?S2)))
+    Likely))
+
+(=>
+  (and
+    (instance ?S Shingle)
+    (material Slate ?S)
+    (serviceLife ?S ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 60 YearDuration)
+      (MeasureFn ?MIN ?U)))
+  (greaterThanOrEqualTo ?N ?MIN))
+
+(subclass AsphaltShingle Shingle)
+(documentation AsphaltShingle EnglishWrittenLanguage "A &%Shingle that
+uses &%Asphalt for waterproofing; the most common roof covering in North
+America.  Its &%serviceLife is between 12 and 30 years (&%YearDuration).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage AsphaltShingle "asphalt shingle")
+(termFormat EnglishWrittenLanguage AsphaltShingle "composition shingle")
+
+(=>
+  (instance ?S AsphaltShingle)
+  (exists (?A)
+    (and
+      (instance ?A Asphalt)
+      (part ?A ?S))))
+
+(=>
+  (and
+    (instance ?S AsphaltShingle)
+    (serviceLife ?S ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 12 YearDuration)
+      (MeasureFn ?MIN ?U))
+    (equal
+      (MeasureFn 30 YearDuration)
+      (MeasureFn ?MAX ?U)))
+  (and
+    (greaterThanOrEqualTo ?N ?MIN)
+    (lessThanOrEqualTo ?N ?MAX)))
+
+(subclass WoodShingle Shingle)
+(documentation WoodShingle EnglishWrittenLanguage "A thin, tapered
+&%Shingle made of &%Wood.  Wood shingles burn easily (&%Flammable).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage WoodShingle "wood shingle")
+
+(=>
+  (instance ?S WoodShingle)
+  (and
+    (material Wood ?S)
+    (attribute ?S Flammable)))
+
+(subclass Shake WoodShingle)
+(documentation Shake EnglishWrittenLanguage "A &%WoodShingle split
+(&%Separating) from a block of &%Wood, where most modern wood shingles are
+sawn. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Shake "shake")
+(termFormat EnglishWrittenLanguage Shake "wood shake")
+
+(=>
+  (instance ?S Shake)
+  (exists (?P ?B)
+    (and
+      (instance ?P Separating)
+      (patient ?P ?B)
+      (material Wood ?B)
+      (result ?P ?S))))
+
+(subclass Slate Rock)
+(documentation Slate EnglishWrittenLanguage "A fine-grained &%Rock that
+splits into smooth, flat sheets, used for &%Shingles.  A slate shingle has a &%serviceLife of at least 60 years (&%YearDuration).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Slate "slate")
+(roomTempState Slate Solid)
+
+(=>
+  (instance ?S Slate)
+  (hasPurpose ?S
+    (exists (?SH)
+      (and
+        (instance ?SH Shingle)
+        (part ?S ?SH)))))
+
+(subclass RoofTile RoofingMaterial)
+(subclass RoofTile CorpuscularObject)
+(documentation RoofTile EnglishWrittenLanguage "An overlapping tile laid
+on a &%Roof to keep out &%Precipitation, traditionally made of &%Clay or
+&%Slate, and later also of &%Concrete.  Clay and slate tiles have a
+&%serviceLife of more than 100 years. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage RoofTile "roof tile")
+
+(=>
+  (instance ?T RoofTile)
+  (and
+    (modalAttribute
+      (material Clay ?T) Possibility)
+    (modalAttribute
+      (material Slate ?T) Possibility)
+    (modalAttribute
+      (material Concrete ?T) Possibility)))
+
+(=>
+  (and
+    (instance ?T RoofTile)
+    (or
+      (material Clay ?T)
+      (material Slate ?T))
+    (serviceLife ?T ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 100 YearDuration)
+      (MeasureFn ?MIN ?U)))
+  (greaterThan ?N ?MIN))
+
+(subclass Underlayment RoofingMaterial)
+(documentation Underlayment EnglishWrittenLanguage "A water-resistant layer
+of &%RoofingMaterial laid under the &%Shingles or &%RoofTiles of a
+&%Roof. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Underlayment "underlayment")
+(termFormat EnglishWrittenLanguage Underlayment "roofing underlayment")
+
+(=>
+  (and
+    (instance ?U Underlayment)
+    (part ?U ?R)
+    (instance ?R Roof))
+  (modalAttribute
+    (exists (?C)
+      (and
+        (or
+          (instance ?C Shingle)
+          (instance ?C RoofTile))
+        (part ?C ?R)
+        (orientation ?U ?C Below)))
+    Likely))
+
+(subclass TarPaper Underlayment)
+(subclass TarPaper Paper)
+(documentation TarPaper EnglishWrittenLanguage "&%Underlayment made of
+&%Paper soaked in tar or &%Asphalt, which makes it waterproof. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage TarPaper "tar paper")
+(termFormat EnglishWrittenLanguage TarPaper "roofing felt")
+(termFormat EnglishWrittenLanguage TarPaper "felt paper")
+
+(=>
+  (instance ?T TarPaper)
+  (exists (?A)
+    (and
+      (instance ?A Asphalt)
+      (part ?A ?T))))
+
+(subclass Straw PlantSubstance)
+(documentation Straw EnglishWrittenLanguage "The dry stalks of
+&%CerealGrass plants, such as wheat or rice, after the grain has been
+removed.  It is likely to be the material of &%Thatch. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Straw "straw")
+
+(=>
+  (instance ?S Straw)
+  (exists (?P ?T)
+    (and
+      (instance ?P CerealGrass)
+      (holdsDuring ?T
+        (part ?S ?P)))))
+
+(=>
+  (instance ?S Straw)
+  (attribute ?S Dry))
+
+(subclass Thatch RoofingMaterial)
+(subclass Thatch CorpuscularObject)
+(documentation Thatch EnglishWrittenLanguage "A roof covering of dry plant
+stalks, such as &%Straw or reeds, laid in thick layers so that water runs
+off it. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Thatch "thatch")
+(termFormat EnglishWrittenLanguage Thatch "thatched roof")
+
+(=>
+  (instance ?T Thatch)
+  (modalAttribute
+    (material Straw ?T) Likely))

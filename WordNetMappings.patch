@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 18:42:48.183379405 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 19:28:58.574220202 -0800
 @@ -15140,7 +15140,7 @@
  02815600 06 n 02 beads 0 string_of_beads 0 003 @ 04338359 n 0000 ~ 04109335 n 0000 ~ 04549407 n 0000 | several beads threaded together on a string &%ArtWork+
  02815749 06 n 01 beaker 0 001 @ 03147509 n 0000 | a cup (usually without a handle) &%Artifact+
@@ -126,6 +126,15 @@
  04094859 06 n 04 riser 1 riser_pipe 0 riser_pipeline 0 riser_main 0 001 @ 03944672 n 0000 | a vertical pipe in a building &%Device+
  04094983 06 n 02 ritonavir 0 Norvir 0 001 @ 04013993 n 0000 | a protease inhibitor (trade name Norvir) used in treating HIV &%Medicine+
  04095109 06 n 01 Ritz 0 002 @ 03542333 n 0000 ;u 07075172 n 0000 | an ostentatiously elegant hotel &%TravelerAccommodation@
+@@ -22786,7 +22786,7 @@
+ 04105068 06 n 01 roof 0 015 @ 04014297 n 0000 #p 02913152 n 0000 + 01233993 v 0101 ~ 03149401 n 0000 ~ 03220513 n 0000 %p 03263076 n 0000 ~ 03409591 n 0000 ~ 03522100 n 0000 ~ 03546235 n 0000 %p 04105791 n 0000 ~ 04234887 n 0000 ~ 04357121 n 0000 ~ 04417672 n 0000 ~ 04435653 n 0000 ~ 04523525 n 0000 | a protective covering that covers or forms the top of a building &%Roof=
+ 04105438 06 n 01 roof 1 005 @ 04014297 n 0000 #p 02958343 n 0000 #p 02924116 n 0000 #p 04490091 n 0000 ~ 03531447 n 0000 | protective covering on top of a motor vehicle &%Artifact+
+ 04105609 06 n 01 roof_garden 0 001 @ 03417345 n 0000 | a garden on a flat roof of a building &%Garden+
+-04105704 06 n 01 roofing 0 001 @ 03729951 n 0000 | material used to construct a roof &%Device+
++04105704 06 n 01 roofing 0 001 @ 03729951 n 0000 | material used to construct a roof &%RoofingMaterial=
+ 04105791 06 n 01 roof_peak 0 002 @ 08677801 n 0000 #p 04105068 n 0000 | the highest point of a roof &%Region+
+ 04105893 06 n 01 room 0 086 @ 02735688 n 0000 #p 02913152 n 0000 + 04107598 n 0101 + 02656763 v 0102 ~ 02710324 n 0000 ~ 02715513 n 0000 ~ 02770293 n 0000 ~ 02783324 n 0000 ~ 02796995 n 0000 ~ 02807731 n 0000 ~ 02821627 n 0000 ~ 02824319 n 0000 ~ 02839592 n 0000 ~ 02857644 n 0000 ~ 02963987 n 0000 %p 02990373 n 0000 ~ 02991302 n 0000 ~ 02991555 n 0000 ~ 03004146 n 0000 ~ 03011892 n 0000 ~ 03038685 n 0000 ~ 03040376 n 0000 ~ 03045800 n 0000 ~ 03049457 n 0000 ~ 03054491 n 0000 ~ 03079741 n 0000 ~ 03089879 n 0000 ~ 03098688 n 0000 ~ 03120778 n 0000 ~ 03144365 n 0000 ~ 03154616 n 0000 ~ 03162460 n 0000 ~ 03175081 n 0000 ~ 03199775 n 0000 ~ 03200701 n 0000 ~ 03222176 n 0000 ~ 03238131 n 0000 ~ 03258049 n 0000 ~ 03288500 n 0000 %p 03365592 n 0000 ~ 03366301 n 0000 ~ 03405111 n 0000 ~ 03411927 n 0000 ~ 03412058 n 0000 ~ 03458128 n 0000 ~ 03464952 n 0000 ~ 03478907 n 0000 ~ 03541091 n 0000 ~ 03619890 n 0000 ~ 03660909 n 0000 ~ 03679712 n 0000 ~ 03683708 n 0000 ~ 03691817 n 0000 ~ 03718581 n 0000 ~ 03982331 n 0000 ~ 03999621 n 0000 ~ 04055595 n 0000 ~ 04058096 n 0000 ~ 04061793 n 0000 ~ 04065464 n 0000 %p 04107743 n 0000 ~ 04112579 n 0000 ~ 04155889 n 0000 ~ 04157099 n 0000 ~ 04180229 n 0000 ~ 04196803 n 0000 ~ 04209509 n 0000 ~ 04213105 n 0000 ~ 04213530 n 0000 ~ 04247440 n 0000 ~ 04290945 n 0000 ~ 04291069 n 0000 ~ 04308583 n 0000 ~ 04329477 n 0000 ~ 04345028 n 0000 ~ 04356925 n 0000 ~ 04363991 n 0000 ~ 04406239 n 0000 ~ 04415815 n 0000 ~ 04446276 n 0000 ~ 04458201 n 0000 ~ 04532504 n 0000 ~ 04545984 n 0000 %p 04546855 n 0000 ~ 04552551 n 0000 ~ 04602762 n 0000 | an area within a building enclosed by walls and floor and ceiling; "the rooms were very small but they had a nice view" &%Room=
+ 04107598 06 n 01 roomette 0 003 @ 03079741 n 0000 #p 04236001 n 0000 + 04105893 n 0101 | a small private compartment for one on a sleeping car &%Compartment+
 @@ -23026,7 +23026,7 @@
  04142731 06 n 02 scanner 0 electronic_scanner 0 002 @ 03181293 n 0000 + 01318659 v 0101 | a radio receiver that moves automatically across some selected range of frequencies looking for some signal or condition; "they used scanners to monitor police radio channels" &%ReceiverDevice+
  04142999 06 n 01 scanner 1 002 @ 03207305 n 0000 + 01318659 v 0101 | a radar dish that rotates or oscillates in order to scan a broad area &%Device+
@@ -216,6 +225,15 @@
  14678068 27 n 01 hausmannite 0 003 @ 14662574 n 0000 %s 14644654 n 0000 %s 14680963 n 0000 | a mineral consisting of manganese tetroxide; a source of manganese &%Mineral+
  14678230 27 n 04 heavy_spar 0 barite 0 barytes 0 barium_sulphate 1 002 @ 14662574 n 0000 %s 14629998 n 0000 | a white or colorless mineral (BaSO4); the main source of barium &%Barite=
  14678406 27 n 02 hemimorphite 0 calamine 0 003 @ 14662574 n 0000 #s 02937766 n 0000 %s 14632444 n 0000 | a white mineral; a common ore of zinc &%Mineral+
+@@ -78821,7 +78821,7 @@
+ 14699574 27 n 01 shingle 2 002 @ 14698884 n 0000 + 02242223 a 0103 | coarse beach gravel of small waterworn stones and pebbles (or a stretch of shore covered with such gravel) &%Gravel+
+ 14699752 27 n 03 gem 0 gemstone 0 stone 1 005 @ 14883206 n 0000 #p 03597469 n 0000 ~ 14700046 n 0000 ~ 14969666 n 0000 ~ 15078050 n 0000 | a crystalline rock that can be cut and polished for jewelry; "he had the gem set in a ring for his wife"; "she had jewels made of all the rarest stones" &%Gemstone=
+ 14700046 27 n 01 cabochon 0 001 @ 14699752 n 0000 | a highly polished gem that is cut convexly but without facets &%Gemstone+
+-14700162 27 n 01 slate 0 001 @ 14698000 n 0000 | a fine-grained metamorphic rock that can be split into thin layers &%Mineral+
++14700162 27 n 01 slate 0 001 @ 14698000 n 0000 | a fine-grained metamorphic rock that can be split into thin layers &%Slate=
+ 14700280 27 n 01 shingling 0 002 @ 14696793 n 0000 ;c 06115701 n 0000 | (geology) sediment in which flat pebbles are uniformly tilted in the same direction &%Mineral+
+ 14700438 27 n 02 pumice 0 pumice_stone 0 002 @ 14696793 n 0000 + 01250243 v 0101 | a light glass formed on the surface of some lavas; used as an abrasive &%Mineral+
+ 14700594 27 n 03 grit 0 gritrock 0 gritstone 0 003 @ 14995541 n 0000 + 02231502 a 0106 + 01394938 v 0101 | a hard coarse-grained siliceous sandstone &%Mineral+
 @@ -79312,7 +79312,7 @@
  14786110 27 n 01 buffer_solution 0 004 @ 14589223 n 0000 %s 14785941 n 0000 ~ 14786257 n 0000 ~ 14786361 n 0000 | a solution containing a buffer &%Solution+
  14786257 27 n 01 starting_buffer 0 001 @ 14786110 n 0000 | buffer solution at the start of a reaction &%Solution+
@@ -243,6 +261,24 @@
  14956027 27 n 01 mucoid 0 002 @ 14888310 n 0000 + 02903793 a 0101 | any of several glycoproteins similar to mucin &%Protein+
  14956143 27 n 01 mucopolysaccharide 0 002 @ 14994004 n 0000 ~ 14909895 n 0000 | complex polysaccharides containing an amino group; occur chiefly as components of connective tissue &%Carbohydrate+
  14956325 27 n 02 mud 0 clay 2 007 @ 14844693 n 0000 + 02548066 a 0105 + 01361884 v 0101 + 01534745 v 0103 ~ 14780605 n 0000 ~ 14780737 n 0000 ~ 14956523 n 0000 | water soaked soil; soft wet earth &%Mud=
+@@ -80332,7 +80332,7 @@
+ 14959234 27 n 02 natural_fiber 0 natural_fibre 0 008 @ 14866889 n 0000 ~ 12155126 n 0000 ~ 12185526 n 0000 ~ 12481641 n 0000 ~ 13099444 n 0000 ~ 14959472 n 0000 ~ 14959644 n 0000 ~ 15018688 n 0000 | fiber derived from plants or animals &%CorpuscularObject+
+ 14959472 27 n 02 animal_fiber 0 animal_fibre 0 005 @ 14959234 n 0000 @ 14700745 n 0000 ~ 14908584 n 0000 ~ 15041911 n 0000 ~ 15104217 n 0000 | fiber derived from animals &%AnimalAgriculturalArtifact+
+ 14959644 27 n 02 plant_fiber 0 plant_fibre 0 012 @ 14959234 n 0000 @ 14991927 n 0000 ~ 14867690 n 0000 ~ 14869829 n 0000 ~ 14870078 n 0000 ~ 14906500 n 0000 ~ 14925645 n 0000 ~ 14925776 n 0000 ~ 14925945 n 0000 ~ 14959939 n 0000 ~ 15002546 n 0000 ~ 15042654 n 0000 | fiber derived from plants &%PlantAgriculturalArtifact+
+-14959939 27 n 01 straw 0 003 @ 14959644 n 0000 #s 03873064 n 0000 + 01608340 v 0101 | plant fiber used e.g. for making baskets and hats or as fodder &%Hay=
++14959939 27 n 01 straw 0 003 @ 14959644 n 0000 #s 03873064 n 0000 + 01608340 v 0101 | plant fiber used e.g. for making baskets and hats or as fodder &%Straw=
+ 14960090 27 n 02 natural_gas 0 gas 3 003 @ 14686352 n 0000 + 00442267 v 0201 %s 14951229 n 0000 | a fossil fuel in the gaseous state; used for cooking and heating homes &%NaturalGas=
+ 14960261 27 n 04 naval_brass 0 Admiralty_brass 0 Admiralty_Metal 0 Tobin_bronze 0 001 @ 14720238 n 0000 | alpha-beta brass containing tin; resistant to sea water; Admiralty Metal is a trademark &%Mixture+
+ 14960457 27 n 01 neat's-foot_oil 0 001 @ 14755077 n 0000 | a pale yellow oil made from the feet and legs of cattle; used as a dressing for leather &%BodySubstance+
+@@ -80418,7 +80418,7 @@
+ 14975598 27 n 01 papyrus 0 001 @ 14974264 n 0000 | paper made from the papyrus plant by cutting it in strips and pressing it flat; used by ancient Egyptians and Greeks and Romans &%Paper+
+ 14975779 27 n 01 parchment 1 001 @ 14974264 n 0000 | a superior paper resembling sheepskin &%Paper+
+ 14975872 27 n 01 rice_paper 0 001 @ 14974264 n 0000 | a thin delicate material resembling paper; made from the rice-paper tree &%Paper+
+-14976001 27 n 02 roofing_paper 0 tar_paper 0 002 @ 14974264 n 0000 @ 15005716 n 0000 | a heavy paper impregnated with tar and used as part of a roof for waterproofing &%Paper+
++14976001 27 n 02 roofing_paper 0 tar_paper 0 002 @ 14974264 n 0000 @ 15005716 n 0000 | a heavy paper impregnated with tar and used as part of a roof for waterproofing &%TarPaper=
+ 14976170 27 n 02 ola 0 olla 0 002 @ 15105268 n 0000 #p 12589841 n 0000 | leaf or strip from a leaf of the talipot palm used in India for writing paper &%BodyPart+
+ 14976323 27 n 01 ticker_tape 0 001 @ 14974264 n 0000 | a continuous thin ribbon of paper on which stock quotes are written &%Paper+
+ 14976448 27 n 03 packing_material 0 packing 0 wadding 0 004 @ 14580897 n 0000 + 01483779 v 0201 ~ 14799601 n 0000 ~ 14976634 n 0000 | any material used especially to protect something &%Substance+
 @@ -80510,8 +80510,8 @@
  14991712 27 n 02 plant_material 0 plant_substance 0 007 @ 14580897 n 0000 ~ 14673462 n 0000 ~ 14805899 n 0000 ~ 14823227 n 0000 ~ 14991927 n 0000 ~ 15062641 n 0000 ~ 15098161 n 0000 | material derived from plants &%PlantAgriculturalArtifact+
  14991927 27 n 01 plant_product 0 009 @ 14991712 n 0000 ~ 03060074 n 0000 ~ 04442831 n 0000 ~ 14709265 n 0000 ~ 14744841 n 0000 ~ 14876473 n 0000 ~ 14894481 n 0000 ~ 14959644 n 0000 ~ 15062778 n 0000 | a product made from plant material &%PlantAgriculturalArtifact=
@@ -254,6 +290,24 @@
  14992945 27 n 01 puddle 0 003 @ 14825062 n 0000 + 01484267 v 0101 + 01624743 v 0101 | a mixture of wet clay and sand that can be used to line a pond and that is impervious to water when dry &%Mixture+
  14993137 27 n 05 podzol 0 podzol_soil 0 podsol 0 podsol_soil 0 podsolic_soil 0 001 @ 14844693 n 0000 | a soil that develops in temperate to cold moist climates under coniferous or heath vegetation; an organic mat over a grey leached layer &%Soil+
  14993378 27 n 01 poison_gas 0 004 @ 14877585 n 0000 @ 03013162 n 0000 ~ 14957270 n 0000 ~ 14960721 n 0000 | a gas that is poisonous to breath or contact; used in chemical warfare &%Gas+
+@@ -80774,7 +80774,7 @@
+ 15038987 27 n 02 shark_oil 0 shark-liver_oil 0 001 @ 14755077 n 0000 | a fatty yellow to brown oil obtained from the livers of sharks; used for dressing leather and as a source of vitamin A &%FatTissue+
+ 15039179 27 n 01 sheep_dip 0 002 @ 14980215 n 0000 @ 14940386 n 0000 | a liquid mixture containing pesticides in which sheep are dipped to kill parasites &%Antiparasitic+
+ 15039335 27 n 01 Shetland_wool 0 001 @ 15104217 n 0000 | a wool obtained from sheep of the Shetland islands &%WoolFiber+
+-15039445 27 n 02 shingle 0 shake 0 002 @ 14786479 n 0000 + 01234223 v 0101 | building material used as siding or roofing &%Artifact+
++15039445 27 n 02 shingle 0 shake 0 002 @ 14786479 n 0000 + 01234223 v 0101 | building material used as siding or roofing &%Shingle=
+ 15039568 27 n 02 shoe_polish 0 blacking 0 001 @ 14996020 n 0000 | a substance used to produce a shiny protective surface on footwear &%Substance+
+ 15039703 27 n 01 shot_metal 0 001 @ 14586769 n 0000 | an alloy that is 98% lead and 2% arsenic; used in making small shot &%Mixture+
+ 15039827 27 n 02 siderite 0 chalybite 0 001 @ 14923458 n 0000 | iron ore in the form of ferrous carbonate &%IronOre+
+@@ -80799,7 +80799,7 @@
+ 15042654 27 n 02 sisal 0 sisal_hemp 0 002 @ 14959644 n 0000 #s 04108268 n 0000 | a plant fiber used for making rope &%SisalFiber=
+ 15042772 27 n 01 ski_wax 0 001 @ 15094294 n 0000 | wax used on the bottom of skis &%Wax+
+ 15042856 27 n 03 slag 0 scoria 0 dross 0 002 @ 04157703 n 0000 ~ 14773618 n 0000 | the scum formed by oxidation at the surface of molten metals &%Substance+
+-15043002 27 n 02 slate 1 slating 0 002 @ 15005716 n 0000 + 01338368 v 0101 | thin layers of rock used for roofing &%Mineral+
++15043002 27 n 02 slate 1 slating 0 002 @ 15005716 n 0000 + 01338368 v 0101 | thin layers of rock used for roofing &%Shingle+
+ 15043118 27 n 01 smaltite 0 003 @ 14662574 n 0000 %s 14635290 n 0000 %s 14646610 n 0000 | a grey mineral consisting of cobalt arsenide and nickel; an important source of cobalt and nickel &%Mineral+
+ 15043308 27 n 01 slush 0 002 @ 14845743 n 0000 + 01080060 a 0101 | partially melted snow &%Water+
+ 15043399 27 n 01 smelling_salts 0 002 @ 14873641 n 0000 %s 15052063 n 0000 | a pungent preparation of ammonium carbonate and perfume; sniffed as a stimulant to relieve faintness &%Mixture+
 @@ -80910,14 +80910,14 @@
  15061550 27 n 01 stripper 0 002 @ 14818238 n 0000 + 00194534 v 0101 | a chemical compound used to remove paint or varnish &%CompoundSubstance+
  15061674 27 n 01 strophanthin 0 001 @ 14887305 n 0000 | a bitter and very toxic glycoside derived from plants of the genus Strophanthus; in moderate doses it is a cardiac stimulant but in larger doses it is a powerful poison; used in Africa as an arrow poison &%CompoundSubstance+
@@ -271,3 +325,21 @@
  15063358 27 n 02 sulfanilic_acid 0 sulphanilic_acid 0 001 @ 14607521 n 0000 | a crystalline acid made from aniline and used as a dye &%ChemicalAcid+
  15063493 27 n 02 sulfate 0 sulphate 0 007 @ 15010703 n 0000 ~ 14772877 n 0000 ~ 14822839 n 0000 ~ 14945624 n 0000 ~ 15045782 n 0000 ~ 15046250 n 0000 ~ 15108324 n 0000 | a salt or ester of sulphuric acid &%ChemicalSalt+
  15063699 27 n 02 sulfide 0 sulphide 0 007 @ 14818238 n 0000 %s 14656219 n 0000 ~ 14692844 n 0000 ~ 14913518 n 0000 ~ 14923337 n 0000 ~ 15095926 n 0000 ~ 15108538 n 0000 | a compound of sulphur and some other element that is more electropositive &%CompoundSubstance+
+@@ -80955,7 +80955,7 @@
+ 15069338 27 n 01 tetrodotoxin 0 002 @ 15036321 n 0000 #s 07781972 n 0000 | a powerful neurotoxin found in the ovaries of pufferfish &%Tetrodotoxin=
+ 15069472 27 n 01 tetroxide 0 001 @ 14971519 n 0000 | an oxide containing four atoms of oxygen in the molecule &%CompoundSubstance+
+ 15069584 27 n 02 tetryl 0 nitramine 0 001 @ 03304730 n 0000 | a yellow crystalline explosive solid that is used in detonators &%Mixture+
+-15069712 27 n 01 thatch 0 002 @ 15005716 n 0000 + 01233838 v 0101 | plant stalks used as roofing material &%BodyPart+
++15069712 27 n 01 thatch 0 002 @ 15005716 n 0000 + 01233838 v 0101 | plant stalks used as roofing material &%Thatch=
+ 15069820 27 n 02 thickening 0 thickener 0 003 @ 14580897 n 0000 + 00431610 v 0201 + 00431327 v 0201 | any material used to thicken; "starch is used in cooking as a thickening" &%Substance+
+ 15069998 27 n 01 thiouracil 0 001 @ 14727670 n 0000 | depresses the function of the thyroid gland &%Depressant+
+ 15070098 27 n 01 thiocyanate 0 001 @ 15010703 n 0000 | a salt of thiocyanic acid; formed when alkaline cyanides are fused with sulfur &%ChemicalSalt+
+@@ -80984,7 +80984,7 @@
+ 15073973 27 n 06 thyrotropin 0 thyrotropic_hormone 0 thyrotrophin 0 thyrotrophic_hormone 0 thyroid-stimulating_hormone 0 TSH 0 001 @ 05407119 n 0000 | anterior pituitary hormone that stimulates the function of the thyroid gland &%HormoneTSH=
+ 15074203 27 n 05 thyrotropin-releasing_hormone 0 TRH 0 thyrotropin-releasing_factor 0 TRF 0 protirelin 0 001 @ 05407119 n 0000 | hormone released by the hypothalamus that controls the release of thyroid-stimulating hormone from the anterior pituitary &%Hormone+
+ 15074456 27 n 01 thyronine 0 001 @ 14601829 n 0000 | a phenolic amino acid of which thyroxine is a derivative &%AminoAcid+
+-15074568 27 n 02 tile 0 roofing_tile 0 006 @ 15005716 n 0000 + 01338663 v 0101 %s 14813182 n 0000 ~ 14908027 n 0000 ~ 14976759 n 0000 ~ 15005577 n 0000 | a thin flat slab of fired clay used for roofing &%Artifact+
++15074568 27 n 02 tile 0 roofing_tile 0 006 @ 15005716 n 0000 + 01338663 v 0101 %s 14813182 n 0000 ~ 14908027 n 0000 ~ 14976759 n 0000 ~ 15005577 n 0000 | a thin flat slab of fired clay used for roofing &%RoofTile=
+ 15074772 27 n 02 till 0 boulder_clay 0 002 @ 14844693 n 0000 + 01740608 v 0101 | unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together &%Soil+
+ 15074962 27 n 02 tissue 2 tissue_paper 0 005 @ 14974264 n 0000 ~ 14812566 n 0000 ~ 14864259 n 0000 ~ 14928008 n 0000 ~ 15075141 n 0000 | a soft thin (usually translucent) paper &%Paper+
+ 15075141 27 n 03 toilet_tissue 0 toilet_paper 0 bathroom_tissue 0 002 @ 15074962 n 0000 ~ 15075298 n 0000 | a soft thin absorbent paper for use in toilets &%Paper+
