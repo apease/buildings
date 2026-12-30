@@ -101,7 +101,7 @@ glassware	reuse	Tableware			out of scope
 glued laminated timber	new	GluedLaminatedTimber	EngineeredWood	BuildingMaterials.kif	termFormat glulam
 grating	new	Grating	EngineeringComponent	BuildingComponents.kif	metal floor grating, not optical
 grout	new	Grout	Mixture	BuildingMaterials.kif
-gypsum board	new	GypsumBoard	BoardOrBlock	BuildingMaterials.kif	material Gypsum (legacy Cement.kif)
+gypsum board	new	GypsumBoard	BoardOrBlock	BuildingMaterials.kif	batch 4; GypsumPlaster core between two Paper sheets
 gyspum roof boards	compositional	GypsumBoard			source typo
 hardwood	reuse	Hardwood
 hempcrete	new	Hempcrete	CompositeMaterial	BuildingMaterials.kif	relate HempFiber, Lime
@@ -140,7 +140,7 @@ panelling	new	Panelling	WallCovering	BuildingComponents.kif
 parallel strand lumber	new	ParallelStrandLumber	EngineeredWood	BuildingMaterials.kif
 pavers	new	Paver	BoardOrBlock	BuildingMaterials.kif
 plank	new	Plank	Lumber	BuildingMaterials.kif
-plaster	new	Plaster	Mixture	BuildingMaterials.kif
+plaster	new	Plaster	Mixture	BuildingMaterials.kif	batch 4
 plastic	reuse	Plastic
 plastic laminate	new	PlasticLaminate	Plastic	BuildingMaterials.kif
 plumbing	new	PlumbingSystem	PhysicalSystem	BuildingComponents.kif	relate Toilet, Faucet, Pipe
@@ -190,7 +190,7 @@ stone slab	compositional	RoofTile			material Stone
 straw	new	Straw	PlantSubstance	BuildingMaterials.kif	thatch and adobe ingredient; not Tube
 structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif
 strut channel	new	StrutChannel	EngineeringComponent	BuildingComponents.kif
-stucco	new	Stucco	Mixture	BuildingMaterials.kif	relate Plaster, CementRender
+stucco	new	Stucco	Mixture	BuildingMaterials.kif	batch 4; distinguished from Plaster by purpose (outside surface of a Building)
 stud	new	WallStud	StructuralMember	BuildingComponents.kif	batch 3
 subfloor	new	Subfloor	StationaryArtifact	BuildingComponents.kif	batch 3; part of a Floor, meets the joists
 surface finishing	skip-process
@@ -253,7 +253,7 @@ limestone	new	Limestone	Rock	BuildingMaterials.kif	coverage-check gap
 sandstone	new	Sandstone	Rock	BuildingMaterials.kif	coverage-check gap
 pipe	new	Pipe	Tube	BuildingComponents.kif	check Tube exists; coverage-check gap
 building code	new	BuildingCode	Policy	BuildingComponents.kif	batch 3; policyOwner Government gives property Law; limits via maximumStepRise, conforms and confersNorm
-gypsum	reuse	Gypsum			legacy Cement.kif; brought in under D1
+gypsum	new	Gypsum	Mineral	BuildingMaterials.kif	batch 4; redefined from legacy Cement.kif under Mineral (was CompoundSubstance)
 pound per square inch	new	PoundForcePerSquareInch	CompositeUnitOfMeasure	BuildingMaterials.kif	instance, not subclass; psi for concrete-strength unit tests; batch 2
 divan	deferred				Furniture and furnishings
 wardrobe	deferred				Furniture and furnishings
@@ -606,3 +606,7 @@ stair tread	new	StairTread	StationaryArtifact	BuildingComponents.kif	batch 3
 stair riser	new	StairRiser	StationaryArtifact	BuildingComponents.kif	batch 3
 step rise	new	stepRise		BuildingComponents.kif	batch 3; relation StairStep to LengthMeasure, single-valued
 maximum step rise	new	maximumStepRise		BuildingComponents.kif	batch 3; relation BuildingCode to LengthMeasure
+gypsum plaster	new	GypsumPlaster	Plaster	BuildingMaterials.kif	batch 4; plaster of Paris
+type x drywall	new	FireResistantGypsumBoard	GypsumBoard	BuildingMaterials.kif	batch 4
+fire-resistance rating	new	fireResistanceRating		BuildingMaterials.kif	batch 4; relation Object to TimeDuration
+lath	new	Lath	Artifact	BuildingComponents.kif	batch 4; Wood or Steel strips under plaster

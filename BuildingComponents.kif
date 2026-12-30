@@ -8,8 +8,8 @@
 ;; 1386218326) and the articles it links to.  The articles used, with the
 ;; revision of each, are Joist (1359308920), Rafter (1388139796), Wall stud
 ;; (1378679622), Floor (1391412822), Staircase (1393708188), Stairs
-;; (1393057680), Beam (structure) (1359179589) and Building code
-;; (1384485444).  Documentation marked [from Wikipedia] uses or adapts
+;; (1393057680), Beam (structure) (1359179589), Building code
+;; (1384485444) and Lath and plaster (1391426935).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
@@ -200,6 +200,41 @@ and bottom plates.  &%Wood is the most common material for studs, and
 (disjoint Joist Rafter)
 (disjoint Joist WallStud)
 (disjoint Rafter WallStud)
+
+;; ---------------------------------------------------------------------------
+;; Lath
+;; ---------------------------------------------------------------------------
+
+(subclass Lath Artifact)
+(subclass Lath CorpuscularObject)
+(documentation Lath EnglishWrittenLanguage "A narrow (&%LongAndThin) strip
+of &%Wood or metal (&%Steel) nailed across the &%WallStuds of a &%Wall or
+the &%Joists of a &%Ceiling, to hold a coat of &%Plaster.  Lath and plaster
+was largely replaced by &%GypsumBoard. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Lath "lath")
+(relatedInternalConcept Lath Plaster)
+
+(=>
+  (instance ?L Lath)
+  (attribute ?L LongAndThin))
+
+(=>
+  (instance ?L Lath)
+  (or
+    (material Wood ?L)
+    (material Steel ?L)))
+
+(=>
+  (instance ?L Lath)
+  (hasPurpose ?L
+    (exists (?M ?P)
+      (and
+        (or
+          (instance ?M WallStud)
+          (instance ?M Joist))
+        (connected ?L ?M)
+        (instance ?P Plaster)
+        (meetsSpatially ?P ?L)))))
 
 ;; ---------------------------------------------------------------------------
 ;; Floors

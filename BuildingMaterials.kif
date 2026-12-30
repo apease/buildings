@@ -9,6 +9,8 @@
 ;; materials" (revision 1391628144) and the articles they link to; the
 ;; revision of each linked article used is recorded in
 ;; sources/wikipedia-linked-revisions.tsv of the buildings repository.
+;; Articles used that the lists do not link to: Gypsum (revision
+;; 1388565530).
 ;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
 ;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
@@ -749,3 +751,270 @@ called pressure-treated lumber. [from Wikipedia]")
     (and
       (instance ?P WoodPreserving)
       (patient ?P ?L))))
+
+;; ---------------------------------------------------------------------------
+;; Gypsum, plaster, stucco and gypsum board
+;; ---------------------------------------------------------------------------
+
+(subclass Gypsum Mineral)
+(documentation Gypsum EnglishWrittenLanguage "A soft &%Mineral made of
+calcium sulfate with water bound in its crystals.  It is the main
+ingredient of &%GypsumPlaster, and so of &%GypsumBoard.  Gypsum that is
+heated (&%Heating) is likely to give off that water as vapor. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Gypsum "gypsum")
+(roomTempState Gypsum Solid)
+
+(=>
+  (and
+    (instance ?G Gypsum)
+    (instance ?H Heating)
+    (patient ?H ?G))
+  (modalAttribute
+    (exists (?V)
+      (and
+        (instance ?V WaterSolution)
+        (attribute ?V Gas)
+        (result ?H ?V)))
+    Likely))
+
+(subclass Plaster Mixture)
+(subclass Plaster BuildingMaterial)
+(documentation Plaster EnglishWrittenLanguage "A &%Mixture used to coat
+(&%Covering) the &%Walls and &%Ceilings of &%Rooms.  Plaster is usually
+mixed with water into a paste just before it is applied; the paste is
+&%Fluid at first and later hardens (&%Solid).  Plaster based on gypsum is
+&%GypsumPlaster.  The mixture that covers the outside of a building is
+called &%Stucco or render. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Plaster "plaster")
+(relatedInternalConcept Plaster Stucco)
+
+(=>
+  (instance ?P Plaster)
+  (exists (?T1 ?T2)
+    (and
+      (earlier ?T1 ?T2)
+      (holdsDuring ?T1
+        (attribute ?P Fluid))
+      (holdsDuring ?T2
+        (attribute ?P Solid)))))
+
+(=>
+  (instance ?P Plaster)
+  (modalAttribute
+    (ingredient WaterSolution ?P) Likely))
+
+(=>
+  (instance ?P Plaster)
+  (hasPurpose ?P
+    (exists (?C ?H ?S ?R)
+      (and
+        (instance ?C Covering)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?P)
+        (or
+          (instance ?S Wall)
+          (instance ?S Ceiling))
+        (instance ?R Room)
+        (part ?S ?R)
+        (patient ?C ?S)))))
+
+(subclass GypsumPlaster Plaster)
+(documentation GypsumPlaster EnglishWrittenLanguage "&%Plaster made from
+&%Gypsum that has been heated to drive off most of its water; mixed with
+water again, it sets hard.  It is the core of &%GypsumBoard. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage GypsumPlaster "gypsum plaster")
+(termFormat EnglishWrittenLanguage GypsumPlaster "plaster of Paris")
+
+(=>
+  (instance ?P GypsumPlaster)
+  (ingredient Gypsum ?P))
+
+(subclass Stucco Mixture)
+(subclass Stucco BuildingMaterial)
+(documentation Stucco EnglishWrittenLanguage "A &%Mixture, usually of
+&%Sand and water with a binder, that is applied wet (&%Fluid) and hardens
+to a dense solid (&%Solid).  It is used to cover the outside of &%Buildings,
+where &%Plaster is used inside; the two names differ more by use than by
+what the mixture is made of. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Stucco "stucco")
+(termFormat EnglishWrittenLanguage Stucco "render")
+
+(=>
+  (instance ?S Stucco)
+  (exists (?T1 ?T2)
+    (and
+      (earlier ?T1 ?T2)
+      (holdsDuring ?T1
+        (attribute ?S Fluid))
+      (holdsDuring ?T2
+        (attribute ?S Solid)))))
+
+(=>
+  (instance ?S Stucco)
+  (and
+    (modalAttribute
+      (ingredient Sand ?S) Likely)
+    (modalAttribute
+      (ingredient WaterSolution ?S) Likely)))
+
+(=>
+  (instance ?S Stucco)
+  (hasPurpose ?S
+    (exists (?C ?H ?F ?B)
+      (and
+        (instance ?C Covering)
+        (instance ?H Human)
+        (agent ?C ?H)
+        (resource ?C ?S)
+        (instance ?B Building)
+        (surface ?F ?B)
+        (patient ?C ?F)))))
+
+(subclass GypsumBoard BoardOrBlock)
+(subclass GypsumBoard BuildingMaterial)
+(documentation GypsumBoard EnglishWrittenLanguage "A panel with a core of
+&%GypsumPlaster between two sheets of &%Paper, used to build the inside
+&%Walls and &%Ceilings of &%Rooms.  Common thicknesses (&%thickness) are
+1/2 and 5/8 of an inch (&%Inch).  Gypsum board is easily damaged
+(&%Damaging) by water: a &%Wet board is likely to be damaged, and a
+&%Fungus such as mold can grow on it. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage GypsumBoard "gypsum board")
+(termFormat EnglishWrittenLanguage GypsumBoard "drywall")
+(termFormat EnglishWrittenLanguage GypsumBoard "plasterboard")
+(termFormat EnglishWrittenLanguage GypsumBoard "wallboard")
+(termFormat EnglishWrittenLanguage GypsumBoard "gyp-board")
+(relatedInternalConcept GypsumBoard Plaster)
+
+(=>
+  (instance ?B GypsumBoard)
+  (exists (?C ?P1 ?P2)
+    (and
+      (instance ?C GypsumPlaster)
+      (instance ?P1 Paper)
+      (instance ?P2 Paper)
+      (not
+        (equal ?P1 ?P2))
+      (part ?C ?B)
+      (part ?P1 ?B)
+      (part ?P2 ?B)
+      (between ?P1 ?C ?P2))))
+
+(=>
+  (instance ?B GypsumBoard)
+  (hasPurpose ?B
+    (exists (?S ?R)
+      (and
+        (or
+          (instance ?S Wall)
+          (instance ?S Ceiling))
+        (instance ?R Room)
+        (part ?S ?R)
+        (part ?B ?S)))))
+
+(=>
+  (instance ?B GypsumBoard)
+  (modalAttribute
+    (exists (?T)
+      (and
+        (instance ?T LengthMeasure)
+        (or
+          (equal ?T
+            (MeasureFn 0.5 Inch))
+          (equal ?T
+            (MeasureFn 0.625 Inch)))
+        (thickness ?B ?T)))
+    Likely))
+
+(=>
+  (and
+    (instance ?B GypsumBoard)
+    (attribute ?B Wet))
+  (and
+    (modalAttribute
+      (exists (?D)
+        (and
+          (instance ?D Damaging)
+          (patient ?D ?B)))
+      Likely)
+    (modalAttribute
+      (exists (?F)
+        (and
+          (instance ?F Fungus)
+          (located ?F ?B)))
+      Possibility)))
+
+(subclass FireResistantGypsumBoard GypsumBoard)
+(documentation FireResistantGypsumBoard EnglishWrittenLanguage "A
+&%GypsumBoard whose core has &%Glass fibers mixed in, to resist &%Fire.
+Its purpose is to be part of a &%Wall that
+has a &%fireResistanceRating.  It is known as Type X board. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage FireResistantGypsumBoard "Type X drywall")
+(termFormat EnglishWrittenLanguage FireResistantGypsumBoard "fire-resistant gypsum board")
+
+(=>
+  (instance ?B FireResistantGypsumBoard)
+  (exists (?C ?G)
+    (and
+      (instance ?C GypsumPlaster)
+      (part ?C ?B)
+      (instance ?G Glass)
+      (attribute ?G LongAndThin)
+      (part ?G ?C))))
+
+(=>
+  (instance ?B FireResistantGypsumBoard)
+  (hasPurpose ?B
+    (exists (?W ?D)
+      (and
+        (instance ?W Wall)
+        (part ?B ?W)
+        (instance ?D TimeDuration)
+        (fireResistanceRating ?W ?D)))))
+
+(instance fireResistanceRating BinaryPredicate)
+(instance fireResistanceRating SingleValuedRelation)
+(domain fireResistanceRating 1 Object)
+(domain fireResistanceRating 2 TimeDuration)
+(documentation fireResistanceRating EnglishWrittenLanguage
+"(&%fireResistanceRating ?OBJ ?TIME) means that ?OBJ, such as a &%Wall or a
+door, withstands a standard &%Fire test for ?TIME: a fire that heats
+(&%Heating) it for less than ?TIME is unlikely (&%Unlikely) to set it
+burning (&%Combustion). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage fireResistanceRating "fire-resistance rating")
+(termFormat EnglishWrittenLanguage fireResistanceRating "fire rating")
+
+(=>
+  (and
+    (fireResistanceRating ?O ?D1)
+    (fireResistanceRating ?O ?D2))
+  (equal ?D1 ?D2))
+
+(=>
+  (and
+    (fireResistanceRating ?O ?RATED)
+    (instance ?RATED TimeDuration)
+    (equal ?RATED
+      (MeasureFn ?N ?U))
+    (instance ?F Fire)
+    (instance ?H Heating)
+    (patient ?H ?O)
+    (causes ?F ?H)
+    (duration
+      (WhenFn ?H) ?E)
+    (instance ?E TimeDuration)
+    (equal ?E
+      (MeasureFn ?M ?U))
+    (lessThan ?M ?N))
+  (modalAttribute
+    (exists (?C)
+      (and
+        (instance ?C Combustion)
+        (patient ?C ?O)
+        (during
+          (WhenFn ?C)
+          (WhenFn ?H))))
+    Unlikely))

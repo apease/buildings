@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.288766196 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 14:37:39.122842956 -0800
 @@ -15140,7 +15140,7 @@
  02815600 06 n 02 beads 0 string_of_beads 0 003 @ 04338359 n 0000 ~ 04109335 n 0000 ~ 04549407 n 0000 | several beads threaded together on a string &%ArtWork+
  02815749 06 n 01 beaker 0 001 @ 03147509 n 0000 | a cup (usually without a handle) &%Artifact+
@@ -45,6 +45,24 @@
  03601964 06 n 01 joker 0 001 @ 03963982 n 0000 | a playing card that is usually printed with a picture of a jester &%PlayingCard+
  03602081 06 n 02 jolly_boat 0 jolly 0 001 @ 04612504 n 0000 | a yawl used by a ship's sailors for general work &%TransportationDevice+
  03602194 06 n 01 jorum 0 001 @ 02881193 n 0000 | a large drinking bowl &%Bowl+
+@@ -20084,7 +20084,7 @@
+ 03645730 06 n 01 lateen-rig 0 003 @ 04091247 n 0000 #p 03186285 n 0000 %p 03645577 n 0000 | the rig on a lateen-rigged sailing vessel &%Device+
+ 03645866 06 n 01 Lateran_Palace 0 002 @i 03877845 n 0000 #p 08807554 n 0000 | a palace that served as the residence of the popes until the 14th century &%Building@
+ 03646020 06 n 03 latex_paint 0 latex 0 rubber-base_paint 0 001 @ 04557308 n 0000 | a water-base paint that has a latex binder &%Solution+
+-03646148 06 n 01 lath 0 002 @ 04234455 n 0000 #p 03646916 n 0000 | a narrow thin strip of wood used as backing for plaster or to make latticework &%Artifact+
++03646148 06 n 01 lath 0 002 @ 04234455 n 0000 #p 03646916 n 0000 | a narrow thin strip of wood used as backing for plaster or to make latticework &%Lath=
+ 03646296 06 n 01 lathe 0 006 @ 04184435 n 0000 ~ 02829510 n 0000 %p 02969010 n 0000 %p 03027250 n 0000 %p 03490449 n 0000 %p 03490649 n 0000 | machine tool for shaping metal or wood; the workpiece turns about a horizontal axis against a fixed tool &%Lathe=
+ 03646546 06 n 02 lathi 0 lathee 0 001 @ 03053474 n 0000 | club consisting of a heavy stick (often bamboo) bound with iron; used by police in India &%Weapon+
+ 03646695 06 n 01 Latin_cross 0 001 @ 03135152 n 0000 | a cross with the lowest arm being longer than the others &%Artifact+
+@@ -21925,7 +21925,7 @@
+ 03957315 06 n 01 planter 0 002 @ 03991062 n 0000 + 01567275 v 0101 | a decorative pot for house plants &%Container+
+ 03957420 06 n 03 plaster 0 adhesive_plaster 0 sticking_plaster 0 002 @ 02680337 n 0000 ~ 03121556 n 0000 | adhesive tape used in dressing wounds &%Mixture+
+ 03957567 06 n 02 plaster 1 plasterwork 0 003 @ 04362025 n 0000 + 01360899 v 0101 ~ 03890358 n 0000 | a surface of hardened plaster (as on a wall or ceiling); "there were cracks in the plaster" &%Artifact+
+-03957762 06 n 02 plasterboard 0 gypsum_board 0 002 @ 04547991 n 0000 ~ 04189816 n 0000 | wallboard with a gypsum plaster core bonded to layers of paper or fiberboard; used instead of plaster or wallboard to make interior walls &%Artifact+
++03957762 06 n 02 plasterboard 0 gypsum_board 0 002 @ 04547991 n 0000 ~ 04189816 n 0000 | wallboard with a gypsum plaster core bonded to layers of paper or fiberboard; used instead of plaster or wallboard to make interior walls &%GypsumBoard=
+ 03957991 06 n 01 plastering_trowel 0 001 @ 04489817 n 0000 | a trowel used to spread and smooth plaster &%HandTool+
+ 03958097 06 n 01 plastic_art 0 002 @ 02743547 n 0000 ~ 04157320 n 0000 | the arts of shaping or modeling; carving and sculpture &%FieldOfStudy+
+ 03958227 06 n 01 plastic_bag 0 002 @ 02773037 n 0000 ~ 02841063 n 0000 | a bag made of thin plastic material &%Bag+
 @@ -21997,7 +21997,7 @@
  03970673 06 n 02 plutonium_trigger 0 plutonium_pit 0 002 @ 04483073 n 0000 #p 02753044 n 0000 | a steel or beryllium sphere containing plutonium 239 that triggers nuclear fission when compressed by explosives &%Device+
  03970884 06 n 01 ply 0 002 @ 03650173 n 0000 ;u 06307152 n 0000 | (usually in combinations) one of several layers of cloth or paper or wood as in plywood &%Object+
@@ -117,6 +135,15 @@
  04503836 06 n 04 two-handed_saw 0 whipsaw 0 two-man_saw 0 lumberman's_saw 0 003 @ 04140064 n 0000 + 01559767 v 0201 ~ 03951800 n 0000 | a saw with handles at both ends; intended for use by two people &%Saw+
  04504038 06 n 01 two-man_tent 0 001 @ 04411264 n 0000 | a tent designed for occupancy by two persons &%Tent+
  04504141 06 n 03 two-piece 2 two-piece_suit 0 lounge_suit 0 001 @ 02925519 n 0000 | a business suit consisting of a matching jacket and skirt or trousers &%ClothingSuit+
+@@ -25456,7 +25456,7 @@
+ 04546855 06 n 01 wall 0 026 @ 03894379 n 0000 #p 02913152 n 0000 #p 04105893 n 0000 #p 03479952 n 0000 + 01130607 v 0101 %p 02734217 n 0000 ~ 02755823 n 0000 ~ 02817386 n 0000 %p 02957427 n 0000 ~ 02987823 n 0000 ~ 03017698 n 0000 %p 03120029 n 0000 %p 03224032 n 0000 ~ 03347980 n 0000 ~ 03409393 n 0000 %p 03503097 n 0000 %p 03882611 n 0000 ~ 03889626 n 0000 %p 03934042 n 0000 ~ 04013176 n 0000 ~ 04215588 n 0000 %p 04544138 n 0000 ~ 04544325 n 0000 %p 04548503 n 0000 ~i 08797619 n 0000 ~i 08886814 n 0000 | an architectural partition with a height and length greater than its thickness; used to divide or enclose an area or to support another structure; "the south wall had a small window"; "the walls were covered with pictures" &%Wall=
+ 04547592 06 n 01 wall 2 004 @ 03327234 n 0000 + 01130607 v 0101 ~ 03895038 n 0000 ~ 04082710 n 0000 | a masonry fence (as around an estate or garden); "the wall followed the road"; "he ducked behind the garden wall and waited" &%Fence+
+ 04547821 06 n 01 wall 3 001 @ 03650173 n 0000 | a layer of material that encloses space; "the walls of the cylinder were perforated"; "the container's walls were blue" &%Artifact+
+-04547991 06 n 03 wallboard 0 drywall 0 dry_wall 1 004 @ 02856463 n 0000 ~ 02818402 n 0000 ~ 03331390 n 0000 ~ 03957762 n 0000 | a wide flat board used to cover walls or partitions; made from plaster or wood pulp or other materials and used primarily to form the interior walls of houses &%BoardOrBlock+
++04547991 06 n 03 wallboard 0 drywall 0 dry_wall 1 004 @ 02856463 n 0000 ~ 02818402 n 0000 ~ 03331390 n 0000 ~ 03957762 n 0000 | a wide flat board used to cover walls or partitions; made from plaster or wood pulp or other materials and used primarily to form the interior walls of houses &%GypsumBoard+
+ 04548280 06 n 01 wall_clock 0 001 @ 03046257 n 0000 | a clock mounted on a wall &%Clock+
+ 04548362 06 n 04 wallet 0 billfold 0 notecase 0 pocketbook 2 001 @ 02974697 n 0000 | a pocket-size case for holding papers and paper money &%Container+
+ 04548503 06 n 01 wall_panel 0 002 @ 03882611 n 0000 #p 04546855 n 0000 | paneling that forms part of a wall &%EngineeringComponent+
 @@ -36106,7 +36106,7 @@
  06667792 10 n 01 legal_code 0 007 @ 06667317 n 0000 ;c 08441203 n 0000 ~ 06534659 n 0000 ~ 06534918 n 0000 ~ 06539178 n 0000 ~ 06668019 n 0000 ~ 06668147 n 0000 | a code of laws adopted by a state or nation; "a code of laws" &%Law+
  06668019 10 n 01 penal_code 0 002 @ 06667792 n 0000 ;c 08441203 n 0000 | the legal code governing crimes and their punishment &%Law+
@@ -135,6 +162,15 @@
  13711663 23 n 01 millibar 0 002 @ 13607985 n 0000 #p 13711855 n 0000 | a unit of atmospheric pressure equal to one thousandth of a bar; "atmospheric pressure at sea level is 1013 millibars" &%UnitOfMeasure@
  13711855 23 n 01 bar 0 004 @ 13607985 n 0000 ;c 06118563 n 0000 %p 13711663 n 0000 %p 13712120 n 0000 | (meteorology) a unit of pressure equal to a million dynes per square centimeter; "unfortunately some writers have used bar for one dyne per square centimeter" &%UnitOfMeasure@
  13712120 23 n 03 barye 0 bar_absolute 0 microbar 0 002 @ 13607985 n 0000 #p 13711855 n 0000 | the absolute unit of pressure equal to one dyne per square centimeter &%UnitOfMeasure@
+@@ -78688,7 +78688,7 @@
+ 14677314 27 n 02 goethite 0 gothite 0 002 @ 14923458 n 0000 #s 14889479 n 0000 | a red or yellow or brown mineral; an oxide of iron that is a common constituent of rust &%IronOre+
+ 14677485 27 n 02 greaves 0 crackling 0 001 @ 15004501 n 0000 | the residue that remains after animal fat has been rendered &%Clothing+
+ 14677610 27 n 02 greenockite 0 cadmium_sulphide 0 001 @ 14662574 n 0000 | ore of cadmium; a rare yellowish mineral consisting of cadmium sulphide in crystalline form &%Mineral+
+-14677778 27 n 01 gypsum 0 007 @ 14662574 n 0000 @ 14937521 n 0000 #s 14992613 n 0000 %s 14632648 n 0000 ~ 14665351 n 0000 ~ 14676756 n 0000 ~ 14903942 n 0000 | a common white or colorless mineral (hydrated calcium sulphate) used to make cements and plasters (especially plaster of Paris) &%Mineral+
++14677778 27 n 01 gypsum 0 007 @ 14662574 n 0000 @ 14937521 n 0000 #s 14992613 n 0000 %s 14632648 n 0000 ~ 14665351 n 0000 ~ 14676756 n 0000 ~ 14903942 n 0000 | a common white or colorless mineral (hydrated calcium sulphate) used to make cements and plasters (especially plaster of Paris) &%Gypsum=
+ 14678068 27 n 01 hausmannite 0 003 @ 14662574 n 0000 %s 14644654 n 0000 %s 14680963 n 0000 | a mineral consisting of manganese tetroxide; a source of manganese &%Mineral+
+ 14678230 27 n 04 heavy_spar 0 barite 0 barytes 0 barium_sulphate 1 002 @ 14662574 n 0000 %s 14629998 n 0000 | a white or colorless mineral (BaSO4); the main source of barium &%Barite=
+ 14678406 27 n 02 hemimorphite 0 calamine 0 003 @ 14662574 n 0000 #s 02937766 n 0000 %s 14632444 n 0000 | a white mineral; a common ore of zinc &%Mineral+
 @@ -79312,7 +79312,7 @@
  14786110 27 n 01 buffer_solution 0 004 @ 14589223 n 0000 %s 14785941 n 0000 ~ 14786257 n 0000 ~ 14786361 n 0000 | a solution containing a buffer &%Solution+
  14786257 27 n 01 starting_buffer 0 001 @ 14786110 n 0000 | buffer solution at the start of a reaction &%Solution+
@@ -162,3 +198,23 @@
  14956027 27 n 01 mucoid 0 002 @ 14888310 n 0000 + 02903793 a 0101 | any of several glycoproteins similar to mucin &%Protein+
  14956143 27 n 01 mucopolysaccharide 0 002 @ 14994004 n 0000 ~ 14909895 n 0000 | complex polysaccharides containing an amino group; occur chiefly as components of connective tissue &%Carbohydrate+
  14956325 27 n 02 mud 0 clay 2 007 @ 14844693 n 0000 + 02548066 a 0105 + 01361884 v 0101 + 01534745 v 0103 ~ 14780605 n 0000 ~ 14780737 n 0000 ~ 14956523 n 0000 | water soaked soil; soft wet earth &%Mud=
+@@ -80510,8 +80510,8 @@
+ 14991712 27 n 02 plant_material 0 plant_substance 0 007 @ 14580897 n 0000 ~ 14673462 n 0000 ~ 14805899 n 0000 ~ 14823227 n 0000 ~ 14991927 n 0000 ~ 15062641 n 0000 ~ 15098161 n 0000 | material derived from plants &%PlantAgriculturalArtifact+
+ 14991927 27 n 01 plant_product 0 009 @ 14991712 n 0000 ~ 03060074 n 0000 ~ 04442831 n 0000 ~ 14709265 n 0000 ~ 14744841 n 0000 ~ 14876473 n 0000 ~ 14894481 n 0000 ~ 14959644 n 0000 ~ 15062778 n 0000 | a product made from plant material &%PlantAgriculturalArtifact=
+ 14992165 27 n 01 plasma 1 001 @ 14806333 n 0000 | a green slightly translucent variety of chalcedony used as a gemstone &%Mineral+
+-14992287 27 n 01 plaster 0 010 @ 14586258 n 0000 @ 14825062 n 0000 + 01360899 v 0101 + 01362568 v 0101 ~ 03342657 n 0000 ~ 14891988 n 0000 ~ 14977358 n 0000 ~ 15006012 n 0000 ~ 15048888 n 0000 ~ 15062057 n 0000 | a mixture of lime or gypsum with sand and water; hardens into a smooth solid; used to cover walls and ceilings &%Mixture+
+-14992613 27 n 02 plaster_of_Paris 0 plaster 1 004 @ 14937521 n 0000 + 01362568 v 0201 ~ 14676756 n 0000 %s 14677778 n 0000 | any of several gypsum cements; a white powder (a form of calcium sulphate) that forms a paste when mixed with water and hardens into a solid; used in making molds and sculptures and casts for broken limbs &%CompoundSubstance+
++14992287 27 n 01 plaster 0 010 @ 14586258 n 0000 @ 14825062 n 0000 + 01360899 v 0101 + 01362568 v 0101 ~ 03342657 n 0000 ~ 14891988 n 0000 ~ 14977358 n 0000 ~ 15006012 n 0000 ~ 15048888 n 0000 ~ 15062057 n 0000 | a mixture of lime or gypsum with sand and water; hardens into a smooth solid; used to cover walls and ceilings &%Plaster=
++14992613 27 n 02 plaster_of_Paris 0 plaster 1 004 @ 14937521 n 0000 + 01362568 v 0201 ~ 14676756 n 0000 %s 14677778 n 0000 | any of several gypsum cements; a white powder (a form of calcium sulphate) that forms a paste when mixed with water and hardens into a solid; used in making molds and sculptures and casts for broken limbs &%GypsumPlaster=
+ 14992945 27 n 01 puddle 0 003 @ 14825062 n 0000 + 01484267 v 0101 + 01624743 v 0101 | a mixture of wet clay and sand that can be used to line a pond and that is impervious to water when dry &%Mixture+
+ 14993137 27 n 05 podzol 0 podzol_soil 0 podsol 0 podsol_soil 0 podsolic_soil 0 001 @ 14844693 n 0000 | a soil that develops in temperate to cold moist climates under coniferous or heath vegetation; an organic mat over a grey leached layer &%Soil+
+ 14993378 27 n 01 poison_gas 0 004 @ 14877585 n 0000 @ 03013162 n 0000 ~ 14957270 n 0000 ~ 14960721 n 0000 | a gas that is poisonous to breath or contact; used in chemical warfare &%Gas+
+@@ -80910,7 +80910,7 @@
+ 15061550 27 n 01 stripper 0 002 @ 14818238 n 0000 + 00194534 v 0101 | a chemical compound used to remove paint or varnish &%CompoundSubstance+
+ 15061674 27 n 01 strophanthin 0 001 @ 14887305 n 0000 | a bitter and very toxic glycoside derived from plants of the genus Strophanthus; in moderate doses it is a cardiac stimulant but in larger doses it is a powerful poison; used in Africa as an arrow poison &%CompoundSubstance+
+ 15061936 27 n 01 strontianite 0 002 @ 14662574 n 0000 %s 14655731 n 0000 | a mineral consisting of strontium carbonate &%Mineral+
+-15062057 27 n 01 stucco 0 004 @ 14992287 n 0000 + 01261371 v 0101 + 01678279 v 0101 ~ 15060326 n 0000 | a plaster now made mostly from Portland cement and sand and lime; applied while soft to cover exterior walls or surfaces &%Mixture+
++15062057 27 n 01 stucco 0 004 @ 14992287 n 0000 + 01261371 v 0101 + 01678279 v 0101 ~ 15060326 n 0000 | a plaster now made mostly from Portland cement and sand and lime; applied while soft to cover exterior walls or surfaces &%Stucco=
+ 15062284 27 n 01 sublimate 0 006 @ 14877585 n 0000 + 00366020 v 0102 + 00475183 v 0102 + 00365810 v 0102 + 00365810 v 0101 ~ 14950694 n 0000 | the product of vaporization of a solid &%Substance+
+ 15062468 27 n 01 tallow 0 004 @ 14755077 n 0000 ~ 14774397 n 0000 ~ 14839206 n 0000 ~ 14957795 n 0000 | obtained from suet and used in making soap, candles and lubricants &%FatTissue+
+ 15062641 27 n 01 vegetable_tallow 0 001 @ 14991712 n 0000 | a waxy fat obtained from certain plants (e.g. bayberry) and used as tallow &%BodySubstance+
