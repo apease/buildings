@@ -9,7 +9,9 @@
 ;; revision of each, are Joist (1359308920), Rafter (1388139796), Wall stud
 ;; (1378679622), Floor (1391412822), Staircase (1393708188), Stairs
 ;; (1393057680), Beam (structure) (1359179589), Building code
-;; (1384485444) and Lath and plaster (1391426935).  Documentation marked [from Wikipedia] uses or adapts
+;; (1384485444), Lath and plaster (1391426935), Column (1388665400), Lintel
+;; (1389084129), Sill plate (1373704821), Foundation (engineering)
+;; (1368412007), Purlin (1286431168) and I-beam (1391865056).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
@@ -200,6 +202,197 @@ and bottom plates.  &%Wood is the most common material for studs, and
 (disjoint Joist Rafter)
 (disjoint Joist WallStud)
 (disjoint Rafter WallStud)
+
+;; ---------------------------------------------------------------------------
+;; Columns, headers, plates, purlins and foundations
+;; ---------------------------------------------------------------------------
+
+(subclass StructuralColumn StructuralMember)
+(documentation StructuralColumn EnglishWrittenLanguage "A vertical
+&%StructuralMember that carries the weight of the structure above it down
+to the parts below, through compression along its length.  Columns often
+support (&%supports) &%Beams.  They may be made of &%Stone, &%Concrete,
+&%Steel or &%Wood; a small wooden or metal column is called a post. A
+column is not a &%Beam, which carries loads across its length. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage StructuralColumn "column")
+(termFormat EnglishWrittenLanguage StructuralColumn "pillar")
+(termFormat EnglishWrittenLanguage StructuralColumn "post")
+(disjoint StructuralColumn Beam)
+
+(=>
+  (instance ?C StructuralColumn)
+  (hasPurpose ?C
+    (exists (?X)
+      (supports ?C ?X))))
+
+(=>
+  (instance ?C StructuralColumn)
+  (modalAttribute
+    (exists (?B)
+      (and
+        (instance ?B Beam)
+        (supports ?C ?B)))
+    Possibility))
+
+(=>
+  (instance ?C StructuralColumn)
+  (and
+    (modalAttribute
+      (material Stone ?C) Possibility)
+    (modalAttribute
+      (material Concrete ?C) Possibility)
+    (modalAttribute
+      (material Steel ?C) Possibility)
+    (modalAttribute
+      (material Wood ?C) Possibility)))
+
+(subclass Header Beam)
+(documentation Header EnglishWrittenLanguage "A &%Beam that spans an
+opening in a &%Wall, such as a &%Window or a &%Doorway, and carries the
+part of the wall above the opening. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Header "header")
+(termFormat EnglishWrittenLanguage Header "lintel")
+
+(=>
+  (instance ?H Header)
+  (exists (?W ?O)
+    (and
+      (instance ?W Wall)
+      (part ?H ?W)
+      (or
+        (instance ?O Window)
+        (instance ?O Doorway))
+      (part ?O ?W)
+      (orientation ?H ?O Above))))
+
+(=>
+  (instance ?H Header)
+  (hasPurpose ?H
+    (exists (?W ?P)
+      (and
+        (instance ?W Wall)
+        (part ?H ?W)
+        (part ?P ?W)
+        (orientation ?P ?H Above)
+        (supports ?H ?P)))))
+
+(subclass SillPlate StructuralMember)
+(documentation SillPlate EnglishWrittenLanguage "The bottom horizontal
+&%StructuralMember of a &%Wall.  It is likely to rest on (&%supports) the &%BuildingFoundation, to carry the
+studs of the wall, and to be wood that has been treated against decay
+(&%WoodPreserving). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage SillPlate "sill plate")
+(termFormat EnglishWrittenLanguage SillPlate "sill")
+(termFormat EnglishWrittenLanguage SillPlate "sole plate")
+(termFormat EnglishWrittenLanguage SillPlate "bottom plate")
+
+(=>
+  (instance ?S SillPlate)
+  (exists (?W)
+    (and
+      (instance ?W Wall)
+      (part ?S ?W))))
+
+(=>
+  (instance ?S SillPlate)
+  (and
+    (modalAttribute
+      (exists (?F)
+        (and
+          (instance ?F BuildingFoundation)
+          (supports ?F ?S)))
+      Likely)
+    (modalAttribute
+      (exists (?T)
+        (and
+          (instance ?T WallStud)
+          (supports ?S ?T)))
+      Likely)
+    (modalAttribute
+      (exists (?P)
+        (and
+          (instance ?P WoodPreserving)
+          (patient ?P ?S)))
+      Likely)))
+
+(subclass Purlin StructuralMember)
+(documentation Purlin EnglishWrittenLanguage "A horizontal
+&%StructuralMember that runs along the length of a &%Roof.  A purlin may
+support (&%supports) &%Rafters at the middle of their span. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Purlin "purlin")
+
+(=>
+  (instance ?P Purlin)
+  (exists (?R)
+    (and
+      (instance ?R Roof)
+      (part ?P ?R))))
+
+(=>
+  (instance ?P Purlin)
+  (modalAttribute
+    (exists (?R)
+      (and
+        (instance ?R Rafter)
+        (supports ?P ?R)))
+    Possibility))
+
+(subclass IBeam Beam)
+(documentation IBeam EnglishWrittenLanguage "A &%Beam whose cross section
+has the shape of the letter I or H: two flanges joined by a web between
+them.  I-beams are usually made of &%StructuralSteel. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage IBeam "I-beam")
+(termFormat EnglishWrittenLanguage IBeam "H-beam")
+(termFormat EnglishWrittenLanguage IBeam "wide flange beam")
+
+(=>
+  (instance ?B IBeam)
+  (exists (?F1 ?F2 ?W)
+    (and
+      (part ?F1 ?B)
+      (part ?F2 ?B)
+      (part ?W ?B)
+      (not
+        (equal ?F1 ?F2))
+      (between ?F1 ?W ?F2)
+      (connected ?W ?F1)
+      (connected ?W ?F2))))
+
+(=>
+  (instance ?B IBeam)
+  (modalAttribute
+    (material StructuralSteel ?B) Likely))
+
+(subclass BuildingFoundation StationaryArtifact)
+(documentation BuildingFoundation EnglishWrittenLanguage "The part of a
+&%Building that connects it to the ground and carries (&%supports) the
+rest of the building, passing its weight on to the ground.  A foundation
+almost always rests on land (&%LandArea); a floating structure rests on
+water instead. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage BuildingFoundation "foundation")
+(termFormat EnglishWrittenLanguage BuildingFoundation "building foundation")
+
+(=>
+  (instance ?F BuildingFoundation)
+  (exists (?B ?P)
+    (and
+      (instance ?B Building)
+      (part ?F ?B)
+      (part ?P ?B)
+      (not
+        (part ?P ?F))
+      (supports ?F ?P))))
+
+(=>
+  (instance ?F BuildingFoundation)
+  (modalAttribute
+    (exists (?L)
+      (and
+        (instance ?L LandArea)
+        (meetsSpatially ?F ?L)))
+    Likely))
 
 ;; ---------------------------------------------------------------------------
 ;; Lath

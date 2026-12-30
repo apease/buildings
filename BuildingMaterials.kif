@@ -10,7 +10,8 @@
 ;; revision of each linked article used is recorded in
 ;; sources/wikipedia-linked-revisions.tsv of the buildings repository.
 ;; Articles used that the lists do not link to: Gypsum (revision
-;; 1388565530).
+;; 1388565530), Plank (wood) (1343698071) and Structural steel
+;; (1365653645).
 ;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
 ;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
@@ -1018,3 +1019,55 @@ burning (&%Combustion). [from Wikipedia]")
           (WhenFn ?C)
           (WhenFn ?H))))
     Unlikely))
+
+;; ---------------------------------------------------------------------------
+;; Planks and structural steel
+;; ---------------------------------------------------------------------------
+
+(subclass Plank Lumber)
+(documentation Plank EnglishWrittenLanguage "&%Lumber that is flat,
+long and rectangular, usually more than 1.5 inches (&%Inch) thick and more
+than 2.5 inches wide (&%width). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Plank "plank")
+
+(=>
+  (and
+    (instance ?P Plank)
+    (thickness ?P ?T)
+    (instance ?T LengthMeasure)
+    (equal ?T
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 1.5 Inch)
+      (MeasureFn ?L ?U)))
+  (greaterThan ?N ?L))
+
+(=>
+  (and
+    (instance ?P Plank)
+    (width ?P ?W)
+    (instance ?W LengthMeasure)
+    (equal ?W
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 2.5 Inch)
+      (MeasureFn ?L ?U)))
+  (greaterThan ?N ?L))
+
+(subclass StructuralSteel Steel)
+(documentation StructuralSteel EnglishWrittenLanguage "&%Steel made to be
+part of &%StructuralMembers, such as an &%IBeam.  Anything made of
+structural steel is made of &%Steel. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage StructuralSteel "structural steel")
+
+(=>
+  (material StructuralSteel ?X)
+  (material Steel ?X))
+
+(=>
+  (instance ?S StructuralSteel)
+  (hasPurpose ?S
+    (exists (?M)
+      (and
+        (instance ?M StructuralMember)
+        (part ?S ?M)))))

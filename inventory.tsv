@@ -9,7 +9,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 8	1	fabric	reuse	Fabric			yes		Fabric=	substance	22	11	wp-roofing:Built-up roof membrane	Textile	1393622304
 9	1	stone	reuse	Stone			yes		Artifact+	substance	395	9	wp-materials:Catalogs	Rock (geology)	1386544188
 10	1	composite	alias	CompositeMaterial			yes		CorpuscularObject+	object	37	9	wp-materials:Catalog groups;coverage-check:1	Composite material	1390515278
-11	1	plank	new	Plank	Lumber	BuildingMaterials.kif	yes		BoardOrBlock+	object	30	9	wp-materials:Catalogs;wp-roofing:Concrete or fibre cement	Lumber	1393136714
+11	1	plank	new	Plank	Lumber	BuildingMaterials.kif	yes	batch 5; thickness over 1.5 in and width over 2.5 in, any unit	BoardOrBlock+	object	30	9	wp-materials:Catalogs;wp-roofing:Concrete or fibre cement	Lumber	1393136714
 12	1	paint	reuse	Paint			yes		Paint+	substance	62	7	wp-materials:Catalogs	Paint	1392518547
 13	1	brick	reuse	Brick			yes	SUMO Brick is fired clay	Brick+	object	39	7	wp-materials:Catalogs	Brick	1390284283
 14	1	zinc	reuse	Zinc			yes		Zinc=	substance	126	6	wp-roofing:Metal roofing	Zinc	1393148026
@@ -33,13 +33,13 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 32	1	plastic	reuse	Plastic			yes		Plastic=	substance	46	2	wp-materials:Catalog groups	Plastic	1386973607
 33	1	masonry	new	MasonryStructure	StationaryArtifact	BuildingComponents.kif	yes		Artifact+	object	14	2	wp-materials:Catalog groups	Masonry	1383566110
 34	1	plumbing	new	PlumbingSystem	PhysicalSystem	BuildingComponents.kif	yes	relate Toilet, Faucet, Pipe	Device+	object	11	2	wp-materials:Catalog groups	Plumbing	1393181768
-35	1	sill	new	SillPlate	StructuralMember	BuildingComponents.kif	yes	link target is sill plate	Artifact+	object	9	2	wp-materials:Catalogs	Sill plate	1373704821
+35	1	sill	new	SillPlate	StructuralMember	BuildingComponents.kif	yes	batch 5; likely on a BuildingFoundation and preserved against decay	Artifact+	object	9	2	wp-materials:Catalogs	Sill plate	1373704821
 36	1	stucco	new	Stucco	Mixture	BuildingMaterials.kif	yes	batch 4; distinguished from Plaster by purpose (outside surface of a Building)	Mixture+	substance	5	2	wp-materials:Catalogs	Stucco	1389993325
 37	1	bookcase	new	Bookcase	Furniture	BuildingComponents.kif	yes	relate Shelf	Furniture+	object	3	2	wp-materials:Catalogs	Bookcase	1393173561
 38	1	sheet metal	new	SheetMetal	MetallicAlloy	BuildingMaterials.kif	yes	check parent: also pure metals	Metal+	substance	3	2	curation		
 39	1	two-by-four	new	TwoByFour	DimensionalLumber	BuildingMaterials.kif	yes	batch 1; WordNet two-by-four mapped =	Artifact+	object	2	2	curation		
 40	1	cable	reuse	Cable			yes	electrical cable; wire rope is StructuralCable	StructuralCable=	object	185	1	wp-materials:Catalogs	Electrical cable	1380214338
-41	1	column	new	StructuralColumn	StructuralMember	BuildingComponents.kif	yes	avoid SpinalColumn sense	StationaryArtifact+	object	82	1	wp-materials:Catalogs	Column	1388665400
+41	1	column	new	StructuralColumn	StructuralMember	BuildingComponents.kif	yes	batch 5; termFormats column, pillar, post; disjoint from Beam	StationaryArtifact+	object	82	1	wp-materials:Catalogs	Column	1388665400
 42	1	trim	alias	Molding			yes		Clothing+	object	39	1	wp-materials:Catalogs	Molding (decorative)	1383847660
 43	1	molding	new	Molding	Artifact	BuildingComponents.kif	yes	termFormat trim, moulding	Making+	process	19	1	wp-materials:Catalogs	Molding (decorative)	1383847660
 44	1	doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif	yes		Device+	object	3	1	curation		
@@ -95,7 +95,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 94	1	folding door	new	FoldingDoor	Door	BuildingComponents.kif	yes		Artifact+	object	2	0	wp-materials:Catalogs	Folding door	1391709742
 95	1	mezzanine	new	Mezzanine	BuildingLevel	BuildingComponents.kif	yes		BuildingLevel+	object	2	0	wp-materials:Catalogs	Mezzanine	1392306758
 96	1	panelling	new	Panelling	WallCovering	BuildingComponents.kif	yes		Object+	object	2	0	wp-materials:Catalogs	Panelling	1381888941
-97	1	structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif	yes		Artifact+	object	2	0	wp-materials:Catalogs	Structural steel	1365653645
+97	1	structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif	yes	batch 5	Artifact+	object	2	0	wp-materials:Catalogs	Structural steel	1365653645
 98	1	tpo	compositional	RoofingMembrane			yes			unknown	2	0	wp-roofing:Membrane roofing	Thermoplastic olefin	1309637688
 99	1	veneer	reuse	Veneer			yes		Veneer+	object	2	0	wp-materials:Catalogs	Wood veneer	1380147136
 100	1	white cedar	skip-species				yes		FloweringPlant+	noise	2	0	wp-roofing:Shingle	Thuja occidentalis	1373075638
@@ -188,7 +188,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 187	1	house painting	skip-process	Painting			yes		OccupationalTrade+	abstract	0	0	wp-materials:Catalogs	House painter and decorator	1384625291
 188	1	housewrap	new	Housewrap	Artifact	BuildingMaterials.kif	yes	weather-resistive barrier		unknown	0	0	wp-materials:Catalogs	Housewrap	1374127724
 189	1	hvac	new	HVACSystem	PhysicalSystem	BuildingComponents.kif	yes	relate CentralHeatingSystem, AirConditioner		unknown	0	0	wp-materials:Catalog groups	Heating, ventilation, and air conditioning	1392692158
-190	1	i-beam	new	IBeam	Beam	BuildingComponents.kif	yes	material StructuralSteel	EngineeringComponent+	object	0	0	wp-materials:Catalogs	I-beam	1391865056
+190	1	i-beam	new	IBeam	Beam	BuildingComponents.kif	yes	batch 5; likely StructuralSteel	EngineeringComponent+	object	0	0	wp-materials:Catalogs	I-beam	1391865056
 191	1	ice and water shield	alias	Underlayment			yes			unknown	0	0	wp-roofing:Underlayments		
 192	1	imbrex and tegula	compositional	RoofTile			yes			unknown	0	0	wp-roofing:Ceramic tile	Imbrex and tegula	1318438193
 193	1	liquid roofing	new	LiquidRoofing	RoofingMaterial	BuildingMaterials.kif	yes			unknown	0	0	curation		
@@ -214,7 +214,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 213	1	precast/prestressed	new	PrecastConcrete	Concrete	BuildingMaterials.kif	yes	batch 2		unknown	0	0	wp-roofing:Concrete or fibre cement	Prestressed concrete	1390059517
 214	1	prefabricated building	new	PrefabricatedBuilding	Building	BuildingComponents.kif	yes			unknown	0	0	wp-materials:Catalogs	Prefabricated building	1378006314
 215	1	ptfe	new	Polytetrafluoroethylene	Plastic	BuildingMaterials.kif	yes	low priority		unknown	0	0	wp-roofing:Built-up roof membrane	Polytetrafluoroethylene	1390895726
-216	1	purlin	new	Purlin	StructuralMember	BuildingComponents.kif	yes			unknown	0	0	wp-materials:Catalogs	Purlin	1286431168
+216	1	purlin	new	Purlin	StructuralMember	BuildingComponents.kif	yes	batch 5		unknown	0	0	wp-materials:Catalogs	Purlin	1286431168
 217	1	quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif	yes			unknown	0	0	wp-materials:Catalogs	Quarry tile	1365954082
 218	1	rammed earth	new	RammedEarth	Mixture	BuildingMaterials.kif	yes			unknown	0	0	wp-materials:Catalog groups	Rammed earth	1392311931
 219	1	rebar	new	Rebar	BuildingMaterial	BuildingMaterials.kif	yes	batch 2; redefined here from legacy Steel.kif (bar object, not a Steel subclass)		substance	0	0	wp-materials:Catalogs	Rebar	1391623138
@@ -967,7 +967,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 966	3	chamber	new			BuildingComponents.kif	no		Bedroom+	object	162	0	coverage-check:17		
 967	3	ring	deferred				yes	Industrial and miscellaneous items	Device+	object	158	0	coverage-check:12		
 968	3	platform	new			BuildingComponents.kif	no		Shoe+	object	157	0	coverage-check:20		
-969	3	foundation	new			BuildingComponents.kif	no		Clothing+	object	150	0	coverage-check:3		
+969	3	foundation	new	BuildingFoundation	StationaryArtifact	BuildingComponents.kif	yes	batch 5; not Foundation, which reads as the organization	Clothing+	object	150	0	coverage-check:3		
 970	3	pit	new			BuildingComponents.kif	no		StationaryArtifact+	object	148	0	coverage-check:4		
 971	3	housing	new			BuildingComponents.kif	no		Artifact+	object	147	0	coverage-check:8		
 972	3	combination	skip-process				no		Combining=	process	144	0	coverage-check:2		
@@ -1118,7 +1118,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 1117	3	tack	new			BuildingComponents.kif	no		Device+	object	9	0	coverage-check:1		
 1118	3	twine	deferred				yes	Agriculture, horticulture and animals	String+	object	9	0	coverage-check:2		
 1119	3	elm	deferred				yes	Wood species (relevant later to timber grades)	Wood+	substance	8	0	coverage-check:1		
-1120	3	header	new			BuildingComponents.kif	no		Machine+	object	8	0	coverage-check:1		
+1120	3	header	new	Header	Beam	BuildingComponents.kif	yes	batch 5; lintel	Machine+	object	8	0	coverage-check:1		
 1121	3	marker	deferred				yes	Office, IT, audio and electronics	WritingDevice+	object	8	0	coverage-check:7		
 1122	3	netting	new			BuildingMaterials.kif	no		Fabric+	substance	8	0	coverage-check:3		
 1123	3	ottoman	deferred				yes	Furniture and furnishings	Chair+	object	8	0	coverage-check:1		

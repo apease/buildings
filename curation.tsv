@@ -43,7 +43,7 @@ clad	new	Cladding	Artifact	BuildingComponents.kif	part of BuildingEnvelope; term
 coffer	new	CofferedCeiling	Ceiling	BuildingComponents.kif
 collyweston	skip-noise				place name
 collyweston stone slate	compositional	RoofTile			RoofTile with material Slate
-column	new	StructuralColumn	StructuralMember	BuildingComponents.kif	avoid SpinalColumn sense
+column	new	StructuralColumn	StructuralMember	BuildingComponents.kif	batch 5; termFormats column, pillar, post; disjoint from Beam
 composite	alias	CompositeMaterial
 compressed earth block	new	CompressedEarthBlock	BoardOrBlock	BuildingMaterials.kif
 concrete	reuse	Concrete
@@ -109,7 +109,7 @@ hollow-core slab	new	HollowCoreSlab	StructuralMember	BuildingComponents.kif	prec
 house painting	skip-process	Painting
 housewrap	new	Housewrap	Artifact	BuildingMaterials.kif	weather-resistive barrier
 hvac	new	HVACSystem	PhysicalSystem	BuildingComponents.kif	relate CentralHeatingSystem, AirConditioner
-i-beam	new	IBeam	Beam	BuildingComponents.kif	material StructuralSteel
+i-beam	new	IBeam	Beam	BuildingComponents.kif	batch 5; likely StructuralSteel
 ice and water shield	alias	Underlayment
 igbo	skip-noise
 imbrex and tegula	compositional	RoofTile
@@ -139,7 +139,7 @@ paint	reuse	Paint
 panelling	new	Panelling	WallCovering	BuildingComponents.kif
 parallel strand lumber	new	ParallelStrandLumber	EngineeredWood	BuildingMaterials.kif
 pavers	new	Paver	BoardOrBlock	BuildingMaterials.kif
-plank	new	Plank	Lumber	BuildingMaterials.kif
+plank	new	Plank	Lumber	BuildingMaterials.kif	batch 5; thickness over 1.5 in and width over 2.5 in, any unit
 plaster	new	Plaster	Mixture	BuildingMaterials.kif	batch 4
 plastic	reuse	Plastic
 plastic laminate	new	PlasticLaminate	Plastic	BuildingMaterials.kif
@@ -151,7 +151,7 @@ portable building	new	PortableBuilding	Building	BuildingComponents.kif
 precast/prestressed	new	PrecastConcrete	Concrete	BuildingMaterials.kif	batch 2
 prefabricated building	new	PrefabricatedBuilding	Building	BuildingComponents.kif
 ptfe	new	Polytetrafluoroethylene	Plastic	BuildingMaterials.kif	low priority
-purlin	new	Purlin	StructuralMember	BuildingComponents.kif
+purlin	new	Purlin	StructuralMember	BuildingComponents.kif	batch 5
 pvc	new	PolyvinylChloride	Plastic	BuildingMaterials.kif	not the disease sense
 quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif
 rafter	new	Rafter	StructuralMember	BuildingComponents.kif	batch 3
@@ -171,7 +171,7 @@ sheathing	new	Sheathing	Artifact	BuildingComponents.kif	panels over framing
 shell	skip-noise
 shiplap	new	Shiplap	Lumber	BuildingMaterials.kif
 silicone based liquid roofing.	alias	LiquidRoofing
-sill	new	SillPlate	StructuralMember	BuildingComponents.kif	link target is sill plate
+sill	new	SillPlate	StructuralMember	BuildingComponents.kif	batch 5; likely on a BuildingFoundation and preserved against decay
 skylight	reuse	Skylight
 sliding glass door	new	SlidingGlassDoor	Door	BuildingComponents.kif
 solar shingle	new	SolarShingle	Shingle	BuildingMaterials.kif	low priority
@@ -188,7 +188,7 @@ stone	reuse	Stone
 stone-coated metal roofing	compositional	MetalRoof
 stone slab	compositional	RoofTile			material Stone
 straw	new	Straw	PlantSubstance	BuildingMaterials.kif	thatch and adobe ingredient; not Tube
-structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif
+structural steel	new	StructuralSteel	Steel	BuildingMaterials.kif	batch 5
 strut channel	new	StrutChannel	EngineeringComponent	BuildingComponents.kif
 stucco	new	Stucco	Mixture	BuildingMaterials.kif	batch 4; distinguished from Plaster by purpose (outside surface of a Building)
 stud	new	WallStud	StructuralMember	BuildingComponents.kif	batch 3
@@ -610,3 +610,5 @@ gypsum plaster	new	GypsumPlaster	Plaster	BuildingMaterials.kif	batch 4; plaster 
 type x drywall	new	FireResistantGypsumBoard	GypsumBoard	BuildingMaterials.kif	batch 4
 fire-resistance rating	new	fireResistanceRating		BuildingMaterials.kif	batch 4; relation Object to TimeDuration
 lath	new	Lath	Artifact	BuildingComponents.kif	batch 4; Wood or Steel strips under plaster
+header	new	Header	Beam	BuildingComponents.kif	batch 5; lintel
+foundation	new	BuildingFoundation	StationaryArtifact	BuildingComponents.kif	batch 5; not Foundation, which reads as the organization

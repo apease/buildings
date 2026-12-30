@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 14:37:39.122842956 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 18:42:48.183379405 -0800
 @@ -15140,7 +15140,7 @@
  02815600 06 n 02 beads 0 string_of_beads 0 003 @ 04338359 n 0000 ~ 04109335 n 0000 ~ 04549407 n 0000 | several beads threaded together on a string &%ArtWork+
  02815749 06 n 01 beaker 0 001 @ 03147509 n 0000 | a cup (usually without a handle) &%Artifact+
@@ -18,6 +18,15 @@
  03032158 06 n 01 cinder_track 0 001 @ 04037625 n 0000 | a racetrack paved with fine cinders &%RunningTrack+
  03032252 06 n 05 cinema 0 movie_theater 0 movie_theatre 0 movie_house 0 picture_palace 0 004 @ 04417809 n 0000 ~ 02842219 n 0000 ~ 03362293 n 0000 ~ 03798982 n 0000 | a theater where films are shown &%Cinema=
  03032453 06 n 01 cinquefoil 0 001 @ 02973558 n 0000 | an ornamental carving consisting of five arcs arranged in a circle &%ArtWork+
+@@ -16714,7 +16714,7 @@
+ 03073545 06 n 01 columbarium 0 001 @ 04523690 n 0000 | a sepulchral vault or other structure having recesses in the walls to receive cinerary urns &%Room+
+ 03073694 06 n 02 columbarium 1 cinerarium 0 001 @ 04061969 n 0000 | a niche for a funeral urn containing the ashes of the cremated dead &%Region+
+ 03073832 06 n 02 Columbia_University 0 Columbia 0 003 @i 04511002 n 0000 #p 09119277 n 0000 #m 08232706 n 0000 | a university in New York City &%University@
+-03073977 06 n 02 column 0 pillar 0 014 @ 04515129 n 0000 #p 04407686 n 0000 ;c 06123363 n 0000 + 00140989 a 0101 ~ 02752810 n 0000 %p 02956247 n 0000 ~ 02974348 n 0000 ~ 03821424 n 0000 %p 03903868 n 0000 ~ 03935883 n 0000 ~ 03936269 n 0000 %p 04182708 n 0000 ~ 04360798 n 0000 %p 13864542 n 0000 | (architecture) a tall vertical cylindrical structure standing upright and used to support a structure &%StationaryArtifact+
++03073977 06 n 02 column 0 pillar 0 014 @ 04515129 n 0000 #p 04407686 n 0000 ;c 06123363 n 0000 + 00140989 a 0101 ~ 02752810 n 0000 %p 02956247 n 0000 ~ 02974348 n 0000 ~ 03821424 n 0000 %p 03903868 n 0000 ~ 03935883 n 0000 ~ 03936269 n 0000 %p 04182708 n 0000 ~ 04360798 n 0000 %p 13864542 n 0000 | (architecture) a tall vertical cylindrical structure standing upright and used to support a structure &%StructuralColumn=
+ 03074380 06 n 02 column 1 pillar 1 003 @ 04341686 n 0000 ~ 03837869 n 0000 ~ 04458633 n 0000 | a vertical cylindrical structure standing alone and not supporting anything (such as a monument) &%StationaryArtifact+
+ 03074574 06 n 02 column 2 chromatography_column 0 001 @ 04493505 n 0000 | a vertical glass tube used in column chromatography; a mixture is poured in the top and washed through a stationary substance where components of the mixture are adsorbed selectively to form colored bands &%Filter=
+ 03074855 06 n 01 comb 0 007 @ 03183080 n 0000 + 01596645 v 0101 + 00038365 v 0101 ~ 03150661 n 0000 ~ 03341035 n 0000 ~ 03973285 n 0000 %p 04452848 n 0000 | a flat device with narrow pointed teeth on one edge; disentangles or arranges hair &%BrushOrComb+
 @@ -18178,7 +18178,7 @@
  03330947 06 n 02 fetter 0 hobble 0 003 @ 04181228 n 0000 + 01289633 v 0202 + 01288052 v 0101 | a shackle for the ankles or feet &%Device+
  03331077 06 n 02 fez 0 tarboosh 0 001 @ 02954340 n 0000 | a felt cap (usually red) for a man; shaped like a flat-topped cone with a tassel that hangs from the crown &%Hat+
@@ -27,6 +36,15 @@
  03331599 06 n 02 fiber_optic_cable 0 fibre_optic_cable 0 003 @ 02934168 n 0000 #p 03331820 n 0000 %p 03852031 n 0000 | a cable made of optical fibers that can transmit large amounts of information at the speed of light &%FiberOpticCable=
  03331820 06 n 03 fiber-optic_transmission_system 0 fibre-optic_transmission_system 0 FOTS 0 002 @ 03077958 n 0000 %p 03331599 n 0000 | a communication system using fiber optic cables &%CommunicationSystem+
  03332005 06 n 01 fiberscope 0 002 @ 03739693 n 0000 %p 03852031 n 0000 | a flexible medical instrument involving fiber optics that is used to examine internal organs &%Device+
+@@ -18526,7 +18526,7 @@
+ 03386544 06 n 01 Foucault_pendulum 0 001 @ 03909160 n 0000 | pendulum with a long wire; can swing in any direction; the change in the swing plane demonstrates the earth's rotation &%Pendulum+
+ 03386726 06 n 01 foulard 0 001 @ 03309808 n 0000 | a light plain-weave or twill-weave silk or silklike fabric (usually with a printed design) &%Fabric+
+ 03386870 06 n 01 foul-weather_gear 0 001 @ 04015204 n 0000 | protective garment that is intended to keep the wearer dry and warm in bad weather &%Clothing+
+-03387016 06 n 07 foundation 0 base 1 fundament 0 foot 0 groundwork 0 substructure 0 understructure 0 005 @ 04360501 n 0000 #p 04341686 n 0000 + 01856066 a 0201 ~ 02819697 n 0000 ~ 04045787 n 0000 | lowest support of a structure; "it was built on a base of solid rock"; "he stood at the foot of the tower" &%Region+
++03387016 06 n 07 foundation 0 base 1 fundament 0 foot 0 groundwork 0 substructure 0 understructure 0 005 @ 04360501 n 0000 #p 04341686 n 0000 + 01856066 a 0201 ~ 02819697 n 0000 ~ 04045787 n 0000 | lowest support of a structure; "it was built on a base of solid rock"; "he stood at the foot of the tower" &%BuildingFoundation+
+ 03387323 06 n 02 foundation_garment 0 foundation 1 003 @ 04508163 n 0000 ~ 03112869 n 0000 ~ 04103665 n 0000 | a woman's undergarment worn to give shape to the contours of the body &%Clothing+
+ 03387506 06 n 01 foundation_stone 0 002 @ 04326084 n 0000 #p 02913152 n 0000 | a stone laid at a ceremony to mark the founding of a new building &%Artifact+
+ 03387653 06 n 02 foundry 0 metalworks 0 004 @ 03316406 n 0000 ~ 02741367 n 0000 ~ 02825872 n 0000 ~ 03585682 n 0000 | factory where metal castings are produced &%IndustrialPlant+
 @@ -18823,7 +18823,7 @@
  03437581 06 n 01 gimbal 0 001 @ 02729965 n 0000 | an appliance that allows an object (such as a ship's compass) to remain horizontal even as its support tips &%Device+
  03437741 06 n 01 gingham 0 001 @ 03309808 n 0000 | a clothing fabric in a plaid weave &%Fabric+
@@ -36,6 +54,24 @@
  03438071 06 n 05 girdle 1 cincture 0 sash 1 waistband 0 waistcloth 0 002 @ 02784218 n 0000 ~ 03147397 n 0000 | a band of material around the waist that strengthens a skirt or trousers &%Clothing+
  03438257 06 n 02 glass 0 drinking_glass 0 017 @ 03094503 n 0000 + 00188580 v 0101 ~ 02823750 n 0000 ~ 02918831 n 0000 ~ 03443371 n 0000 ~ 03518135 n 0000 ~ 03676623 n 0000 ~ 03890233 n 0000 ~ 04119360 n 0000 ~ 04147291 n 0000 ~ 04168472 n 0000 ~ 04206225 n 0000 ~ 04249882 n 0000 ~ 04496872 n 0000 ~ 04559910 n 0000 ~ 04592099 n 0000 %p 14881303 n 0000 | a container for holding liquids while drinking &%Cup=
  03438661 06 n 01 glass 4 002 @ 03439064 n 0000 + 00188580 v 0101 | glassware collectively; "She collected old glass" &%Artifact+
+@@ -19233,7 +19233,7 @@
+ 03502777 06 n 01 header 0 001 @ 03496892 n 0000 | a machine that cuts the heads off grain and moves them into a wagon &%Machine+
+ 03502897 06 n 01 header 1 001 @ 02815950 n 0000 | a framing member crossing and supporting the ends of joists, studs, or rafters so as to transfer their weight to parallel joists, studs, or rafters &%EngineeringComponent+
+ 03503097 06 n 03 header 2 coping 0 cope 0 002 @ 02897820 n 0000 #p 04546855 n 0000 | brick that is laid sideways at the top of a wall &%Brick+
+-03503233 06 n 02 header 3 lintel 0 001 @ 02815950 n 0000 | horizontal beam used as a finishing piece over a door or window &%BoardOrBlock+
++03503233 06 n 02 header 3 lintel 0 001 @ 02815950 n 0000 | horizontal beam used as a finishing piece over a door or window &%Header=
+ 03503358 06 n 01 headfast 0 001 @ 03784475 n 0000 | a mooring line that secures the bow of a boat or ship to a wharf &%Device+
+ 03503477 06 n 01 head_gasket 0 001 @ 03423719 n 0000 | a gasket to seal a cylinder head &%Gasket+
+ 03503567 06 n 01 head_gate 0 001 @ 03427296 n 0000 | a gate upstream from a lock or canal that is used to control the flow of water at the upper end &%Door+
+@@ -19546,7 +19546,7 @@
+ 03555662 06 n 03 hypodermic_syringe 0 hypodermic 0 hypo 0 003 @ 04376876 n 0000 ~ 02759700 n 0000 %p 03555564 n 0000 | a piston syringe that is fitted with a hypodermic needle for giving injections &%Device+
+ 03555862 06 n 01 hypsometer 0 001 @ 02700258 n 0000 | an altimeter that uses the boiling point of water to determine land elevation &%Altimeter+
+ 03555996 06 n 01 hysterosalpingogram 0 001 @ 04100620 n 0000 | X ray of the uterus and Fallopian tubes; usually done in diagnosing infertility (to see if there any blockages) &%Icon+
+-03556173 06 n 01 I-beam 0 001 @ 03437941 n 0000 | girder having a cross section resembling the letter `I' &%EngineeringComponent+
++03556173 06 n 01 I-beam 0 001 @ 03437941 n 0000 | girder having a cross section resembling the letter `I' &%IBeam=
+ 03556281 06 n 05 ibuprofen 0 isobutylphenyl_propionic_acid 0 Advil 0 Motrin 0 Nuprin 0 005 @ 03828465 n 0000 ;u 06845599 n 0501 ;u 06845599 n 0401 ;u 06845599 n 0301 %s 14862753 n 0000 | a nonsteroidal anti-inflammatory and analgesic medicine (trade names Advil and Motrin and Nuprin) used to relieve the pain of arthritis and as an antipyretic; "daily use of ibuprofen can irritate the stomach" &%Ibuprofen=
+ 03556679 06 n 03 ice_ax 0 ice_axe 0 piolet 0 001 @ 02764044 n 0000 | an ax used by mountain climbers for cutting footholds in ice &%CuttingDevice+
+ 03556811 06 n 03 iceboat 1 ice_yacht 0 scooter 2 002 @ 04530566 n 0000 + 02061495 v 0303 | a sailing vessel with runners and a cross-shaped frame; suitable for traveling over ice &%WaterVehicle+
 @@ -19808,7 +19808,7 @@
  03601335 06 n 01 joint 2 002 @ 04286128 n 0000 ~ 03603199 n 0000 | a disreputable place of entertainment &%StationaryArtifact+
  03601442 06 n 02 Joint_Direct_Attack_Munition 0 JDAM 0 001 @ 03465818 n 0000 | a pinpoint bomb guidance device that can be strapped to a gravity bomb thus converting dumb bombs into smart bombs &%EngineeringComponent+
@@ -99,6 +135,15 @@
  04143492 06 n 02 scapular 0 scapulary 0 002 @ 03419014 n 0000 #p 03781467 n 0000 | garment consisting of a long wide piece of woolen cloth worn over the shoulders with an opening for the head; part of a monastic habit &%Clothing+
  04143712 06 n 05 scarecrow 0 straw_man 0 strawman 0 bird-scarer 0 scarer 0 002 @ 03265874 n 0000 + 01779165 v 0503 | an effigy in the shape of a man to frighten birds away from seeds &%Device+
  04143897 06 n 01 scarf 0 013 @ 03419014 n 0000 + 00051060 v 0101 ~ 03325584 n 0000 ~ 03332173 n 0000 ~ 03610992 n 0000 ~ 03635236 n 0000 ~ 03719743 n 0000 ~ 03797182 n 0000 ~ 03900028 n 0000 ~ 04060448 n 0000 ~ 04122262 n 0000 ~ 04325704 n 0000 ~ 04495698 n 0000 | a garment worn around the head or neck or shoulders for warmth or decoration &%Clothing+
+@@ -23467,7 +23467,7 @@
+ 04219424 06 n 01 silk 0 003 @ 03309808 n 0000 + 00282675 a 0104 ~ 04135933 n 0000 | a fabric made from the fine threads produced by certain insect larvae &%Silk+
+ 04219580 06 n 01 silks 0 002 @ 03419014 n 0000 ;u 06295235 n 0000 | the brightly colored garments of a jockey; emblematic of the stable &%Clothing+
+ 04219718 06 n 03 silkscreen 0 silk_screen_print 0 serigraph 0 001 @ 04003597 n 0000 | a print made using a stencil process in which an image or design is superimposed on a very fine mesh screen and printing ink is squeegeed onto the printing surface through the area of the screen that is not covered by the stencil &%ArtWork+
+-04220036 06 n 01 sill 0 003 @ 04341414 n 0000 ~ 03223686 n 0000 ~ 04590263 n 0000 | structural member consisting of a continuous horizontal timber forming the lowest member of a framework or supporting structure &%Artifact+
++04220036 06 n 01 sill 0 003 @ 04341414 n 0000 ~ 03223686 n 0000 ~ 04590263 n 0000 | structural member consisting of a continuous horizontal timber forming the lowest member of a framework or supporting structure &%SillPlate=
+ 04220250 06 n 01 silo 0 001 @ 04460130 n 0000 | a cylindrical tower used for storing silage &%Building+
+ 04220344 06 n 01 silo 1 002 @ 03763133 n 0000 ;c 08199025 n 0000 | military installation consisting of an underground structure where ballistic missiles can be stored and fired &%MilitaryInstallation+
+ 04220523 06 n 02 silver_medal 0 silver 1 001 @ 04487996 n 0000 | a trophy made of silver (or having the appearance of silver) that is usually awarded for winning second place in a competition &%Icon+
 @@ -24078,7 +24078,7 @@
  04314522 06 n 01 Sten_gun 0 002 @ 04347519 n 0000 ;r 08860123 n 0000 | a lightweight British submachine gun &%Gun+
  04314632 06 n 01 stenograph 0 001 @ 04505036 n 0000 | a machine for typewriting shorthand characters &%Device+
@@ -209,7 +254,7 @@
  14992945 27 n 01 puddle 0 003 @ 14825062 n 0000 + 01484267 v 0101 + 01624743 v 0101 | a mixture of wet clay and sand that can be used to line a pond and that is impervious to water when dry &%Mixture+
  14993137 27 n 05 podzol 0 podzol_soil 0 podsol 0 podsol_soil 0 podsolic_soil 0 001 @ 14844693 n 0000 | a soil that develops in temperate to cold moist climates under coniferous or heath vegetation; an organic mat over a grey leached layer &%Soil+
  14993378 27 n 01 poison_gas 0 004 @ 14877585 n 0000 @ 03013162 n 0000 ~ 14957270 n 0000 ~ 14960721 n 0000 | a gas that is poisonous to breath or contact; used in chemical warfare &%Gas+
-@@ -80910,7 +80910,7 @@
+@@ -80910,14 +80910,14 @@
  15061550 27 n 01 stripper 0 002 @ 14818238 n 0000 + 00194534 v 0101 | a chemical compound used to remove paint or varnish &%CompoundSubstance+
  15061674 27 n 01 strophanthin 0 001 @ 14887305 n 0000 | a bitter and very toxic glycoside derived from plants of the genus Strophanthus; in moderate doses it is a cardiac stimulant but in larger doses it is a powerful poison; used in Africa as an arrow poison &%CompoundSubstance+
  15061936 27 n 01 strontianite 0 002 @ 14662574 n 0000 %s 14655731 n 0000 | a mineral consisting of strontium carbonate &%Mineral+
@@ -218,3 +263,11 @@
  15062284 27 n 01 sublimate 0 006 @ 14877585 n 0000 + 00366020 v 0102 + 00475183 v 0102 + 00365810 v 0102 + 00365810 v 0101 ~ 14950694 n 0000 | the product of vaporization of a solid &%Substance+
  15062468 27 n 01 tallow 0 004 @ 14755077 n 0000 ~ 14774397 n 0000 ~ 14839206 n 0000 ~ 14957795 n 0000 | obtained from suet and used in making soap, candles and lubricants &%FatTissue+
  15062641 27 n 01 vegetable_tallow 0 001 @ 14991712 n 0000 | a waxy fat obtained from certain plants (e.g. bayberry) and used as tallow &%BodySubstance+
+ 15062778 27 n 02 sucrose 0 saccharose 0 003 @ 14836642 n 0000 @ 14991927 n 0000 ~ 14876771 n 0000 | a complex carbohydrate found in many plants and used as a sweetening agent &%Carbohydrate+
+ 15062955 27 n 03 jaggery 0 jagghery 0 jaggary 0 003 @ 14792703 n 0000 #s 11601177 n 0000 #s 12584715 n 0000 | unrefined brown sugar made from palm sap &%BodySubstance+
+ 15063108 27 n 01 structural_iron 0 001 @ 14642417 n 0000 | iron that has been cast or worked in structural shapes &%Artifact+
+-15063224 27 n 01 structural_steel 0 001 @ 14802450 n 0000 | a strong steel that is rolled into shapes that are used in construction &%Artifact+
++15063224 27 n 01 structural_steel 0 001 @ 14802450 n 0000 | a strong steel that is rolled into shapes that are used in construction &%StructuralSteel=
+ 15063358 27 n 02 sulfanilic_acid 0 sulphanilic_acid 0 001 @ 14607521 n 0000 | a crystalline acid made from aniline and used as a dye &%ChemicalAcid+
+ 15063493 27 n 02 sulfate 0 sulphate 0 007 @ 15010703 n 0000 ~ 14772877 n 0000 ~ 14822839 n 0000 ~ 14945624 n 0000 ~ 15045782 n 0000 ~ 15046250 n 0000 ~ 15108324 n 0000 | a salt or ester of sulphuric acid &%ChemicalSalt+
+ 15063699 27 n 02 sulfide 0 sulphide 0 007 @ 14818238 n 0000 %s 14656219 n 0000 ~ 14692844 n 0000 ~ 14913518 n 0000 ~ 14923337 n 0000 ~ 15095926 n 0000 ~ 15108538 n 0000 | a compound of sulphur and some other element that is more electropositive &%CompoundSubstance+
