@@ -23,9 +23,9 @@
 ;; (1393043494), Plumbing fixture (1382630371), Trap (plumbing)
 ;; (1374021542), Bathtub (1393451543), Duct (flow) (1394083301), Electrical
 ;; wiring (1392355105) and Escalator (1391054537).  Faucet comes from
-;; engineering.kif and CentralHeatingSystem from HouseholdAppliances.kif.  Documentation marked [from Wikipedia] uses or adapts
-;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
-;; 4.0 License.
+;; engineering.kif and CentralHeatingSystem from HouseholdAppliances.kif.
+;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
+;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
 ;; Terms that SUMO already defines (Wall, Floor, Ceiling, Roof, Stairway,
 ;; Truss, Policy, policyOwner, conforms, confersNorm, ...) are reused, not

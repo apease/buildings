@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 21:13:46.901898740 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-31 05:44:27.008513794 -0800
 @@ -14943,7 +14943,7 @@
  02783708 06 n 01 balmoral 1 001 @ 04199027 n 0000 | a sturdy laced walking shoe &%Shoe+
  02783790 06 n 01 balsam 0 002 @ 03845550 n 0000 + 02658412 a 0101 | an ointment containing a fragrant resin &%Mixture+
@@ -18,6 +18,15 @@
  02788386 06 n 01 banquette 0 001 @ 02828884 n 0000 | an upholstered bench &%Bench+
  02788462 06 n 02 banyan 0 banian 0 001 @ 03589791 n 0000 | a loose fitting jacket; originally worn in India &%Coat+
  02788572 06 n 04 baptismal_font 0 baptistry 0 baptistery 0 font 0 001 @ 02801525 n 0000 | bowl for baptismal water &%Artifact+
+@@ -15019,7 +15019,7 @@
+ 02796412 06 n 01 barricade 1 004 @ 02796623 n 0000 + 01127075 v 0101 + 01127215 v 0101 + 01478002 v 0101 | a barrier (usually thrown up hastily) to impede the advance of an enemy; "they stormed the barricade" &%Barricade=
+ 02796623 06 n 01 barrier 0 016 @ 03839993 n 0000 ~ 02788148 n 0000 ~ 02796412 n 0000 ~ 02894605 n 0000 ~ 02918330 n 0000 ~ 03127531 n 0000 ~ 03160309 n 0000 ~ 03327234 n 0000 ~ 03327841 n 0000 ~ 03454707 n 0000 ~ 03549589 n 0000 ~ 03795580 n 0000 ~ 04047401 n 0000 ~ 04086066 n 0000 ~ 04096848 n 0000 ~ 04304680 n 0000 | a structure or object that impedes free movement &%Barrier=
+ 02796995 06 n 05 barroom 0 bar 4 saloon 0 ginmill 0 taproom 0 006 @ 04105893 n 0000 #p 04018399 n 0000 ~ 02795670 n 0000 ~ 03062122 n 0000 ~ 04140434 n 0000 ~ 04270276 n 0000 | a room or establishment where alcoholic drinks are served over a counter; "he drowned his sorrows in whiskey at the bar" &%Tavern+
+-02797295 06 n 04 barrow 1 garden_cart 0 lawn_cart 0 wheelbarrow 0 001 @ 03484083 n 0000 | a cart for carrying small loads; has handles and one or more wheels &%CargoVehicle+
++02797295 06 n 04 barrow 1 garden_cart 0 lawn_cart 0 wheelbarrow 0 001 @ 03484083 n 0000 | a cart for carrying small loads; has handles and one or more wheels &%Wheelbarrow=
+ 02797455 06 n 01 bar_soap 0 001 @ 04253437 n 0000 | soap in the form of a bar &%Soap+
+ 02797535 06 n 01 bascule 0 001 @ 04341686 n 0000 | a structure or device in which one end is counterbalanced by the other (on the principle of the seesaw) &%StationaryArtifact+
+ 02797692 06 n 03 base 0 pedestal 0 stand 0 005 @ 04359589 n 0000 ~ 02893148 n 0000 ~ 04295777 n 0000 ~ 04486213 n 0000 ~ 04486322 n 0000 | a support or foundation; "the base of the lamp" &%EngineeringComponent+
 @@ -15035,7 +15035,7 @@
  02799593 06 n 03 baseball_diamond 0 diamond 0 infield 0 009 @ 08673395 n 0000 #p 02780916 n 0000 ;c 00471613 n 0000 + 10205457 n 0301 ! 03859717 n 0301 %p 02797881 n 0000 %p 02810270 n 0000 %p 03792334 n 0000 %p 04204619 n 0000 | the area of a baseball field that is enclosed by 3 bases and home plate &%LandArea+
  02799897 06 n 01 baseball_equipment 0 013 @ 04285146 n 0000 ;c 00471613 n 0000 ~ 02797881 n 0000 ~ 02799071 n 0000 ~ 02799175 n 0000 ~ 02800213 n 0000 ~ 02811059 n 0000 ~ 02811204 n 0000 ~ 02811350 n 0000 ~ 02983189 n 0000 ~ 03792334 n 0000 ~ 03942397 n 0000 ~ 04110281 n 0000 | equipment used in playing baseball &%Device+
@@ -45,6 +54,18 @@
  02816381 06 n 01 beam 2 001 @ 04213626 n 0000 | the broad side of a ship; "they sighted land on the port beam" &%Device+
  02816494 06 n 01 beam_balance 0 002 @ 02777100 n 0000 ~ 02708555 n 0000 | a balance consisting of a lever with two equal arms and a pan suspended from each arm &%Device+
  02816656 06 n 01 beanbag 0 001 @ 02773037 n 0000 | a small cloth bag filled with dried beans; thrown in games &%Bag+
+@@ -16062,9 +16062,9 @@
+ 02966068 06 n 01 caroche 0 001 @ 02968473 n 0000 | a luxurious carriage suitable for nobility in the 16th and 17th century &%UnpoweredVehicle+
+ 02966193 06 n 05 carousel 0 carrousel 0 merry-go-round 0 roundabout 1 whirligig 0 001 @ 04088797 n 0000 | a large, rotating machine with seats for children to ride or amusement &%Device+
+ 02966372 06 n 04 carousel 1 carrousel 1 luggage_carousel 0 luggage_carrousel 0 001 @ 03100897 n 0000 | a conveyer belt that carries luggage to be claimed by air travelers &%TransportationDevice+
+-02966545 06 n 03 carpenter's_hammer 0 claw_hammer 0 clawhammer 0 001 @ 03481172 n 0000 | a hammer with a cleft at one end for pulling nails &%Hammer+
++02966545 06 n 03 carpenter's_hammer 0 claw_hammer 0 clawhammer 0 001 @ 03481172 n 0000 | a hammer with a cleft at one end for pulling nails &%ClawHammer=
+ 02966687 06 n 02 carpenter's_kit 0 tool_kit 0 001 @ 03619396 n 0000 | a set of carpenter's tools &%Collection+
+-02966786 06 n 01 carpenter's_level 0 003 @ 02788689 n 0000 %p 03658858 n 0000 ~ 03969510 n 0000 | a straight bar of light metal with a spirit level in it &%Device+
++02966786 06 n 01 carpenter's_level 0 003 @ 02788689 n 0000 %p 03658858 n 0000 ~ 03969510 n 0000 | a straight bar of light metal with a spirit level in it &%SpiritLevel+
+ 02966942 06 n 01 carpenter's_mallet 0 001 @ 03715386 n 0000 | a short-handled mallet with a wooden head used to strike a chisel or wedge &%Device+
+ 02967081 06 n 01 carpenter's_rule 0 001 @ 04118776 n 0000 | a rule used by a carpenter &%Ruler+
+ 02967170 06 n 01 carpenter's_square 0 001 @ 04291242 n 0000 | a steel square used by carpenters; larger than a try square &%HandTool+
 @@ -16120,8 +16120,8 @@
  02975994 06 n 02 casein_paint 0 casein 0 001 @ 04557308 n 0000 | a water-base paint made with a protein precipitated from milk &%Solution+
  02976123 06 n 02 case_knife 1 sheath_knife 0 001 @ 03623556 n 0000 | a knife with a fixed blade that is carried in a sheath &%Knife+
@@ -65,6 +86,15 @@
  02977822 06 n 01 casing 2 002 @ 03122748 n 0000 #p 03971422 n 0000 | the outermost covering of a pneumatic tire &%Artifact+
  02977936 06 n 02 casino 0 gambling_casino 0 001 @ 03413428 n 0000 | a public building for gambling and entertainment &%Casino=
  02978055 06 n 02 casket 0 jewel_casket 0 002 @ 02883344 n 0000 + 01599539 v 0101 | small and often ornate box for holding jewels or other valuables &%Box+
+@@ -16392,7 +16392,7 @@
+ 03020034 06 n 05 chip 0 microchip 0 micro_chip 0 silicon_chip 0 microprocessor_chip 0 007 @ 04171831 n 0000 #p 03082979 n 0000 ~ 02841641 n 0000 ~ 03433247 n 0000 %p 03577090 n 0000 ~ 03744684 n 0000 ~ 03760310 n 0000 | electronic equipment consisting of a small crystal of a silicon semiconductor fabricated to carry out a number of electronic functions in an integrated circuit &%IntegratedCircuit=
+ 03020416 06 n 02 chip 1 poker_chip 0 002 @ 03117199 n 0000 ~ 02856013 n 0000 | a small disk-shaped counter used to represent money when gambling &%Artifact+
+ 03020563 06 n 01 chip 2 002 @ 03364340 n 0000 ;c 00314469 n 0000 | a triangular wooden float attached to the end of a log line &%Artifact+
+-03020692 06 n 01 chisel 0 008 @ 03265032 n 0000 + 01259328 v 0101 ~ 02922461 n 0000 ~ 03067212 n 0000 ~ 03247495 n 0000 ~ 03349367 n 0000 ~ 04094438 n 0000 ~ 04597400 n 0000 | an edge tool with a flat steel blade with a cutting edge &%CuttingDevice+
++03020692 06 n 01 chisel 0 008 @ 03265032 n 0000 + 01259328 v 0101 ~ 02922461 n 0000 ~ 03067212 n 0000 ~ 03247495 n 0000 ~ 03349367 n 0000 ~ 04094438 n 0000 ~ 04597400 n 0000 | an edge tool with a flat steel blade with a cutting edge &%Chisel=
+ 03020927 06 n 01 Chisholm_Trail 0 003 @i 02986480 n 0000 #p 09141526 n 0000 #p 09087599 n 0000 | a former cattle trail from San Antonio in Texas to Abilene in Kansas; not used after the 1880s &%StationaryArtifact@
+ 03021121 06 n 01 chiton 0 001 @ 04497570 n 0000 | a woolen tunic worn by men and women in ancient Greece &%Clothing+
+ 03021228 06 n 01 chlamys 0 001 @ 02955767 n 0000 | a short mantle or cape fastened at the shoulder; worn by men in ancient Greece &%Clothing+
 @@ -16461,7 +16461,7 @@
  03031422 06 n 03 cigar_lighter 0 cigarette_lighter 0 pocket_lighter 0 001 @ 03666591 n 0000 | a lighter for cigars or cigarettes &%Device+
  03031553 06 n 02 cimetidine 0 Tagamet 0 003 @ 03522239 n 0000 @ 14778019 n 0000 ;u 06845599 n 0201 | a drug (trade name Tagamet) used to treat peptic ulcers by decreasing the secretion of stomach acid &%Antacid+
@@ -74,6 +104,15 @@
  03032158 06 n 01 cinder_track 0 001 @ 04037625 n 0000 | a racetrack paved with fine cinders &%RunningTrack+
  03032252 06 n 05 cinema 0 movie_theater 0 movie_theatre 0 movie_house 0 picture_palace 0 004 @ 04417809 n 0000 ~ 02842219 n 0000 ~ 03362293 n 0000 ~ 03798982 n 0000 | a theater where films are shown &%Cinema=
  03032453 06 n 01 cinquefoil 0 001 @ 02973558 n 0000 | an ornamental carving consisting of five arcs arranged in a circle &%ArtWork+
+@@ -16474,7 +16474,7 @@
+ 03034244 06 n 02 circuit_breaker 0 breaker 0 002 @ 03407369 n 0000 + 00778745 v 0201 | a device that trips like a switch and opens the circuit when overloaded &%CircuitBreaker=
+ 03034405 06 n 01 circuitry 0 001 @ 03278248 n 0000 | electronic equipment consisting of a system of circuits &%EngineeringComponent+
+ 03034516 06 n 02 circular_plane 0 compass_plane 0 001 @ 03954731 n 0000 | a plane with a flexible face that can plane concave or convex surfaces &%Planer+
+-03034663 06 n 02 circular_saw 0 buzz_saw 0 003 @ 03996145 n 0000 ~ 03985441 n 0000 ~ 04380916 n 0000 | a power saw that has a steel disk with cutting teeth on the periphery; rotates on a spindle &%Saw+
++03034663 06 n 02 circular_saw 0 buzz_saw 0 003 @ 03996145 n 0000 ~ 03985441 n 0000 ~ 04380916 n 0000 | a power saw that has a steel disk with cutting teeth on the periphery; rotates on a spindle &%CircularSaw=
+ 03034860 06 n 01 circus 0 002 @ 02736511 n 0000 %p 03035252 n 0000 | an arena consisting of an oval or circular area enclosed by tiers of seats and usually covered by a tent; "they used the elephants to help put up the circus" &%Region+
+ 03035089 06 n 01 circus 1 003 @ 04295881 n 0000 ;r 08806897 n 0000 ;c 15253139 n 0000 | (antiquity) an open-air stadium for chariot races and gladiatorial games &%StationaryArtifact+
+ 03035252 06 n 04 circus_tent 0 big_top 0 round_top 0 top 2 002 @ 02954163 n 0000 #p 03034860 n 0000 | a canvas tent to house the audience at a circus performance; "he was afraid of a fire in the circus tent"; "they had the big top up in less than an hour" &%Artifact+
 @@ -16714,7 +16714,7 @@
  03073545 06 n 01 columbarium 0 001 @ 04523690 n 0000 | a sepulchral vault or other structure having recesses in the walls to receive cinerary urns &%Room+
  03073694 06 n 02 columbarium 1 cinerarium 0 001 @ 04061969 n 0000 | a niche for a funeral urn containing the ashes of the cremated dead &%Region+
@@ -83,6 +122,15 @@
  03074380 06 n 02 column 1 pillar 1 003 @ 04341686 n 0000 ~ 03837869 n 0000 ~ 04458633 n 0000 | a vertical cylindrical structure standing alone and not supporting anything (such as a monument) &%StationaryArtifact+
  03074574 06 n 02 column 2 chromatography_column 0 001 @ 04493505 n 0000 | a vertical glass tube used in column chromatography; a mixture is poured in the top and washed through a stationary substance where components of the mixture are adsorbed selectively to form colored bands &%Filter=
  03074855 06 n 01 comb 0 007 @ 03183080 n 0000 + 01596645 v 0101 + 00038365 v 0101 ~ 03150661 n 0000 ~ 03341035 n 0000 ~ 03973285 n 0000 %p 04452848 n 0000 | a flat device with narrow pointed teeth on one edge; disentangles or arranges hair &%BrushOrComb+
+@@ -17070,7 +17070,7 @@
+ 03137973 06 n 01 cross_street 0 001 @ 04334599 n 0000 | a street intersecting a main street (usually at right angles) and continuing on both sides of it &%Roadway+
+ 03138128 06 n 01 crotchet 0 001 @ 03532342 n 0000 | a small tool or hooklike implement &%Device+
+ 03138217 06 n 01 croupier's_rake 0 001 @ 04050066 n 0000 | a small rake used by a croupier to move chips around on the table &%Rake+
+-03138344 06 n 04 crowbar 0 wrecking_bar 0 pry 0 pry_bar 0 004 @ 03659292 n 0000 + 01593254 v 0301 ~ 03599111 n 0000 ~ 03599351 n 0000 | a heavy iron lever with one end forged into a wedge &%Lever+
++03138344 06 n 04 crowbar 0 wrecking_bar 0 pry 0 pry_bar 0 004 @ 03659292 n 0000 + 01593254 v 0301 ~ 03599111 n 0000 ~ 03599351 n 0000 | a heavy iron lever with one end forged into a wedge &%Crowbar=
+ 03138534 06 n 01 crown 0 002 @ 08677801 n 0000 #p 03497657 n 0000 | the part of a hat (the vertex) that covers the crown of the head &%Clothing+
+ 03138669 06 n 02 crown 1 diadem 0 005 @ 03597317 n 0000 @ 03139464 n 0000 + 02390949 v 0101 + 02390949 v 0102 ~ 03111564 n 0000 | an ornamental jeweled headdress signifying sovereignty &%Clothing+
+ 03138856 06 n 01 crown 2 002 @ 04606014 n 0000 ~ 03139731 n 0000 | a wreath or garland worn on the head to signify victory &%Clothing+
 @@ -17579,7 +17579,7 @@
  03222516 06 n 03 doorbell 0 bell 2 buzzer 0 004 @ 04027023 n 0000 + 02182109 v 0301 + 00792304 v 0301 ~ 03824197 n 0000 | a push button at an outer door that gives a ringing or buzzing signal when pushed &%SwitchDevice+
  03222722 06 n 02 doorframe 0 doorcase 0 003 @ 03391770 n 0000 #p 03224032 n 0000 %p 03222857 n 0000 | the frame that supports a door &%Artifact+
@@ -173,6 +221,33 @@
  03438071 06 n 05 girdle 1 cincture 0 sash 1 waistband 0 waistcloth 0 002 @ 02784218 n 0000 ~ 03147397 n 0000 | a band of material around the waist that strengthens a skirt or trousers &%Clothing+
  03438257 06 n 02 glass 0 drinking_glass 0 017 @ 03094503 n 0000 + 00188580 v 0101 ~ 02823750 n 0000 ~ 02918831 n 0000 ~ 03443371 n 0000 ~ 03518135 n 0000 ~ 03676623 n 0000 ~ 03890233 n 0000 ~ 04119360 n 0000 ~ 04147291 n 0000 ~ 04168472 n 0000 ~ 04206225 n 0000 ~ 04249882 n 0000 ~ 04496872 n 0000 ~ 04559910 n 0000 ~ 04592099 n 0000 %p 14881303 n 0000 | a container for holding liquids while drinking &%Cup=
  03438661 06 n 01 glass 4 002 @ 03439064 n 0000 + 00188580 v 0101 | glassware collectively; "She collected old glass" &%Artifact+
+@@ -19063,7 +19063,7 @@
+ 03474352 06 n 01 hacienda 0 002 @ 03544360 n 0000 #p 13252395 n 0000 | the main house on a ranch or large estate &%House+
+ 03474467 06 n 01 hack 1 003 @ 04451818 n 0000 + 01257817 v 0101 + 01257173 v 0102 | a tool (as a hoe or pick or mattock) used for breaking up the surface of the soil &%Device+
+ 03474635 06 n 03 hackney 0 hackney_carriage 0 hackney_coach 0 003 @ 02968473 n 0000 ~ 03389889 n 0000 ~ 04074876 n 0000 | a carriage for hire &%UnpoweredVehicle+
+-03474779 06 n 03 hacksaw 0 hack_saw 0 metal_saw 0 001 @ 04140064 n 0000 | saw used with one hand for cutting metal &%Saw+
++03474779 06 n 03 hacksaw 0 hack_saw 0 metal_saw 0 001 @ 04140064 n 0000 | saw used with one hand for cutting metal &%Hacksaw=
+ 03474896 06 n 02 haft 0 helve 0 008 @ 03485997 n 0000 #p 02764044 n 0000 #p 03623556 n 0000 #p 04373894 n 0000 #p 03158885 n 0000 #p 04213353 n 0000 #p 02763714 n 0000 #p 03336839 n 0000 | the handle of a weapon or tool &%Handle=
+ 03475118 06 n 04 Hagia_Sophia 0 Hagia_Sofia 0 Santa_Sophia 0 Santa_Sofia 0 002 @i 03800563 n 0000 #p 09041785 n 0000 | a 6th century masterpiece of Byzantine architecture in Istanbul; built as a Christian church, converted to a mosque in 1453, and made into a museum in the middle of the 20th century &%Building@
+ 03475421 06 n 02 haik 0 haick 0 001 @ 03419014 n 0000 | an outer garment consisting of a large piece of white cloth; worn by men and women in northern Africa &%Clothing+
+@@ -19110,7 +19110,7 @@
+ 03481674 06 n 01 hammer 2 002 @ 04337740 n 0000 #p 03928589 n 0000 | a striker that is covered in felt and that causes the piano strings to vibrate &%EngineeringComponent+
+ 03481824 06 n 02 hammer 4 cock 1 003 @ 04337740 n 0000 #p 03469493 n 0000 + 01247426 v 0201 | the part of a gunlock that strikes the percussion cap when the trigger is pulled &%EngineeringComponent+
+ 03482001 06 n 01 hammer 5 001 @ 04285146 n 0000 | a heavy metal sphere attached to a flexible wire; used in the hammer throw &%Device+
+-03482128 06 n 01 hammerhead 0 003 @ 03501614 n 0000 #p 03481172 n 0000 %p 03905053 n 0000 | the striking part of a hammer &%Artifact+
++03482128 06 n 01 hammerhead 0 003 @ 03501614 n 0000 #p 03481172 n 0000 %p 03905053 n 0000 | the striking part of a hammer &%HammerHead=
+ 03482252 06 n 02 hammock 0 sack 2 001 @ 02818832 n 0000 | a hanging bed of canvas or rope netting (usually suspended between two trees); swings easily &%Hammock=
+ 03482405 06 n 01 hamper 0 003 @ 02801938 n 0000 ~ 03050864 n 0000 ~ 03378342 n 0000 | a basket usually with a cover &%Basket+
+ 03482523 06 n 01 hand 0 005 @ 03975232 n 0000 #p 04437953 n 0000 ~ 03544238 n 0000 ~ 03772584 n 0000 ~ 04164757 n 0000 | a rotating pointer on the face of a timepiece; "the big hand counts the minutes" &%EngineeringComponent+
+@@ -19146,7 +19146,7 @@
+ 03487886 06 n 01 hand_pump 0 001 @ 04021798 n 0000 | a pump worked by hand &%Pump+
+ 03487963 06 n 03 hand_puppet 0 glove_puppet 0 glove_doll 0 001 @ 04025130 n 0000 | a puppet with a cloth body and hollow head; fits over the hand &%Doll+
+ 03488111 06 n 01 handrest 0 001 @ 04359589 n 0000 | a support for the hand &%Device+
+-03488188 06 n 03 handsaw 0 hand_saw 0 carpenter's_saw 0 008 @ 04140064 n 0000 ~ 02770585 n 0000 ~ 03080904 n 0000 ~ 03104019 n 0000 ~ 03136504 n 0000 ~ 03614887 n 0000 ~ 04016576 n 0000 ~ 04094608 n 0000 | a saw used with one hand for cutting wood &%Saw+
++03488188 06 n 03 handsaw 0 hand_saw 0 carpenter's_saw 0 008 @ 04140064 n 0000 ~ 02770585 n 0000 ~ 03080904 n 0000 ~ 03104019 n 0000 ~ 03136504 n 0000 ~ 03614887 n 0000 ~ 04016576 n 0000 ~ 04094608 n 0000 | a saw used with one hand for cutting wood &%HandSaw=
+ 03488438 06 n 02 handset 0 French_telephone 0 002 @ 04401088 n 0000 %p 03485997 n 0000 | telephone set with the mouthpiece and earpiece mounted on a single handle &%TelephoneHandset=
+ 03488603 06 n 01 hand_shovel 0 006 @ 04208210 n 0000 @ 03489162 n 0000 ~ 03056493 n 0000 ~ 03291413 n 0000 ~ 04266486 n 0000 ~ 04289964 n 0000 | a shovel that is operated by hand &%Shovel+
+ 03488784 06 n 01 handspike 0 001 @ 02788689 n 0000 | a metal bar (or length of pipe) used as a lever &%Handle+
 @@ -19233,7 +19233,7 @@
  03502777 06 n 01 header 0 001 @ 03496892 n 0000 | a machine that cuts the heads off grain and moves them into a wagon &%Machine+
  03502897 06 n 01 header 1 001 @ 02815950 n 0000 | a framing member crossing and supporting the ends of joists, studs, or rafters so as to transfer their weight to parallel joists, studs, or rafters &%EngineeringComponent+
@@ -209,6 +284,24 @@
  03646296 06 n 01 lathe 0 006 @ 04184435 n 0000 ~ 02829510 n 0000 %p 02969010 n 0000 %p 03027250 n 0000 %p 03490449 n 0000 %p 03490649 n 0000 | machine tool for shaping metal or wood; the workpiece turns about a horizontal axis against a fixed tool &%Lathe=
  03646546 06 n 02 lathi 0 lathee 0 001 @ 03053474 n 0000 | club consisting of a heavy stick (often bamboo) bound with iron; used by police in India &%Weapon+
  03646695 06 n 01 Latin_cross 0 001 @ 03135152 n 0000 | a cross with the lowest arm being longer than the others &%Artifact+
+@@ -20163,7 +20163,7 @@
+ 03658373 06 n 02 levallorphan 0 Lorfan 0 002 @ 03247620 n 0000 ;u 06845599 n 0201 | drug (trade name Lorfan) that is related to morphine but that counteracts the respiratory depression produced by morphine poisoning but without affecting its analgesic effects &%BiologicallyActiveSubstance+
+ 03658635 06 n 01 levee 0 001 @ 03282060 n 0000 | an embankment that is built in order to prevent a river from overflowing &%StationaryArtifact+
+ 03658759 06 n 01 levee 1 001 @ 03933529 n 0000 | a pier that provides a landing place on a river &%StationaryArtifact+
+-03658858 06 n 02 level 0 spirit_level 0 007 @ 03568117 n 0000 #p 02966786 n 0000 #p 04365751 n 0000 + 00356649 v 0101 + 01307142 v 0102 + 01661804 v 0101 ~ 03725869 n 0000 | indicator that establishes the horizontal when a bubble is centered in a tube of liquid &%Device+
++03658858 06 n 02 level 0 spirit_level 0 007 @ 03568117 n 0000 #p 02966786 n 0000 #p 04365751 n 0000 + 00356649 v 0101 + 01307142 v 0102 + 01661804 v 0101 ~ 03725869 n 0000 | indicator that establishes the horizontal when a bubble is centered in a tube of liquid &%SpiritLevel=
+ 03659122 06 n 02 level_crossing 0 grade_crossing 0 001 @ 03581125 n 0000 | intersection of a railway and a road on the same level; barriers close road when trains pass &%StationaryArtifact+
+ 03659292 06 n 01 lever 0 018 @ 02788689 n 0000 + 01593254 v 0104 ~ 03082127 n 0000 ~ 03138344 n 0000 %p 03402080 n 0000 ~ 03470629 n 0000 ~ 03489048 n 0000 ~ 03613592 n 0000 ~ 03903133 n 0000 ~ 03903424 n 0000 ~ 03941887 n 0000 ~ 04094250 n 0000 ~ 04099003 n 0000 ~ 04269086 n 0000 ~ 04317976 n 0000 ~ 04393808 n 0000 ~ 04435759 n 0000 ~ 04441093 n 0000 | a rigid bar pivoted about a fulcrum &%Lever=
+ 03659686 06 n 02 lever 1 lever_tumbler 0 002 @ 04497005 n 0000 #p 03659950 n 0000 | a flat metal tumbler in a lever lock &%EngineeringComponent+
+@@ -20499,7 +20499,7 @@
+ 03714899 06 n 01 making 0 003 @ 03081021 n 0000 + 02748627 v 0101 + 02748759 v 0101 | (usually plural) the components needed for making or doing something; "the recipe listed all the makings for a chocolate cake" &%Creation=
+ 03715114 06 n 01 Maksutov_telescope 0 001 @ 04068601 n 0000 | reflecting telescope in which the aberration of the concave mirror is reduced by a meniscus lens &%Device+
+ 03715275 06 n 02 malacca 0 malacca_cane 0 001 @ 02949202 n 0000 | a cane made from the stem of a rattan palm &%WalkingCane+
+-03715386 06 n 02 mallet 0 beetle 0 004 @ 03481172 n 0000 + 01399821 v 0201 ~ 02966942 n 0000 ~ 03430313 n 0000 | a tool resembling a hammer but with a large head (usually wooden); used to drive wedges or ram down paving stones or for crushing or beating or flattening or smoothing &%Hammer+
++03715386 06 n 02 mallet 0 beetle 0 004 @ 03481172 n 0000 + 01399821 v 0201 ~ 02966942 n 0000 ~ 03430313 n 0000 | a tool resembling a hammer but with a large head (usually wooden); used to drive wedges or ram down paving stones or for crushing or beating or flattening or smoothing &%Mallet=
+ 03715669 06 n 02 mallet 1 hammer 3 002 @ 03250847 n 0000 #p 03915437 n 0000 | a light drumstick with a rounded head that is used to strike such percussion instruments as chimes, kettledrums, marimbas, glockenspiels, etc. &%Device+
+ 03715892 06 n 01 mallet 2 003 @ 04285622 n 0000 ~ 03135030 n 0000 ~ 03978686 n 0000 | a sports implement with a long handle and a head like a hammer; used in sports (polo or croquet) to hit a ball &%Device+
+ 03716091 06 n 01 Maltese_cross 0 001 @ 03135152 n 0000 | a cross with triangular or arrow-shaped arms and the points toward the center &%Icon+
 @@ -20856,7 +20856,7 @@
  03779884 06 n 02 moldboard 0 mouldboard 0 002 @ 04569520 n 0000 #p 03780047 n 0000 | wedge formed by the curved part of a steel plow blade that turns the furrow &%EngineeringComponent+
  03780047 06 n 02 moldboard_plow 0 mouldboard_plough 0 006 @ 03967562 n 0000 %p 03073384 n 0000 %p 03640456 n 0000 ~ 03677766 n 0000 %p 03779884 n 0000 %p 03967788 n 0000 | plow that has a moldboard &%Device+
@@ -265,6 +358,15 @@
  03971321 06 n 01 pneumatic_drill 0 001 @ 03995372 n 0000 | a power drill powered by compressed air &%Device+
  03971422 06 n 02 pneumatic_tire 0 pneumatic_tyre 0 010 @ 04440749 n 0000 #p 02974003 n 0000 #p 02836035 n 0000 %p 02977822 n 0000 ~ 03359950 n 0000 %p 03573005 n 0000 ~ 04040247 n 0000 ~ 04252814 n 0000 %p 04477091 n 0000 ~ 04494762 n 0000 | a tire made of reinforced rubber and filled with compressed air; used on motor vehicles and bicycles etc &%Tire+
  03971771 06 n 02 pneumococcal_vaccine 0 Pneumovax 0 002 @ 04517535 n 0000 ;u 06845599 n 0201 | vaccine (trade name Pneumovax) effective against the 23 most common strains of pneumococcus &%Vaccine+
+@@ -22159,7 +22159,7 @@
+ 03996849 06 n 02 power_steering 0 power-assisted_steering 0 001 @ 04313220 n 0000 | automotive steering where engineer power amplifies the torque applied to the steering wheel &%Device+
+ 03997027 06 n 03 power_system 0 power_grid 0 grid 2 005 @ 03315023 n 0000 #p 03569964 n 0000 %p 03272696 n 0000 %p 03995535 n 0000 %p 03996655 n 0000 | a system of high tension cables by which electrical power is distributed throughout a region &%ElectricalGrid=
+ 03997274 06 n 02 power_takeoff 0 PTO 0 001 @ 03183080 n 0000 | a device that transfers power from an engine (as in a tractor or other motor vehicle) to another piece of equipment (as to a pump or jackhammer) &%Device+
+-03997484 06 n 01 power_tool 0 011 @ 03699975 n 0000 @ 04451818 n 0000 ~ 02911332 n 0000 ~ 02923915 n 0000 ~ 03250588 n 0000 ~ 03481521 n 0000 ~ 03955296 n 0000 ~ 03995372 n 0000 ~ 03996145 n 0000 ~ 04114719 n 0000 ~ 04300509 n 0000 | a tool driven by a motor &%SelfPoweredDevice+
++03997484 06 n 01 power_tool 0 011 @ 03699975 n 0000 @ 04451818 n 0000 ~ 02911332 n 0000 ~ 02923915 n 0000 ~ 03250588 n 0000 ~ 03481521 n 0000 ~ 03955296 n 0000 ~ 03995372 n 0000 ~ 03996145 n 0000 ~ 04114719 n 0000 ~ 04300509 n 0000 | a tool driven by a motor &%PowerTool=
+ 03997745 06 n 01 practice_range 0 003 @ 04053218 n 0000 ~ 03349150 n 0000 ~ 03447224 n 0000 | a place for practicing golf shots &%DrivingRange=
+ 03997875 06 n 02 praetorium 0 pretorium 0 001 @ 04411264 n 0000 | the tent of an ancient Roman general &%Tent+
+ 03997980 06 n 02 pravastatin 0 Pravachol 0 002 @ 03676175 n 0000 ;u 06845599 n 0201 | an oral drug (trade name Pravachol) administered to reduce blood cholesterol levels; recommended after nonfatal heart attacks &%Medicine+
 @@ -22437,7 +22437,7 @@
  04045085 06 n 01 radio_transmitter 0 003 @ 04472726 n 0000 #p 04041544 n 0000 ~ 04269668 n 0000 | transmitter that is the part of a radio system that transmits signals &%RadioTransmitter=
  04045255 06 n 02 radome 0 radar_dome 0 002 @ 03546766 n 0000 #p 02691156 n 0000 | a housing for a radar antenna; transparent to radio waves &%EngineeringComponent+
@@ -333,6 +435,26 @@
  04137217 06 n 01 satchel 0 001 @ 02774630 n 0000 | luggage consisting of a small case with a flat bottom and (usually) a shoulder strap &%TravelContainer+
  04137355 06 n 01 sateen 0 001 @ 03309808 n 0000 | a cotton fabric with a satiny finish &%Fabric+
  04137444 06 n 03 satellite 0 artificial_satellite 0 orbiter 0 011 @ 03294048 n 0000 + 02043982 v 0302 + 00969137 v 0101 ~ 02751490 n 0000 ~ 03077741 n 0000 %p 04257790 n 0000 ~ 04264914 n 0000 ~ 04266162 n 0000 ~ 04290615 n 0000 ~ 04290762 n 0000 ~ 04567593 n 0000 | man-made equipment that orbits around the earth or the moon &%ArtificialSatellite+
+@@ -23007,16 +23007,16 @@
+ 04140340 06 n 01 sawdust_doll 0 001 @ 03219135 n 0000 | a doll that is stuffed with sawdust &%Doll+
+ 04140434 06 n 01 sawdust_saloon 0 001 @ 02796995 n 0000 | a saloon whose floor is covered with sawdust &%Building+
+ 04140539 06 n 01 sawed-off_shotgun 0 001 @ 04206356 n 0000 | a shotgun with short barrels &%Shotgun+
+-04140631 06 n 04 sawhorse 0 horse 1 sawbuck 0 buck 0 002 @ 03391770 n 0000 ~ 04479694 n 0000 | a framework for holding wood that is being sawed &%Device+
++04140631 06 n 04 sawhorse 0 horse 1 sawbuck 0 buck 0 002 @ 03391770 n 0000 ~ 04479694 n 0000 | a framework for holding wood that is being sawed &%Sawhorse=
+ 04140777 06 n 01 sawmill 1 001 @ 03996145 n 0000 | a large sawing machine &%Saw+
+ 04140853 06 n 01 saw_set 0 001 @ 04451818 n 0000 | a tool used to bend each alternate sawtooth at a slight angle outward &%Device+
+ 04140976 06 n 01 sawtooth 0 002 @ 04174705 n 0000 #p 04140064 n 0000 | a serration on a saw blade &%Artifact+
+ 04141076 06 n 02 sax 0 saxophone 0 002 @ 04222847 n 0000 + 10554243 n 0201 | a single-reed woodwind with a conical bore &%Saxophone=
+ 04141198 06 n 01 saxhorn 0 001 @ 02891788 n 0000 | any of a family of brass wind instruments that resemble a bugle with valves &%WindInstrument+
+ 04141327 06 n 01 scabbard 0 001 @ 04187061 n 0000 | a sheath for a sword or dagger or bayonet &%Container+
+-04141423 06 n 01 scaffold 0 002 @ 07938773 n 0000 #p 04141712 n 0000 | a temporary arrangement erected around a building for convenience of workers &%Artifact+
++04141423 06 n 01 scaffold 0 002 @ 07938773 n 0000 #p 04141712 n 0000 | a temporary arrangement erected around a building for convenience of workers &%Scaffold=
+ 04141573 06 n 01 scaffold 1 002 @ 03961939 n 0000 #p 03575691 n 0000 | a platform from which criminals are executed (hanged or beheaded) &%Device+
+-04141712 06 n 02 scaffolding 0 staging 0 003 @ 04377057 n 0000 + 01217617 v 0101 %p 04141423 n 0000 | a system of scaffolds &%Artifact+
++04141712 06 n 02 scaffolding 0 staging 0 003 @ 04377057 n 0000 + 01217617 v 0101 %p 04141423 n 0000 | a system of scaffolds &%Scaffold=
+ 04141838 06 n 01 scale 0 003 @ 03568117 n 0000 + 00319406 v 0101 ~ 04529108 n 0000 | an indicator having a graduated sequence of marks &%Device+
+ 04141975 06 n 02 scale 2 weighing_machine 0 005 @ 03733925 n 0000 + 00490428 v 0101 + 02728388 v 0101 ~ 02777100 n 0000 ~ 04570958 n 0000 | a measuring instrument for weighing; shows amount of mass &%Scales=
+ 04142175 06 n 01 scaler 0 001 @ 04021362 n 0000 | an electronic pulse counter used to count pulses that occur too rapidly to be recorded individually &%ElectricDevice+
 @@ -23026,7 +23026,7 @@
  04142731 06 n 02 scanner 0 electronic_scanner 0 002 @ 03181293 n 0000 + 01318659 v 0101 | a radio receiver that moves automatically across some selected range of frequencies looking for some signal or condition; "they used scanners to monitor police radio channels" &%ReceiverDevice+
  04142999 06 n 01 scanner 1 002 @ 03207305 n 0000 + 01318659 v 0101 | a radar dish that rotates or oscillates in order to scan a broad area &%Device+
@@ -378,6 +500,15 @@
  04341686 06 n 02 structure 0 construction 0 068 @ 00021939 n 0000 ~ 02687821 n 0000 ~ 02699494 n 0000 ~ 02733213 n 0000 ~ 02733524 n 0000 ~ 02735688 n 0000 ~ 02777734 n 0000 ~ 02777927 n 0000 ~ 02797535 n 0000 ~ 02857365 n 0000 ~ 02861886 n 0000 ~ 02898711 n 0000 ~ 02913152 n 0000 ~ 02914991 n 0000 ~ 02983357 n 0000 ~ 03065424 n 0000 ~ 03071160 n 0000 ~ 03074380 n 0000 ~ 03109693 n 0000 ~ 03135532 n 0000 ~ 03167337 n 0000 ~ 03171356 n 0000 ~ 03222318 n 0000 ~ 03290195 n 0000 ~ 03295140 n 0000 ~ 03297735 n 0000 ~ 03319296 n 0000 ~ 03365991 n 0000 %p 03387016 n 0000 ~ 03388043 n 0000 ~ 03466027 n 0000 ~ 03545756 n 0000 ~ 03546340 n 0000 ~ 03548626 n 0000 ~ 03603442 n 0000 ~ 03635932 n 0000 ~ 03638321 n 0000 ~ 03688943 n 0000 ~ 03725717 n 0000 ~ 03743902 n 0000 ~ 03792048 n 0000 ~ 03839993 n 0000 ~ 03894379 n 0000 %p 03960490 n 0000 ~ 03962525 n 0000 ~ 03984381 n 0000 ~ 03988926 n 0000 ~ 03999064 n 0000 ~ 04008947 n 0000 ~ 04019335 n 0000 ~ 04128413 n 0000 ~ 04176747 n 0000 ~ 04191595 n 0000 ~ 04200390 n 0000 ~ 04217882 n 0000 ~ 04295881 n 0000 %p 04341414 n 0000 ~ 04358874 n 0000 ~ 04361095 n 0000 ~ 04460130 n 0000 ~ 04471148 n 0000 ~ 04480141 n 0000 ~ 04523993 n 0000 ~ 04565039 n 0000 ~ 04573045 n 0000 ~ 04591359 n 0000 ~ 09218315 n 0000 ~ 13897996 n 0000 | a thing constructed; a complex entity constructed of many parts; "the structure consisted of a series of arches"; "she wore her hair in an amazing construction of whirls and ribbons" &%Artifact+
  04343148 06 n 01 strut 0 001 @ 02886599 n 0000 | brace consisting of a bar or rod used to resist longitudinal compression &%EngineeringComponent+
  04343272 06 n 01 stub_nail 0 001 @ 03804744 n 0000 | a short thick nail &%Nail+
+@@ -24527,7 +24527,7 @@
+ 04391445 06 n 02 tapa 0 tappa 0 001 @ 03309808 n 0000 | a paperlike cloth made in the South Pacific by pounding tapa bark &%Fabric+
+ 04391569 06 n 01 tape 0 005 @ 04339291 n 0000 + 01331818 v 0101 ~ 02680337 n 0000 ~ 03572107 n 0000 ~ 04568944 n 0000 | a long thin piece of cloth or paper as used for binding or fastening; "he used a piece of tape for a belt"; "he wrapped a tape around the package" &%Tape=
+ 04391838 06 n 03 tape 1 tape_recording 0 taping 0 007 @ 04063868 n 0000 + 00998399 v 0302 + 00999270 v 0201 + 00998399 v 0102 + 01003049 v 0102 ~ 02757810 n 0000 ~ 04534520 n 0000 | a recording made on magnetic tape; "the several recordings were combined on a master tape" &%Recording+
+-04392113 06 n 03 tape 3 tapeline 0 tape_measure 0 001 @ 03733925 n 0000 | measuring instrument consisting of a narrow strip (cloth or metal) marked in inches or centimeters and used for measuring lengths; "the carpenter should have used his tape measure" &%MeasuringDevice+
++04392113 06 n 03 tape 3 tapeline 0 tape_measure 0 001 @ 03733925 n 0000 | measuring instrument consisting of a narrow strip (cloth or metal) marked in inches or centimeters and used for measuring lengths; "the carpenter should have used his tape measure" &%TapeMeasure=
+ 04392370 06 n 01 tape_cartridge 0 001 @ 02972182 n 0000 | a cartridge containing magnetic tape; for use with audio or video recorders or computer systems &%EngineeringComponent+
+ 04392526 06 n 01 tape_deck 0 004 @ 03278248 n 0000 #p 02757462 n 0000 ~ 02979074 n 0000 %p 04392764 n 0000 | electronic equipment for making or playing magnetic tapes (but without amplifiers or speakers); a component in an audio system &%ElectricDevice+
+ 04392764 06 n 03 tape_drive 0 tape_transport 0 transport 1 003 @ 03738472 n 0000 #p 04392526 n 0000 #p 04393095 n 0000 | a mechanism that transports magnetic tape across the read/write heads of a tape playback/recorder &%EngineeringComponent+
 @@ -24784,7 +24784,7 @@
  04434670 06 n 03 tie_tack 0 tiepin 0 scarfpin 0 001 @ 03940713 n 0000 | a pin used to hold the tie in place &%Device+
  04434780 06 n 01 tightrope 0 002 @ 04108268 n 0000 ~ 03520399 n 0000 | tightly stretched rope or wire on which acrobats perform high above the ground &%Device+
@@ -405,6 +536,15 @@
  04476972 06 n 01 tread 1 001 @ 03093792 n 0000 | the part (as of a wheel or shoe) that makes contact with the ground &%Artifact+
  04477091 06 n 01 tread 2 003 @ 04362025 n 0000 #p 03971422 n 0000 + 02309513 v 0101 | the grooved surface of a pneumatic tire &%Artifact+
  04477219 06 n 03 treadmill 0 treadwheel 0 tread-wheel 0 001 @ 03765561 n 0000 | a mill that is powered by men or animals walking on a circular belt or climbing steps &%Machine+
+@@ -25114,7 +25114,7 @@
+ 04488857 06 n 02 trouser_press 0 pants_presser 0 001 @ 03528263 n 0000 | a home appliance in which trousers can be hung and the wrinkles pressed out &%Device+
+ 04489008 06 n 02 trouser 0 pant 0 027 @ 03419014 n 0000 ~ 02825442 n 0000 ~ 02896442 n 0000 ~ 03019434 n 0000 ~ 03029296 n 0000 ~ 03107488 n 0000 ~ 03357081 n 0000 %p 03521899 n 0000 ~ 03594734 n 0000 ~ 03600285 n 0000 %p 03641947 n 0000 %p 03654576 n 0000 ~ 03688605 n 0000 ~ 03877674 n 0000 ~ 03884554 n 0000 %p 03885293 n 0000 ~ 03903733 n 0000 ~ 04132158 n 0000 %p 04162433 n 0000 ~ 04205318 n 0000 ~ 04233715 n 0000 %p 04238321 n 0000 ~ 04337287 n 0000 ~ 04370288 n 0000 ~ 04480303 n 0000 %p 04488530 n 0000 %p 04488742 n 0000 | (usually in the plural) a garment extending from the waist to the knee or ankle, covering each leg separately; "he had a sharp crease in his trousers" &%Trousers+
+ 04489695 06 n 01 trousseau 0 001 @ 03859958 n 0000 | the personal outfit of a bride; clothes and accessories and linens &%Outfit+
+-04489817 06 n 01 trowel 0 007 @ 03489162 n 0000 + 01313113 v 0101 ~ 02898269 n 0000 ~ 03418402 n 0000 ~ 03957991 n 0000 ~ 03975657 n 0000 ~ 04237565 n 0000 | a small hand tool with a handle and flat metal blade; used for scooping or spreading plaster or similar materials &%HandTool+
++04489817 06 n 01 trowel 0 007 @ 03489162 n 0000 + 01313113 v 0101 ~ 02898269 n 0000 ~ 03418402 n 0000 ~ 03957991 n 0000 ~ 03975657 n 0000 ~ 04237565 n 0000 | a small hand tool with a handle and flat metal blade; used for scooping or spreading plaster or similar materials &%Trowel=
+ 04490091 06 n 02 truck 0 motortruck 0 017 @ 03791235 n 0000 + 01954341 v 0101 %p 02918595 n 0000 ~ 03256166 n 0000 ~ 03345487 n 0000 ~ 03417042 n 0000 ~ 03690473 n 0000 ~ 03930630 n 0000 %p 04105438 n 0000 ~ 04263139 n 0000 %p 04294614 n 0000 %p 04384593 n 0000 ~ 04461696 n 0000 ~ 04465666 n 0000 ~ 04467665 n 0000 ~ 04474035 n 0000 ~ 04520170 n 0000 | an automotive vehicle suitable for hauling &%Truck=
+ 04490490 06 n 01 truck_bed 0 002 @ 03365592 n 0000 ~ 03360300 n 0000 | the floor or bottom of a wagon or truck or trailer &%Floor+
+ 04490614 06 n 02 truck_farm 0 truck_garden 0 001 @ 03322099 n 0000 | a farm where vegetables are grown for market &%CultivatedLandArea+
 @@ -25200,7 +25200,7 @@
  04503413 06 n 01 twin_bed 0 001 @ 02818832 n 0000 | one of a pair of identical beds &%SingleBed+
  04503499 06 n 01 twinjet 0 001 @ 03595860 n 0000 | a jet plane propelled by two jet engines &%JetAirplane+

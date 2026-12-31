@@ -633,3 +633,25 @@ bathtub	reuse	BathTub			batch 11; Mid-level BathTub, now a PlumbingFixture
 trap	new	PlumbingTrap	Pipe	BuildingComponents.kif	batch 11; P-trap; not TrapOrCage
 duct	new	Duct	Tube	BuildingComponents.kif	batch 11; likely GalvanizedSteel
 galvanized steel	new	GalvanizedSteel	Steel	BuildingMaterials.kif	batch 11; zinc superficial part
+hammer	reuse	Hammer			batch 12; Mid-level Hammer, now a HandTool; has a HammerHead (likely Steel) and a Handle
+hammer head	new	HammerHead	EngineeringComponent	ConstructionTools.kif	batch 12; like Objects.kif ShovelHead
+claw hammer	new	ClawHammer	Hammer	ConstructionTools.kif	batch 12; removes nails; head 7 to 32 OunceMass
+mallet	new	Mallet	HandTool	ConstructionTools.kif	batch 12; not under Hammer, whose purpose is driving nails; related to Hammer
+chisel	new	Chisel	CuttingDevice	ConstructionTools.kif	batch 12; also HandTool; possibly driven by a Hammer or Mallet
+hand saw	new	HandSaw	Saw	ConstructionTools.kif	batch 12; also HandTool; cuts wood
+handsaw	new	HandSaw	Saw	ConstructionTools.kif	batch 12; see hand saw
+hacksaw	new	Hacksaw	Saw	ConstructionTools.kif	batch 12; cuts metal; not under HandTool (power hacksaws exist)
+power tool	new	PowerTool	SelfPoweredDevice	ConstructionTools.kif	batch 12; disjoint from UnpoweredDevice (Cars.kif); likely an ElectricMotor
+power saw	reuse	Saw			batch 12; a Saw that is a PowerTool; CircularSaw is the one defined
+circular saw	new	CircularSaw	Saw	ConstructionTools.kif	batch 12; also PowerTool; rotating Blade
+trowel	new	Trowel	HandTool	ConstructionTools.kif	batch 12; likely MasonryMortar, Plaster or Concrete in constructing
+level	new	SpiritLevel	MeasuringDevice	ConstructionTools.kif	batch 12; the tool sense; also HandTool
+spirit level	new	SpiritLevel	MeasuringDevice	ConstructionTools.kif	batch 12; vial of Liquid with an Air bubble
+tape measure	new	TapeMeasure	MeasuringDevice	ConstructionTools.kif	batch 12; Pliable, so not a Ruler (Rigid)
+crowbar	new	Crowbar	HandTool	ConstructionTools.kif	batch 12; Metal; a lever in Separating
+wheelbarrow	new	Wheelbarrow	UnpoweredVehicle	ConstructionTools.kif	batch 12; also LandVehicle, CargoVehicle, Container; two handles, likely one wheel
+sawhorse	new	Sawhorse	Holder	ConstructionTools.kif	batch 12; supports a Plank while it is sawn
+scaffolding	new	Scaffold	StationaryArtifact	ConstructionTools.kif	batch 12; temporary; not part of what it helps build
+scaffold	new	Scaffold	StationaryArtifact	ConstructionTools.kif	batch 12; see scaffolding
+scaffold standard	new	ScaffoldStandard	StructuralMember	ConstructionTools.kif	batch 12; upright
+scaffold ledger	new	ScaffoldLedger	StructuralMember	ConstructionTools.kif	batch 12; joins two standards; maximumScaffoldBayLength

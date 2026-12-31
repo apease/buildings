@@ -1,0 +1,681 @@
+;; ===========================================================================
+;; ConstructionTools.kif
+;;
+;; An ontology of the tools and equipment of the building trades that
+;; extends SUMO: hammers, chisels, saws, power tools, trowels, levels, tape
+;; measures, crowbars, wheelbarrows, sawhorses and scaffolds.  Terms were
+;; taken from the Wikipedia "List of building materials"
+;; <https://en.wikipedia.org/wiki/List_of_building_materials> (revision
+;; 1386218326), its "List of tools and equipment", and the articles they
+;; link to.  The articles used, with the revision of each, are Hammer
+;; (1394049415), Claw hammer (1390005421), Mallet (1390076906), Chisel
+;; (1390781230), Hand saw (1389865491), Hacksaw (1300376518), Power tool
+;; (1373855617), Circular saw (1381143804), Trowel (1368361170), Spirit
+;; level (1383493815), Tape measure (1391814074), Crowbar (1390919984),
+;; Wheelbarrow (1392096749), Sawhorse (1377163706) and Scaffolding
+;; (1384653288).  Documentation marked [from Wikipedia] uses or adapts
+;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
+;; 4.0 License.
+;;
+;; Terms that SUMO already defines (Hammer, Saw, Screwdriver, Drill, Ruler,
+;; HandTool, Shovel, Pliers, Nail, ...) are reused, not redefined.  This file
+;; depends on Merge.kif, Mid-level-ontology.kif, Geography.kif (for Stone),
+;; Transportation.kif (for UnpoweredVehicle), Cars.kif (for HandTool and
+;; UnpoweredDevice), BuildingMaterials.kif and BuildingComponents.kif.
+;;
+;; Access to and use of these products is governed by the GNU General Public
+;; License <http://www.gnu.org/copyleft/gpl.html>.  By using these products,
+;; you agree to be bound by the terms of the GPL.
+;; ===========================================================================
+
+;; ---------------------------------------------------------------------------
+;; Hammers, mallets and chisels
+;; ---------------------------------------------------------------------------
+
+(subclass Hammer HandTool)
+
+(subclass HammerHead EngineeringComponent)
+(subclass HammerHead CorpuscularObject)
+(documentation HammerHead EnglishWrittenLanguage "The weighted part of a
+&%Hammer that strikes the work, fixed to its &%Handle.  Hardened steel
+(&%Steel) is the most common material for hammer heads. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage HammerHead "hammer head")
+(termFormat EnglishWrittenLanguage HammerHead "hammerhead")
+
+(=>
+  (instance ?H Hammer)
+  (exists (?HEAD ?HANDLE)
+    (and
+      (instance ?HEAD HammerHead)
+      (part ?HEAD ?H)
+      (instance ?HANDLE Handle)
+      (part ?HANDLE ?H)
+      (connected ?HEAD ?HANDLE))))
+
+(=>
+  (and
+    (instance ?H Hammer)
+    (instance ?HEAD HammerHead)
+    (part ?HEAD ?H))
+  (modalAttribute
+    (material Steel ?HEAD) Likely))
+
+(subclass ClawHammer Hammer)
+(documentation ClawHammer EnglishWrittenLanguage "A &%Hammer used in
+carpentry for driving &%Nails into &%Wood and for pulling them out with the
+claw on the back of its &%HammerHead.  The head weighs from 7 to 32 ounces
+(&%OunceMass). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ClawHammer "claw hammer")
+
+(=>
+  (instance ?C ClawHammer)
+  (hasPurpose ?C
+    (exists (?R ?N ?W)
+      (and
+        (instance ?R Removing)
+        (instrument ?R ?C)
+        (patient ?R ?N)
+        (instance ?N Nail)
+        (origin ?R ?W)
+        (material Wood ?W)))))
+
+(=>
+  (and
+    (instance ?C ClawHammer)
+    (instance ?HEAD HammerHead)
+    (part ?HEAD ?C)
+    (weight ?HEAD ?W)
+    (instance ?W MassMeasure)
+    (equal ?W
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 7 OunceMass)
+      (MeasureFn ?MIN ?U))
+    (equal
+      (MeasureFn 32 OunceMass)
+      (MeasureFn ?MAX ?U)))
+  (and
+    (greaterThanOrEqualTo ?N ?MIN)
+    (lessThanOrEqualTo ?N ?MAX)))
+
+(subclass Mallet HandTool)
+(documentation Mallet EnglishWrittenLanguage "A &%HandTool like a
+&%Hammer, with a head often of &%Rubber or &%Wood, used to
+drive another object, such as a &%Chisel, without changing its shape.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Mallet "mallet")
+(relatedInternalConcept Mallet Hammer)
+
+(=>
+  (instance ?M Mallet)
+  (hasPurpose ?M
+    (exists (?I ?O)
+      (and
+        (instance ?I Impelling)
+        (instrument ?I ?M)
+        (patient ?I ?O)
+        (not
+          (exists (?S)
+            (and
+              (instance ?S ShapeChange)
+              (patient ?S ?O)
+              (causes ?I ?S))))))))
+
+(=>
+  (instance ?M Mallet)
+  (exists (?HEAD ?HANDLE)
+    (and
+      (instance ?HEAD HammerHead)
+      (part ?HEAD ?M)
+      (instance ?HANDLE Handle)
+      (part ?HANDLE ?M))))
+
+(=>
+  (and
+    (instance ?M Mallet)
+    (instance ?HEAD HammerHead)
+    (part ?HEAD ?M))
+  (modalAttribute
+    (or
+      (material Rubber ?HEAD)
+      (material Wood ?HEAD)) Likely))
+
+(subclass Chisel CuttingDevice)
+(subclass Chisel HandTool)
+(documentation Chisel EnglishWrittenLanguage "A &%HandTool with a
+cutting edge on the end of its &%Blade, used for carving or
+cutting a hard material such as &%Wood, &%Stone or &%Metal.  The blade is
+forced into the material by hand or by striking the chisel with a &%Mallet
+or &%Hammer. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Chisel "chisel")
+
+(=>
+  (instance ?C Chisel)
+  (exists (?B)
+    (and
+      (instance ?B Blade)
+      (part ?B ?C))))
+
+(=>
+  (instance ?C Chisel)
+  (hasPurpose ?C
+    (exists (?CUT ?O)
+      (and
+        (instance ?CUT Cutting)
+        (instrument ?CUT ?C)
+        (patient ?CUT ?O)
+        (attribute ?O Rigid)))))
+
+(=>
+  (instance ?C Chisel)
+  (modalAttribute
+    (exists (?CUT ?O)
+      (and
+        (instance ?CUT Cutting)
+        (instrument ?CUT ?C)
+        (patient ?CUT ?O)
+        (or
+          (material Wood ?O)
+          (material Stone ?O)
+          (material Metal ?O)))) Possibility))
+
+(=>
+  (and
+    (instance ?C Chisel)
+    (instance ?CUT Cutting)
+    (instrument ?CUT ?C))
+  (modalAttribute
+    (exists (?I ?H)
+      (and
+        (instance ?I Impelling)
+        (subProcess ?I ?CUT)
+        (patient ?I ?C)
+        (instrument ?I ?H)
+        (or
+          (instance ?H Hammer)
+          (instance ?H Mallet)))) Possibility))
+
+;; ---------------------------------------------------------------------------
+;; Saws and power tools
+;; ---------------------------------------------------------------------------
+
+(subclass HandSaw Saw)
+(subclass HandSaw HandTool)
+(documentation HandSaw EnglishWrittenLanguage "A &%Saw worked by hand, used in
+woodworking and carpentry to cut pieces of &%Wood into different shapes.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage HandSaw "hand saw")
+(termFormat EnglishWrittenLanguage HandSaw "handsaw")
+(termFormat EnglishWrittenLanguage HandSaw "panel saw")
+
+(=>
+  (instance ?S HandSaw)
+  (hasPurpose ?S
+    (exists (?CUT ?O)
+      (and
+        (instance ?CUT Cutting)
+        (instrument ?CUT ?S)
+        (patient ?CUT ?O)
+        (material Wood ?O)))))
+
+(subclass Hacksaw Saw)
+(documentation Hacksaw EnglishWrittenLanguage "A &%Saw with a narrow
+&%Blade, made for cutting &%Metal. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Hacksaw "hacksaw")
+
+(=>
+  (instance ?S Hacksaw)
+  (hasPurpose ?S
+    (exists (?CUT ?O)
+      (and
+        (instance ?CUT Cutting)
+        (instrument ?CUT ?S)
+        (patient ?CUT ?O)
+        (material Metal ?O)))))
+
+(=>
+  (instance ?S Hacksaw)
+  (exists (?B)
+    (and
+      (instance ?B Blade)
+      (part ?B ?S))))
+
+(subclass PowerTool SelfPoweredDevice)
+(disjoint PowerTool UnpoweredDevice)
+(disjoint PowerTool AnimalPoweredDevice)
+(documentation PowerTool EnglishWrittenLanguage "A tool (&%Device) worked by
+a power source other than the manual labor used with a &%HandTool.  Most
+power tools use an &%ElectricMotor; some use an &%InternalCombustionEngine.
+Tools driven directly by animals (&%AnimalPoweredDevice) are not power
+tools. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage PowerTool "power tool")
+
+(=>
+  (instance ?T PowerTool)
+  (modalAttribute
+    (exists (?M)
+      (and
+        (instance ?M ElectricMotor)
+        (powerComponent ?M ?T))) Likely))
+
+(=>
+  (instance ?T PowerTool)
+  (modalAttribute
+    (exists (?E)
+      (and
+        (instance ?E InternalCombustionEngine)
+        (powerComponent ?E ?T))) Possibility))
+
+(subclass CircularSaw Saw)
+(subclass CircularSaw PowerTool)
+(documentation CircularSaw EnglishWrittenLanguage "A &%PowerTool &%Saw that
+cuts with a toothed or abrasive disc (&%Blade) &%Rotating around an arbor.
+It cuts &%Wood, masonry (&%Stone, &%Brick or &%Concrete), &%Plastic or
+&%Metal. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage CircularSaw "circular saw")
+(termFormat EnglishWrittenLanguage CircularSaw "buzz saw")
+
+(=>
+  (and
+    (instance ?S CircularSaw)
+    (instance ?CUT Cutting)
+    (instrument ?CUT ?S))
+  (exists (?B ?R)
+    (and
+      (instance ?B Blade)
+      (part ?B ?S)
+      (instance ?R Rotating)
+      (subProcess ?R ?CUT)
+      (patient ?R ?B))))
+
+(=>
+  (instance ?S CircularSaw)
+  (modalAttribute
+    (exists (?CUT ?O)
+      (and
+        (instance ?CUT Cutting)
+        (instrument ?CUT ?S)
+        (patient ?CUT ?O)
+        (or
+          (material Wood ?O)
+          (material Stone ?O)
+          (instance ?O Brick)
+          (instance ?O Concrete)
+          (material Plastic ?O)
+          (material Metal ?O)))) Possibility))
+
+;; ---------------------------------------------------------------------------
+;; Trowels, levels, tape measures and crowbars
+;; ---------------------------------------------------------------------------
+
+(subclass Trowel HandTool)
+(documentation Trowel EnglishWrittenLanguage "A small &%HandTool used for
+digging (&%Digging), applying (&%Putting), smoothing (&%Smoothing) or moving
+small amounts of viscous or particulate material.  In building, the
+material is usually &%MasonryMortar, &%Plaster or &%Concrete. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Trowel "trowel")
+
+(=>
+  (instance ?T Trowel)
+  (hasPurpose ?T
+    (exists (?P ?M)
+      (and
+        (or
+          (instance ?P Digging)
+          (instance ?P Putting)
+          (instance ?P Smoothing))
+        (instrument ?P ?T)
+        (patient ?P ?M)))))
+
+(=>
+  (and
+    (instance ?T Trowel)
+    (instance ?P Putting)
+    (instrument ?P ?T)
+    (patient ?P ?M)
+    (instance ?C Constructing)
+    (subProcess ?P ?C))
+  (modalAttribute
+    (or
+      (material MasonryMortar ?M)
+      (material Plaster ?M)
+      (material Concrete ?M)) Likely))
+
+(subclass SpiritLevel MeasuringDevice)
+(subclass SpiritLevel HandTool)
+(documentation SpiritLevel EnglishWrittenLanguage "A &%MeasuringDevice that
+shows whether a surface is level (&%LevelShape), by the position of a
+bubble of &%Air in a vial (&%Container) of &%Liquid.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage SpiritLevel "spirit level")
+(termFormat EnglishWrittenLanguage SpiritLevel "bubble level")
+(termFormat EnglishWrittenLanguage SpiritLevel "level")
+
+(=>
+  (instance ?L SpiritLevel)
+  (exists (?V ?F ?A)
+    (and
+      (instance ?V Container)
+      (part ?V ?L)
+      (contains ?V ?F)
+      (attribute ?F Liquid)
+      (contains ?V ?A)
+      (instance ?A Air))))
+
+(=>
+  (instance ?L SpiritLevel)
+  (hasPurpose ?L
+    (exists (?M ?H ?O)
+      (and
+        (instance ?M Measuring)
+        (instrument ?M ?L)
+        (agent ?M ?H)
+        (patient ?M ?O)
+        (holdsDuring
+          (EndFn
+            (WhenFn ?M))
+          (or
+            (knows ?H
+              (attribute ?O LevelShape))
+            (knows ?H
+              (not
+                (attribute ?O LevelShape)))))))))
+
+(subclass TapeMeasure MeasuringDevice)
+(subclass TapeMeasure HandTool)
+(documentation TapeMeasure EnglishWrittenLanguage "A long, flexible
+(&%Pliable) ruler used to measure length or distance (&%LengthMeasure): a
+ribbon of cloth (&%Fabric), &%Plastic or &%Metal, usually &%Steel.
+Unlike a &%Ruler, it is not
+&%Rigid. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage TapeMeasure "tape measure")
+(termFormat EnglishWrittenLanguage TapeMeasure "measuring tape")
+(relatedInternalConcept TapeMeasure Ruler)
+
+(=>
+  (instance ?T TapeMeasure)
+  (attribute ?T Pliable))
+
+(=>
+  (instance ?T TapeMeasure)
+  (hasPurpose ?T
+    (exists (?D ?M)
+      (and
+        (instance ?D LengthMeasure)
+        (instance ?M Measuring)
+        (result ?M ?D)
+        (instrument ?M ?T)))))
+
+(=>
+  (instance ?T TapeMeasure)
+  (modalAttribute
+    (or
+      (material Fabric ?T)
+      (material Plastic ?T)
+      (material Metal ?T)) Likely))
+
+(=>
+  (and
+    (instance ?T TapeMeasure)
+    (material Metal ?T))
+  (modalAttribute
+    (material Steel ?T) Likely))
+
+(subclass Crowbar HandTool)
+(documentation Crowbar EnglishWrittenLanguage "A &%HandTool that is a
+&%lever: a &%Metal bar with a curved end and flattened points, used to force
+two objects apart (&%Separating).  Often the curved end has a notch for
+removing (&%Removing) &%Nails. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Crowbar "crowbar")
+(termFormat EnglishWrittenLanguage Crowbar "pry bar")
+(termFormat EnglishWrittenLanguage Crowbar "wrecking bar")
+
+(=>
+  (instance ?C Crowbar)
+  (material Metal ?C))
+
+(=>
+  (instance ?C Crowbar)
+  (hasPurpose ?C
+    (exists (?S)
+      (and
+        (instance ?S Separating)
+        (instrument ?S ?C)))))
+
+(=>
+  (and
+    (instance ?C Crowbar)
+    (instance ?S Separating)
+    (instrument ?S ?C))
+  (exists (?R)
+    (and
+      (instance ?R Rotating)
+      (subProcess ?R ?S)
+      (lever ?R ?C))))
+
+(=>
+  (instance ?C Crowbar)
+  (modalAttribute
+    (exists (?R ?N)
+      (and
+        (instance ?R Removing)
+        (instrument ?R ?C)
+        (patient ?R ?N)
+        (instance ?N Nail))) Possibility))
+
+;; ---------------------------------------------------------------------------
+;; Wheelbarrows, sawhorses and scaffolds
+;; ---------------------------------------------------------------------------
+
+(subclass Wheelbarrow LandVehicle)
+(subclass Wheelbarrow UnpoweredVehicle)
+(subclass Wheelbarrow CargoVehicle)
+(subclass Wheelbarrow Container)
+(documentation Wheelbarrow EnglishWrittenLanguage "A small load-bearing
+(&%CargoVehicle) &%LandVehicle pushed and guided by one &%Human with two
+&%Handles at the rear.  It usually has one &%Wheel. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Wheelbarrow "wheelbarrow")
+(termFormat EnglishWrittenLanguage Wheelbarrow "barrow")
+
+(=>
+  (instance ?B Wheelbarrow)
+  (exists (?H1 ?H2)
+    (and
+      (instance ?H1 Handle)
+      (part ?H1 ?B)
+      (instance ?H2 Handle)
+      (part ?H2 ?B)
+      (not
+        (equal ?H1 ?H2)))))
+
+(=>
+  (instance ?B Wheelbarrow)
+  (modalAttribute
+    (exists (?W)
+      (and
+        (instance ?W Wheel)
+        (part ?W ?B)
+        (not
+          (exists (?W2)
+            (and
+              (instance ?W2 Wheel)
+              (part ?W2 ?B)
+              (not
+                (equal ?W ?W2))))))) Likely))
+
+(=>
+  (instance ?B Wheelbarrow)
+  (hasPurpose ?B
+    (exists (?T ?H ?L)
+      (and
+        (instance ?T Transportation)
+        (instrument ?T ?B)
+        (agent ?T ?H)
+        (instance ?H Human)
+        (patient ?T ?L)
+        (contains ?B ?L)))))
+
+(subclass Sawhorse Holder)
+(documentation Sawhorse EnglishWrittenLanguage "A trestle (&%Holder) that
+supports (&%supports) a board (&%Plank) while it is cut with a &%Saw.  A pair
+of sawhorses can support a plank to make a &%Scaffold. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Sawhorse "sawhorse")
+(termFormat EnglishWrittenLanguage Sawhorse "saw-horse")
+(termFormat EnglishWrittenLanguage Sawhorse "sawbuck")
+
+(=>
+  (instance ?H Sawhorse)
+  (hasPurpose ?H
+    (exists (?P ?CUT ?S)
+      (and
+        (instance ?P Plank)
+        (instance ?CUT Cutting)
+        (patient ?CUT ?P)
+        (instrument ?CUT ?S)
+        (instance ?S Saw)
+        (holdsDuring
+          (WhenFn ?CUT)
+          (supports ?H ?P))))))
+
+(=>
+  (instance ?H Sawhorse)
+  (modalAttribute
+    (exists (?H2 ?P ?S)
+      (and
+        (instance ?H2 Sawhorse)
+        (not
+          (equal ?H ?H2))
+        (instance ?P Plank)
+        (supports ?H ?P)
+        (supports ?H2 ?P)
+        (instance ?S Scaffold)
+        (part ?H ?S)
+        (part ?H2 ?S)
+        (part ?P ?S))) Possibility))
+
+(subclass Scaffold StationaryArtifact)
+(documentation Scaffold EnglishWrittenLanguage "A temporary structure
+(&%StationaryArtifact) that supports (&%supports) a work crew (&%Human)
+during the construction (&%Constructing), maintenance (&%Maintaining) or
+repair (&%Repairing) of a &%Building or other &%StationaryArtifact.  It is
+not part of what is built, and when the work is done it is usually taken
+away.  A scaffold may be built of upright &%ScaffoldStandards joined by
+&%ScaffoldLedgers. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Scaffold "scaffold")
+(termFormat EnglishWrittenLanguage Scaffold "scaffolding")
+(termFormat EnglishWrittenLanguage Scaffold "staging")
+
+(=>
+  (instance ?S Scaffold)
+  (hasPurpose ?S
+    (exists (?P ?H ?O)
+      (and
+        (or
+          (instance ?P Constructing)
+          (instance ?P Maintaining)
+          (instance ?P Repairing))
+        (agent ?P ?H)
+        (instance ?H Human)
+        (patient ?P ?O)
+        (instance ?O StationaryArtifact)
+        (holdsDuring
+          (WhenFn ?P)
+          (supports ?S ?H))))))
+
+(=>
+  (and
+    (instance ?S Scaffold)
+    (instance ?C Constructing)
+    (instrument ?C ?S)
+    (result ?C ?B))
+  (not
+    (part ?S ?B)))
+
+(=>
+  (and
+    (instance ?S Scaffold)
+    (instance ?C Constructing)
+    (instrument ?C ?S)
+    (result ?C ?B))
+  (modalAttribute
+    (exists (?T)
+      (and
+        (earlier
+          (WhenFn ?C) ?T)
+        (holdsDuring ?T
+          (not
+            (connected ?S ?B))))) Likely))
+
+(subclass ScaffoldStandard StructuralMember)
+(documentation ScaffoldStandard EnglishWrittenLanguage "The upright
+&%StructuralMember of a &%Scaffold. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ScaffoldStandard "scaffold standard")
+(termFormat EnglishWrittenLanguage ScaffoldStandard "standard")
+
+(=>
+  (instance ?U ScaffoldStandard)
+  (hasPurpose ?U
+    (exists (?S)
+      (and
+        (instance ?S Scaffold)
+        (part ?U ?S)))))
+
+(subclass ScaffoldLedger StructuralMember)
+(disjoint ScaffoldLedger ScaffoldStandard)
+(documentation ScaffoldLedger EnglishWrittenLanguage "A horizontal brace
+(&%StructuralMember) of a &%Scaffold that joins two &%ScaffoldStandards.
+The span between the two standards is a bay of the scaffold. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage ScaffoldLedger "scaffold ledger")
+(termFormat EnglishWrittenLanguage ScaffoldLedger "ledger")
+
+(=>
+  (and
+    (instance ?L ScaffoldLedger)
+    (instance ?S Scaffold)
+    (part ?L ?S))
+  (exists (?A ?B)
+    (and
+      (instance ?A ScaffoldStandard)
+      (instance ?B ScaffoldStandard)
+      (not
+        (equal ?A ?B))
+      (part ?A ?S)
+      (part ?B ?S)
+      (connected ?L ?A)
+      (connected ?L ?B))))
+
+(instance maximumScaffoldBayLength BinaryPredicate)
+(domain maximumScaffoldBayLength 1 Policy)
+(domain maximumScaffoldBayLength 2 LengthMeasure)
+(documentation maximumScaffoldBayLength EnglishWrittenLanguage
+"(&%maximumScaffoldBayLength ?POLICY ?LENGTH) means that the &%Policy
+?POLICY, such as a scaffolding standard or a &%BuildingCode, allows no bay
+of a &%Scaffold longer than ?LENGTH: two &%ScaffoldStandards joined by one
+&%ScaffoldLedger may be at most ?LENGTH apart.  A scaffold with a longer bay
+does not conform (&%conforms) to the policy. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage maximumScaffoldBayLength "maximum scaffold bay length")
+
+(=>
+  (and
+    (maximumScaffoldBayLength ?P ?MAX)
+    (instance ?MAX LengthMeasure)
+    (equal ?MAX
+      (MeasureFn ?M ?U))
+    (instance ?S Scaffold)
+    (instance ?L ScaffoldLedger)
+    (part ?L ?S)
+    (instance ?A ScaffoldStandard)
+    (instance ?B ScaffoldStandard)
+    (part ?A ?S)
+    (part ?B ?S)
+    (connected ?L ?A)
+    (connected ?L ?B)
+    (distance ?A ?B ?D)
+    (instance ?D LengthMeasure)
+    (equal ?D
+      (MeasureFn ?N ?U))
+    (greaterThan ?N ?M))
+  (not
+    (conforms ?S ?P)))
