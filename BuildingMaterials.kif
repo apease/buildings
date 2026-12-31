@@ -11,8 +11,9 @@
 ;; sources/wikipedia-linked-revisions.tsv of the buildings repository.
 ;; Articles used that the lists do not link to: Gypsum (revision
 ;; 1388565530), Plank (wood) (1343698071), Structural steel (1365653645),
-;; Roof shingle (1393899476), Roof tiles (1391274191) and Slate
-;; (1386012228).
+;; Roof shingle (1393899476), Roof tiles (1391274191), Slate (1386012228),
+;; Tile (1392541342), Quarry tile (1365954082), Grout (1391887022), Terrazzo
+;; (1391887200) and Pavers (flooring) (1383905523).
 ;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
 ;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
@@ -1266,7 +1267,7 @@ splits into smooth, flat sheets, used for &%Shingles.  A slate shingle has a &%s
         (part ?S ?SH)))))
 
 (subclass RoofTile RoofingMaterial)
-(subclass RoofTile CorpuscularObject)
+(subclass RoofTile Tile)
 (documentation RoofTile EnglishWrittenLanguage "An overlapping tile laid
 on a &%Roof to keep out &%Precipitation, traditionally made of &%Clay or
 &%Slate, and later also of &%Concrete.  Clay and slate tiles have a
@@ -1367,3 +1368,186 @@ off it. [from Wikipedia]")
   (instance ?T Thatch)
   (modalAttribute
     (material Straw ?T) Likely))
+
+;; ---------------------------------------------------------------------------
+;; Tiles, grout, terrazzo and pavers
+;; ---------------------------------------------------------------------------
+
+(subclass Tile BoardOrBlock)
+(subclass Tile BuildingMaterial)
+(documentation Tile EnglishWrittenLanguage "A thin, usually square or
+rectangular piece of hard material, such as fired &%Clay, &%Stone, metal or
+&%Glass, laid with others in rows to cover a &%Roof, a &%Floor or a &%Wall.
+&%RoofTiles and &%CeramicTiles are tiles. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Tile "tile")
+
+(=>
+  (instance ?T Tile)
+  (hasPurpose ?T
+    (exists (?S)
+      (and
+        (or
+          (instance ?S Roof)
+          (instance ?S Floor)
+          (instance ?S Wall))
+        (part ?T ?S)))))
+
+(subclass CeramicTile Tile)
+(documentation CeramicTile EnglishWrittenLanguage "A &%Tile made of &%Clay
+that has been formed into a thin piece and fired (&%Heating). [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage CeramicTile "ceramic tile")
+
+(=>
+  (instance ?T CeramicTile)
+  (and
+    (material Clay ?T)
+    (exists (?H)
+      (and
+        (instance ?H Heating)
+        (patient ?H ?T)))))
+
+(subclass QuarryTile CeramicTile)
+(documentation QuarryTile EnglishWrittenLanguage "A &%CeramicTile made from
+natural clay or shale pressed and fired at a high temperature, much as a
+&%Brick is.  It is between 1/2 and 3/4 of an inch (&%Inch) thick.  It is
+used on &%Floors, as in commercial &%Kitchens. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage QuarryTile "quarry tile")
+
+(=>
+  (and
+    (instance ?T QuarryTile)
+    (thickness ?T ?L)
+    (instance ?L LengthMeasure)
+    (equal ?L
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 0.5 Inch)
+      (MeasureFn ?MIN ?U))
+    (equal
+      (MeasureFn 0.75 Inch)
+      (MeasureFn ?MAX ?U)))
+  (and
+    (greaterThanOrEqualTo ?N ?MIN)
+    (lessThanOrEqualTo ?N ?MAX)))
+
+(=>
+  (instance ?T QuarryTile)
+  (hasPurpose ?T
+    (exists (?F ?K)
+      (and
+        (instance ?F Floor)
+        (part ?T ?F)
+        (instance ?K Kitchen)
+        (part ?F ?K)))))
+
+(subclass Grout Mixture)
+(subclass Grout BuildingMaterial)
+(documentation Grout EnglishWrittenLanguage "A &%Mixture, usually of
+water, &%Cement and &%Sand, that flows like a liquid (&%Fluid) when it is
+applied and later hardens (&%Solid).  It fills the gaps between &%Tiles,
+and it also fills the voids in masonry around &%Rebar. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Grout "grout")
+(relatedInternalConcept Grout MasonryMortar)
+
+(=>
+  (instance ?G Grout)
+  (exists (?T1 ?T2)
+    (and
+      (earlier ?T1 ?T2)
+      (holdsDuring ?T1
+        (attribute ?G Fluid))
+      (holdsDuring ?T2
+        (attribute ?G Solid)))))
+
+(=>
+  (instance ?G Grout)
+  (and
+    (modalAttribute
+      (ingredient Cement ?G) Likely)
+    (modalAttribute
+      (ingredient Sand ?G) Likely)
+    (modalAttribute
+      (ingredient WaterSolution ?G) Likely)))
+
+(=>
+  (instance ?G Grout)
+  (hasPurpose ?G
+    (or
+      (exists (?T1 ?T2)
+        (and
+          (instance ?T1 Tile)
+          (instance ?T2 Tile)
+          (not
+            (equal ?T1 ?T2))
+          (between ?T1 ?G ?T2)))
+      (exists (?R)
+        (and
+          (instance ?R Rebar)
+          (meetsSpatially ?G ?R))))))
+
+(subclass Terrazzo Mixture)
+(subclass Terrazzo BuildingMaterial)
+(documentation Terrazzo EnglishWrittenLanguage "A &%Mixture of chips of
+stone, usually &%Marble, in a binder, usually &%Cement, that is poured in
+place (&%Fluid) and left to harden (&%Solid).  It is used for &%Floors and
+&%Walls. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Terrazzo "terrazzo")
+
+(=>
+  (instance ?T Terrazzo)
+  (exists (?T1 ?T2)
+    (and
+      (earlier ?T1 ?T2)
+      (holdsDuring ?T1
+        (attribute ?T Fluid))
+      (holdsDuring ?T2
+        (attribute ?T Solid)))))
+
+(=>
+  (instance ?T Terrazzo)
+  (and
+    (modalAttribute
+      (ingredient Marble ?T) Likely)
+    (modalAttribute
+      (ingredient Cement ?T) Likely)))
+
+(=>
+  (instance ?T Terrazzo)
+  (hasPurpose ?T
+    (exists (?S)
+      (and
+        (or
+          (instance ?S Floor)
+          (instance ?S Wall))
+        (part ?T ?S)))))
+
+(subclass Paver BoardOrBlock)
+(subclass Paver BuildingMaterial)
+(documentation Paver EnglishWrittenLanguage "A paving stone, &%Brick or
+piece of &%Concrete laid outdoors to make a &%Sidewalk, a &%Patio or a
+&%Driveway.  Pavers usually rest on (&%supports) a bed of &%Sand. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Paver "paver")
+(termFormat EnglishWrittenLanguage Paver "paving stone")
+
+(=>
+  (instance ?P Paver)
+  (hasPurpose ?P
+    (exists (?S)
+      (and
+        (or
+          (instance ?S Sidewalk)
+          (instance ?S Patio)
+          (instance ?S Driveway))
+        (part ?P ?S)))))
+
+(=>
+  (instance ?P Paver)
+  (modalAttribute
+    (exists (?S)
+      (and
+        (instance ?S Sand)
+        (supports ?S ?P)))
+    Likely))

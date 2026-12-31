@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 19:28:58.574220202 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 15:45:18.109203826 -0800
 @@ -15140,7 +15140,7 @@
  02815600 06 n 02 beads 0 string_of_beads 0 003 @ 04338359 n 0000 ~ 04109335 n 0000 ~ 04549407 n 0000 | several beads threaded together on a string &%ArtWork+
  02815749 06 n 01 beaker 0 001 @ 03147509 n 0000 | a cup (usually without a handle) &%Artifact+
@@ -36,6 +36,15 @@
  03331599 06 n 02 fiber_optic_cable 0 fibre_optic_cable 0 003 @ 02934168 n 0000 #p 03331820 n 0000 %p 03852031 n 0000 | a cable made of optical fibers that can transmit large amounts of information at the speed of light &%FiberOpticCable=
  03331820 06 n 03 fiber-optic_transmission_system 0 fibre-optic_transmission_system 0 FOTS 0 002 @ 03077958 n 0000 %p 03331599 n 0000 | a communication system using fiber optic cables &%CommunicationSystem+
  03332005 06 n 01 fiberscope 0 002 @ 03739693 n 0000 %p 03852031 n 0000 | a flexible medical instrument involving fiber optics that is used to examine internal organs &%Device+
+@@ -18394,7 +18394,7 @@
+ 03366464 06 n 01 floor 3 001 @ 03478907 n 0000 | the legislative hall where members debate and vote and conduct other business; "there was a motion from the floor" &%Room+
+ 03366630 06 n 02 floorboard 0 floor_board 0 001 @ 02856463 n 0000 | a board in the floor &%BoardOrBlock+
+ 03366721 06 n 01 floorboard 1 002 @ 03365592 n 0000 #p 02958343 n 0000 | the floor of an automobile &%Floor+
+-03366823 06 n 02 floor_cover 0 floor_covering 0 004 @ 03122748 n 0000 ~ 03727837 n 0000 ~ 03892425 n 0000 ~ 04118021 n 0000 | a covering for a floor &%Artifact+
++03366823 06 n 02 floor_cover 0 floor_covering 0 004 @ 03122748 n 0000 ~ 03727837 n 0000 ~ 03892425 n 0000 ~ 04118021 n 0000 | a covering for a floor &%FloorCovering=
+ 03366974 06 n 01 floor_joist 0 001 @ 03601840 n 0000 | joist that supports a floor &%EngineeringComponent+
+ 03367059 06 n 01 floor_lamp 0 001 @ 03636649 n 0000 | a lamp that stands on the floor &%Device+
+ 03367147 06 n 01 floor_plan 0 002 @ 03954199 n 0000 ~ 03463561 n 0000 | scale drawing of a horizontal section through a building at a given level; contrasts with elevation &%Blueprint+
 @@ -18526,7 +18526,7 @@
  03386544 06 n 01 Foucault_pendulum 0 001 @ 03909160 n 0000 | pendulum with a long wire; can swing in any direction; the change in the swing plane demonstrates the earth's rotation &%Pendulum+
  03386726 06 n 01 foulard 0 001 @ 03309808 n 0000 | a light plain-weave or twill-weave silk or silklike fabric (usually with a printed design) &%Fabric+
@@ -90,6 +99,15 @@
  03646296 06 n 01 lathe 0 006 @ 04184435 n 0000 ~ 02829510 n 0000 %p 02969010 n 0000 %p 03027250 n 0000 %p 03490449 n 0000 %p 03490649 n 0000 | machine tool for shaping metal or wood; the workpiece turns about a horizontal axis against a fixed tool &%Lathe=
  03646546 06 n 02 lathi 0 lathee 0 001 @ 03053474 n 0000 | club consisting of a heavy stick (often bamboo) bound with iron; used by police in India &%Weapon+
  03646695 06 n 01 Latin_cross 0 001 @ 03135152 n 0000 | a cross with the lowest arm being longer than the others &%Artifact+
+@@ -21588,7 +21588,7 @@
+ 03900509 06 n 01 paved_surface 0 008 @ 03536348 n 0000 ~ 02731123 n 0000 ~ 03900750 n 0000 ~ 04097527 n 0000 ~ 04120842 n 0000 ~ 04229195 n 0000 ~ 04394630 n 0000 ~ 04396466 n 0000 | a level horizontal surface covered with paving material &%Region+
+ 03900750 06 n 02 pavement 0 paving 0 008 @ 03900509 n 0000 #s 04096066 n 0000 #s 04334599 n 0000 #s 04215402 n 0000 + 01267098 v 0201 + 01267098 v 0101 ~ 03149531 n 0000 %s 03901074 n 0000 | the paved surface of a thoroughfare &%Region+
+ 03900979 06 n 02 pavilion 0 marquee 1 001 @ 04411264 n 0000 | large and often sumptuous tent &%Tent+
+-03901074 06 n 01 paving_stone 0 005 @ 04326084 n 0000 #s 03900750 n 0000 ~ 03059528 n 0000 ~ 03149686 n 0000 ~ 03355339 n 0000 | a stone used for paving &%CorpuscularObject+
++03901074 06 n 01 paving_stone 0 005 @ 04326084 n 0000 #s 03900750 n 0000 ~ 03059528 n 0000 ~ 03149686 n 0000 ~ 03355339 n 0000 | a stone used for paving &%Paver=
+ 03901229 06 n 03 pavior 0 paviour 0 paving_machine 0 001 @ 03699975 n 0000 | a machine for laying pavement &%Machine+
+ 03901338 06 n 02 pavis 0 pavise 0 002 @ 04192698 n 0000 ;c 15259284 n 0000 | (Middle Ages) a large heavy oblong shield protecting the whole body; originally carried but sometimes set up in permanent position &%Shield+
+ 03901548 06 n 04 pawl 0 detent 0 click 0 dog 0 002 @ 02982790 n 0000 #p 04055180 n 0000 | a hinged catch that fits into a notch of a ratchet to move a wheel forward or prevent it from moving backward &%EngineeringComponent+
 @@ -21925,7 +21925,7 @@
  03957315 06 n 01 planter 0 002 @ 03991062 n 0000 + 01567275 v 0101 | a decorative pot for house plants &%Container+
  03957420 06 n 03 plaster 0 adhesive_plaster 0 sticking_plaster 0 002 @ 02680337 n 0000 ~ 03121556 n 0000 | adhesive tape used in dressing wounds &%Mixture+
@@ -135,6 +153,15 @@
  04105791 06 n 01 roof_peak 0 002 @ 08677801 n 0000 #p 04105068 n 0000 | the highest point of a roof &%Region+
  04105893 06 n 01 room 0 086 @ 02735688 n 0000 #p 02913152 n 0000 + 04107598 n 0101 + 02656763 v 0102 ~ 02710324 n 0000 ~ 02715513 n 0000 ~ 02770293 n 0000 ~ 02783324 n 0000 ~ 02796995 n 0000 ~ 02807731 n 0000 ~ 02821627 n 0000 ~ 02824319 n 0000 ~ 02839592 n 0000 ~ 02857644 n 0000 ~ 02963987 n 0000 %p 02990373 n 0000 ~ 02991302 n 0000 ~ 02991555 n 0000 ~ 03004146 n 0000 ~ 03011892 n 0000 ~ 03038685 n 0000 ~ 03040376 n 0000 ~ 03045800 n 0000 ~ 03049457 n 0000 ~ 03054491 n 0000 ~ 03079741 n 0000 ~ 03089879 n 0000 ~ 03098688 n 0000 ~ 03120778 n 0000 ~ 03144365 n 0000 ~ 03154616 n 0000 ~ 03162460 n 0000 ~ 03175081 n 0000 ~ 03199775 n 0000 ~ 03200701 n 0000 ~ 03222176 n 0000 ~ 03238131 n 0000 ~ 03258049 n 0000 ~ 03288500 n 0000 %p 03365592 n 0000 ~ 03366301 n 0000 ~ 03405111 n 0000 ~ 03411927 n 0000 ~ 03412058 n 0000 ~ 03458128 n 0000 ~ 03464952 n 0000 ~ 03478907 n 0000 ~ 03541091 n 0000 ~ 03619890 n 0000 ~ 03660909 n 0000 ~ 03679712 n 0000 ~ 03683708 n 0000 ~ 03691817 n 0000 ~ 03718581 n 0000 ~ 03982331 n 0000 ~ 03999621 n 0000 ~ 04055595 n 0000 ~ 04058096 n 0000 ~ 04061793 n 0000 ~ 04065464 n 0000 %p 04107743 n 0000 ~ 04112579 n 0000 ~ 04155889 n 0000 ~ 04157099 n 0000 ~ 04180229 n 0000 ~ 04196803 n 0000 ~ 04209509 n 0000 ~ 04213105 n 0000 ~ 04213530 n 0000 ~ 04247440 n 0000 ~ 04290945 n 0000 ~ 04291069 n 0000 ~ 04308583 n 0000 ~ 04329477 n 0000 ~ 04345028 n 0000 ~ 04356925 n 0000 ~ 04363991 n 0000 ~ 04406239 n 0000 ~ 04415815 n 0000 ~ 04446276 n 0000 ~ 04458201 n 0000 ~ 04532504 n 0000 ~ 04545984 n 0000 %p 04546855 n 0000 ~ 04552551 n 0000 ~ 04602762 n 0000 | an area within a building enclosed by walls and floor and ceiling; "the rooms were very small but they had a nice view" &%Room=
  04107598 06 n 01 roomette 0 003 @ 03079741 n 0000 #p 04236001 n 0000 + 04105893 n 0101 | a small private compartment for one on a sleeping car &%Compartment+
+@@ -22860,7 +22860,7 @@
+ 04117639 06 n 01 rudder_blade 0 002 @ 02848523 n 0000 #p 04117216 n 0000 | the vertical blade on a rudder &%Device+
+ 04117747 06 n 02 rudderpost 0 rudderstock 0 002 @ 03988170 n 0000 #p 04117216 n 0000 | a vertical post at the forward edge of a rudder that enables the rudder to pivot &%EngineeringComponent+
+ 04117917 06 n 01 rue 0 002 @ 04334599 n 0000 ;r 08929922 n 0000 | (French) a street or road in France &%Roadway+
+-04118021 06 n 03 rug 0 carpet 0 carpeting 0 021 @ 03366823 n 0000 @ 03405265 n 0000 + 01234920 v 0301 + 02749520 v 0201 + 01235073 v 0201 + 01234920 v 0201 ~ 02904233 n 0000 ~ 02908773 n 0000 ~ 03248835 n 0000 %p 03265479 n 0000 ~ 03374102 n 0000 ~ 03507458 n 0000 ~ 03629100 n 0000 ~ 03835729 n 0000 ~ 03998194 n 0000 ~ 04066270 n 0000 ~ 04120266 n 0000 ~ 04144539 n 0000 ~ 04183217 n 0000 ~ 04297847 n 0000 ~ 04585128 n 0000 | floor covering consisting of a piece of thick heavy fabric (usually with nap or pile) &%Clothing+
++04118021 06 n 03 rug 0 carpet 0 carpeting 0 021 @ 03366823 n 0000 @ 03405265 n 0000 + 01234920 v 0301 + 02749520 v 0201 + 01235073 v 0201 + 01234920 v 0201 ~ 02904233 n 0000 ~ 02908773 n 0000 ~ 03248835 n 0000 %p 03265479 n 0000 ~ 03374102 n 0000 ~ 03507458 n 0000 ~ 03629100 n 0000 ~ 03835729 n 0000 ~ 03998194 n 0000 ~ 04066270 n 0000 ~ 04120266 n 0000 ~ 04144539 n 0000 ~ 04183217 n 0000 ~ 04297847 n 0000 ~ 04585128 n 0000 | floor covering consisting of a piece of thick heavy fabric (usually with nap or pile) &%FloorCovering+
+ 04118538 06 n 01 rugby_ball 0 001 @ 02778669 n 0000 | inflated oval ball used in playing rugby &%RugbyBall=
+ 04118635 06 n 01 ruin 0 003 @ 02913152 n 0000 + 00578993 v 0101 + 01566490 v 0101 | a ruined building; "they explored several Roman ruins" &%Building+
+ 04118776 06 n 02 rule 0 ruler 0 007 @ 03735637 n 0000 + 01690020 v 0201 + 01690020 v 0101 ~ 02967081 n 0000 ~ 03380647 n 0000 ~ 03753514 n 0000 ~ 04611916 n 0000 | measuring stick consisting of a strip of wood or metal or plastic with a straight edge that is used for drawing straight lines and measuring lengths &%Ruler+
 @@ -23026,7 +23026,7 @@
  04142731 06 n 02 scanner 0 electronic_scanner 0 002 @ 03181293 n 0000 + 01318659 v 0101 | a radio receiver that moves automatically across some selected range of frequencies looking for some signal or condition; "they used scanners to monitor police radio channels" &%ReceiverDevice+
  04142999 06 n 01 scanner 1 002 @ 03207305 n 0000 + 01318659 v 0101 | a radar dish that rotates or oscillates in order to scan a broad area &%Device+
@@ -171,6 +198,15 @@
  04341686 06 n 02 structure 0 construction 0 068 @ 00021939 n 0000 ~ 02687821 n 0000 ~ 02699494 n 0000 ~ 02733213 n 0000 ~ 02733524 n 0000 ~ 02735688 n 0000 ~ 02777734 n 0000 ~ 02777927 n 0000 ~ 02797535 n 0000 ~ 02857365 n 0000 ~ 02861886 n 0000 ~ 02898711 n 0000 ~ 02913152 n 0000 ~ 02914991 n 0000 ~ 02983357 n 0000 ~ 03065424 n 0000 ~ 03071160 n 0000 ~ 03074380 n 0000 ~ 03109693 n 0000 ~ 03135532 n 0000 ~ 03167337 n 0000 ~ 03171356 n 0000 ~ 03222318 n 0000 ~ 03290195 n 0000 ~ 03295140 n 0000 ~ 03297735 n 0000 ~ 03319296 n 0000 ~ 03365991 n 0000 %p 03387016 n 0000 ~ 03388043 n 0000 ~ 03466027 n 0000 ~ 03545756 n 0000 ~ 03546340 n 0000 ~ 03548626 n 0000 ~ 03603442 n 0000 ~ 03635932 n 0000 ~ 03638321 n 0000 ~ 03688943 n 0000 ~ 03725717 n 0000 ~ 03743902 n 0000 ~ 03792048 n 0000 ~ 03839993 n 0000 ~ 03894379 n 0000 %p 03960490 n 0000 ~ 03962525 n 0000 ~ 03984381 n 0000 ~ 03988926 n 0000 ~ 03999064 n 0000 ~ 04008947 n 0000 ~ 04019335 n 0000 ~ 04128413 n 0000 ~ 04176747 n 0000 ~ 04191595 n 0000 ~ 04200390 n 0000 ~ 04217882 n 0000 ~ 04295881 n 0000 %p 04341414 n 0000 ~ 04358874 n 0000 ~ 04361095 n 0000 ~ 04460130 n 0000 ~ 04471148 n 0000 ~ 04480141 n 0000 ~ 04523993 n 0000 ~ 04565039 n 0000 ~ 04573045 n 0000 ~ 04591359 n 0000 ~ 09218315 n 0000 ~ 13897996 n 0000 | a thing constructed; a complex entity constructed of many parts; "the structure consisted of a series of arches"; "she wore her hair in an amazing construction of whirls and ribbons" &%Artifact+
  04343148 06 n 01 strut 0 001 @ 02886599 n 0000 | brace consisting of a bar or rod used to resist longitudinal compression &%EngineeringComponent+
  04343272 06 n 01 stub_nail 0 001 @ 03804744 n 0000 | a short thick nail &%Nail+
+@@ -24784,7 +24784,7 @@
+ 04434670 06 n 03 tie_tack 0 tiepin 0 scarfpin 0 001 @ 03940713 n 0000 | a pin used to hold the tie in place &%Device+
+ 04434780 06 n 01 tightrope 0 002 @ 04108268 n 0000 ~ 03520399 n 0000 | tightly stretched rope or wire on which acrobats perform high above the ground &%Device+
+ 04434932 06 n 02 tights 0 leotards 1 004 @ 03540267 n 0000 ;u 06295235 n 0000 ~ 03710637 n 0000 ~ 03885904 n 0000 | skintight knit hose covering the body from the waist to the feet worn by acrobats and dancers and as stockings by women and girls &%Clothing+
+-04435180 06 n 01 tile 0 004 @ 04233405 n 0000 #p 04435653 n 0000 + 01338663 v 0101 ~ 04414909 n 0000 | a flat thin rectangular slab (as of fired clay or rubber or linoleum) used to cover surfaces &%Artifact+
++04435180 06 n 01 tile 0 004 @ 04233405 n 0000 #p 04435653 n 0000 + 01338663 v 0101 ~ 04414909 n 0000 | a flat thin rectangular slab (as of fired clay or rubber or linoleum) used to cover surfaces &%Tile=
+ 04435378 06 n 01 tile 1 001 @ 03716327 n 0000 | game equipment consisting of a flat thin piece marked with characters and used in board games like Mah-Jong, Scrabble, etc. &%GamePiece+
+ 04435552 06 n 01 tile_cutter 0 001 @ 03154073 n 0000 | a cutter (tool for cutting) for floor tiles &%CuttingDevice+
+ 04435653 06 n 01 tile_roof 0 002 @ 04105068 n 0000 %p 04435180 n 0000 | a roof made of fired clay tiles &%Roof+
 @@ -25029,7 +25029,7 @@
  04476259 06 n 01 tray 0 009 @ 04060904 n 0000 ~ 02698244 n 0000 ~ 02936176 n 0000 ~ 03012159 n 0000 ~ 03558739 n 0000 ~ 03572205 n 0000 ~ 04131929 n 0000 ~ 04399046 n 0000 ~ 04501837 n 0000 | an open receptacle for holding or displaying or serving articles or food &%Tray=
  04476526 06 n 01 tray_cloth 0 001 @ 04380617 n 0000 | table linen consisting of a small cloth for a tray &%Fabric+
@@ -252,6 +288,33 @@
  14804958 27 n 02 hydraulic_cement 0 Portland_cement 0 001 @ 14804175 n 0000 | a cement that hardens under water; made by heating limestone and clay in a kiln and pulverizing the result &%Cement+
  14805145 27 n 02 cementite 0 iron_carbide 0 002 @ 14818238 n 0000 #s 14977845 n 0000 | a chemical compound that is a constituent of steel and cast iron; very hard and brittle &%Mixture+
  14805322 27 n 01 ceresin 0 001 @ 15094294 n 0000 | a white wax extracted from ozokerite &%Wax+
+@@ -79797,7 +79797,7 @@
+ 14870924 27 n 01 flavin 0 002 @ 14926294 n 0000 #s 15091473 n 0000 | a ketone that forms the nucleus of certain natural yellow pigments like riboflavin &%CompoundSubstance+
+ 14871078 27 n 01 flint 0 005 @ 15041277 n 0000 + 02729457 a 0101 ~ 03469346 n 0000 ~ 14870821 n 0000 ~ 14871268 n 0000 | a hard kind of stone; a form of silica more opaque than chalcedony &%Mineral+
+ 14871268 27 n 01 flintstone 0 001 @ 14871078 n 0000 | pebbles of flint used in masonry construction &%Mineral+
+-14871370 27 n 01 flooring 0 001 @ 14786479 n 0000 | building material used in laying floors &%SelfConnectedObject+
++14871370 27 n 01 flooring 0 001 @ 14786479 n 0000 | building material used in laying floors &%FloorCovering+
+ 14871464 27 n 01 floor_wax 0 001 @ 15094294 n 0000 | a preparation containing wax and used to polish and preserve the finish of floors &%Wax+
+ 14871601 27 n 01 fluoride 0 007 @ 14904359 n 0000 + 00186161 v 0101 + 00186161 v 0102 ~ 14784111 n 0000 ~ 14912935 n 0000 ~ 15018572 n 0000 ~ 15064327 n 0000 | a salt of hydrofluoric acid &%CompoundSubstance+
+ 14871791 27 n 01 fluoroboric_acid 0 001 @ 14607521 n 0000 | an acid of fluorine and boron &%ChemicalAcid+
+@@ -79915,7 +79915,7 @@
+ 14891581 27 n 01 greisen 0 001 @ 14696793 n 0000 | a granitic rock composed of quartz and mica &%Mineral+
+ 14891678 27 n 01 groundmass 0 003 @ 14931879 n 0000 #s 14996395 n 0000 ;c 06115701 n 0000 | (geology) the matrix of fine-grained crystalline material in which larger crystals are embedded &%CorpuscularObject+
+ 14891868 27 n 01 grid_metal 0 001 @ 14905197 n 0000 | a kind of hard lead that is used for grids in storage batteries &%ElementalSubstance+
+-14891988 27 n 01 grout 0 002 @ 14992287 n 0000 + 01366809 v 0101 | a thin mortar that can be poured and used to fill cracks in masonry or brickwork &%Mixture+
++14891988 27 n 01 grout 0 002 @ 14992287 n 0000 + 01366809 v 0101 | a thin mortar that can be poured and used to fill cracks in masonry or brickwork &%Grout=
+ 14892138 27 n 02 guanine 0 G 1 003 @ 14706749 n 0000 #s 14830364 n 0000 #s 14832193 n 0000 | a purine base found in DNA and RNA; pairs with cytosine &%CompoundSubstance+
+ 14892289 27 n 01 guano 0 002 @ 14853947 n 0000 @ 14859838 n 0000 | the excrement of sea birds; used as fertilizer &%Fertilizer+
+ 14892405 27 n 01 guinea_gold 1 001 @ 14638799 n 0000 | 22-karat gold from which guinea coins were made &%Mixture+
+@@ -80202,7 +80202,7 @@
+ 14937801 27 n 01 limonite 0 001 @ 14923458 n 0000 | a widely occurring iron oxide ore; a mixture of goethite and hematite and lepidocrocite &%IronOre+
+ 14937943 27 n 02 linoleic_acid 0 linolic_acid 0 004 @ 14741730 n 0000 #s 15086352 n 0000 #s 07674267 n 0000 #s 07675262 n 0000 | a liquid polyunsaturated fatty acid abundant in plant fats and oils; a fatty acid essential for nutrition; used to make soap &%ChemicalAcid+
+ 14938199 27 n 01 linolenic_acid 0 003 @ 14742271 n 0000 #s 15086352 n 0000 #s 07675262 n 0000 | a liquid polyunsaturated fatty acid that occurs in some plant oils; an essential fatty acid &%ChemicalAcid+
+-14938389 27 n 02 linoleum 0 lino 0 001 @ 14825062 n 0000 | a floor covering &%Artifact+
++14938389 27 n 02 linoleum 0 lino 0 001 @ 14825062 n 0000 | a floor covering &%Linoleum=
+ 14938467 27 n 01 lint 2 002 @ 14866889 n 0000 %s 15002959 n 0000 | fine ravellings of cotton or linen fibers &%Cotton+
+ 14938578 27 n 01 linuron 0 001 @ 14906850 n 0000 | a herbicide that kills weeds without harming vegetables &%BiologicallyActiveSubstance+
+ 14938687 27 n 01 lipase 0 002 @ 14732946 n 0000 #s 05406128 n 0000 | an enzyme secreted in the digestive tract that catalyzes the breakdown of fats into individual fatty acids that can be absorbed into the bloodstream &%Enzyme+
 @@ -80308,7 +80308,7 @@
  14955559 27 n 01 tartrate 0 003 @ 15010703 n 0000 ~ 14955391 n 0000 ~ 14955682 n 0000 | a salt or ester of tartaric acid &%ChemicalSalt+
  14955682 27 n 01 bitartrate 0 001 @ 14955559 n 0000 | an acid tartrate; a hydrogen tartrate &%CompoundSubstance+

@@ -11,8 +11,9 @@
 ;; (1393057680), Beam (structure) (1359179589), Building code
 ;; (1384485444), Lath and plaster (1391426935), Column (1388665400), Lintel
 ;; (1389084129), Sill plate (1373704821), Foundation (engineering)
-;; (1368412007), Purlin (1286431168), I-beam (1391865056) and Metal roof
-;; (1391802792).  Documentation marked [from Wikipedia] uses or adapts
+;; (1368412007), Purlin (1286431168), I-beam (1391865056), Metal roof
+;; (1391802792), Flooring (1393883206), Carpet (1389791332) and Linoleum
+;; (1387285035).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
@@ -495,6 +496,101 @@ gives it its support, under the floor covering.  A subfloor rests on the
           (instance ?P OrientedStrandBoard))
         (part ?P ?S)))
     Likely))
+
+;; ---------------------------------------------------------------------------
+;; Floor coverings
+;; ---------------------------------------------------------------------------
+
+(subclass FloorCovering Artifact)
+(documentation FloorCovering EnglishWrittenLanguage "A finish laid over
+the structure of a &%Floor, on top of the &%Subfloor, to give people a
+surface to walk on (&%Ambulating).  &%Carpet, &%Linoleum, &%Rugs and floor
+&%Tiles are floor coverings. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage FloorCovering "floor covering")
+(termFormat EnglishWrittenLanguage FloorCovering "flooring")
+(subclass Rug FloorCovering)
+
+(=>
+  (instance ?C FloorCovering)
+  (hasPurpose ?C
+    (exists (?F ?A ?H)
+      (and
+        (instance ?F Floor)
+        (part ?C ?F)
+        (instance ?A Ambulating)
+        (instance ?H Human)
+        (agent ?A ?H)
+        (located ?H ?C)))))
+
+(=>
+  (and
+    (instance ?C FloorCovering)
+    (part ?C ?F)
+    (instance ?F Floor)
+    (part ?S ?F)
+    (instance ?S Subfloor))
+  (orientation ?C ?S Above))
+
+(subclass Carpet FloorCovering)
+(subclass Carpet Fabric)
+(documentation Carpet EnglishWrittenLanguage "A &%FloorCovering of &%Fabric,
+often fixed in place over the whole floor of a &%Room, where a &%Rug is
+usually smaller and laid loose.  Carpet may have a pile of &%Wool, or be
+made of synthetic fibers (&%Plastic). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Carpet "carpet")
+(termFormat EnglishWrittenLanguage Carpet "carpeting")
+(termFormat EnglishWrittenLanguage Carpet "wall-to-wall carpet")
+
+(=>
+  (instance ?C Carpet)
+  (and
+    (modalAttribute
+      (exists (?W)
+        (and
+          (instance ?W Wool)
+          (part ?W ?C)))
+      Possibility)
+    (modalAttribute
+      (material Plastic ?C) Possibility)))
+
+(=>
+  (instance ?C Carpet)
+  (modalAttribute
+    (exists (?F ?R)
+      (and
+        (instance ?F Floor)
+        (instance ?R Room)
+        (part ?F ?R)
+        (connected ?C ?F)))
+    Likely))
+
+(subclass Linoleum FloorCovering)
+(subclass Linoleum BuildingMaterial)
+(documentation Linoleum EnglishWrittenLanguage "A &%FloorCovering made of
+hardened linseed oil, pine resin, cork dust and wood flour on a backing of
+&%Fabric.  It is durable: its &%serviceLife is at least 20 years
+(&%YearDuration). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Linoleum "linoleum")
+(termFormat EnglishWrittenLanguage Linoleum "lino")
+
+(=>
+  (instance ?L Linoleum)
+  (exists (?B)
+    (and
+      (instance ?B Fabric)
+      (part ?B ?L))))
+
+(=>
+  (and
+    (instance ?L Linoleum)
+    (serviceLife ?L ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 20 YearDuration)
+      (MeasureFn ?MIN ?U)))
+  (greaterThanOrEqualTo ?N ?MIN))
 
 ;; ---------------------------------------------------------------------------
 ;; Stairs

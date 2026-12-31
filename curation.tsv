@@ -30,12 +30,12 @@ butyl/rubber based liquid roofing.	alias	LiquidRoofing
 cabinet	reuse	ChestOrCabinet			not CabinetFn
 cable	reuse	Cable			electrical cable; wire rope is StructuralCable
 carpentry	skip-process	Carpentry			existing process
-carpet	new	Carpet	FloorCovering	BuildingComponents.kif	relate Rug; not Clothing
+carpet	new	Carpet	FloorCovering	BuildingComponents.kif	batch 7; also a Fabric; possibly a Wool part or Plastic; likely fixed to a room floor
 case-building products	skip-abstract				grouping heading
 casement	new	CasementWindow	Window	BuildingComponents.kif
 casing	new	DoorCasing	Molding	BuildingComponents.kif	not CartridgeCase
 cement render	new	CementRender	Mixture	BuildingMaterials.kif	relate Stucco, Plaster
-ceramic tile	new	CeramicTile	Tile	BuildingMaterials.kif	material Ceramic
+ceramic tile	new	CeramicTile	Tile	BuildingMaterials.kif	batch 7; material Clay, heated
 chair rail	new	ChairRail	Molding	BuildingComponents.kif
 cinder block	alias	ConcreteBlock
 circuit breaker	reuse	CircuitBreaker
@@ -100,7 +100,7 @@ glass brick	new	GlassBrick	BoardOrBlock	BuildingMaterials.kif	not Brick, which i
 glassware	reuse	Tableware			out of scope
 glued laminated timber	new	GluedLaminatedTimber	EngineeredWood	BuildingMaterials.kif	termFormat glulam
 grating	new	Grating	EngineeringComponent	BuildingComponents.kif	metal floor grating, not optical
-grout	new	Grout	Mixture	BuildingMaterials.kif
+grout	new	Grout	Mixture	BuildingMaterials.kif	batch 7; fills between tiles or around rebar
 gypsum board	new	GypsumBoard	BoardOrBlock	BuildingMaterials.kif	batch 4; GypsumPlaster core between two Paper sheets
 gyspum roof boards	compositional	GypsumBoard			source typo
 hardwood	reuse	Hardwood
@@ -138,7 +138,7 @@ ornamental woodwork	compositional	ArchitecturalMillwork
 paint	reuse	Paint
 panelling	new	Panelling	WallCovering	BuildingComponents.kif
 parallel strand lumber	new	ParallelStrandLumber	EngineeredWood	BuildingMaterials.kif
-pavers	new	Paver	BoardOrBlock	BuildingMaterials.kif
+pavers	new	Paver	BoardOrBlock	BuildingMaterials.kif	batch 7; purpose: part of a Sidewalk, Patio or Driveway
 plank	new	Plank	Lumber	BuildingMaterials.kif	batch 5; thickness over 1.5 in and width over 2.5 in, any unit
 plaster	new	Plaster	Mixture	BuildingMaterials.kif	batch 4
 plastic	reuse	Plastic
@@ -153,7 +153,7 @@ prefabricated building	new	PrefabricatedBuilding	Building	BuildingComponents.kif
 ptfe	new	Polytetrafluoroethylene	Plastic	BuildingMaterials.kif	low priority
 purlin	new	Purlin	StructuralMember	BuildingComponents.kif	batch 5
 pvc	new	PolyvinylChloride	Plastic	BuildingMaterials.kif	not the disease sense
-quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif
+quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif	batch 7; 1/2 to 3/4 in thick, any unit
 rafter	new	Rafter	StructuralMember	BuildingComponents.kif	batch 3
 railing	new	Railing	StationaryArtifact	BuildingComponents.kif	termFormat handrail
 rammed earth	new	RammedEarth	Mixture	BuildingMaterials.kif
@@ -203,7 +203,7 @@ tar paper	new	TarPaper	Underlayment	BuildingMaterials.kif	batch 6; also a Paper 
 t-beam	new	TBeam	Beam	BuildingComponents.kif	low priority
 telecommunication	skip-outofscope
 terra cotta	new	TerraCotta	Ceramic	BuildingMaterials.kif
-terrazzo	new	Terrazzo	CompositeMaterial	BuildingMaterials.kif	marble chips in cement
+terrazzo	new	Terrazzo	Mixture	BuildingMaterials.kif	batch 7; parent Mixture (no CompositeMaterial yet); likely Marble and Cement
 thatching	new	Thatch	RoofingMaterial	BuildingMaterials.kif	batch 6; likely material Straw
 thermal protection	alias	BuildingInsulation
 thermoplastic	new	Thermoplastic	Plastic	BuildingMaterials.kif
@@ -234,7 +234,7 @@ building material	new	BuildingMaterial	Object	BuildingMaterials.kif	root; parent
 composite material	new	CompositeMaterial	Mixture	BuildingMaterials.kif
 structural member	new	StructuralMember	Artifact	BuildingComponents.kif	batch 3; parent of beams, joists, rafters, studs (under Artifact and CorpuscularObject, not the Device class EngineeringComponent)
 beam	new	Beam	StructuralMember	BuildingComponents.kif	batch 3; girder is a termFormat
-tile	new	Tile	BoardOrBlock	BuildingMaterials.kif
+tile	new	Tile	BoardOrBlock	BuildingMaterials.kif	batch 7; RoofTile now under Tile
 roof tile	new	RoofTile	RoofingMaterial	BuildingMaterials.kif	batch 6; parent RoofingMaterial (no Tile class yet); clay or slate tiles last over 100 years
 shingle	new	Shingle	RoofingMaterial	BuildingMaterials.kif	batch 6
 underlayment	new	Underlayment	RoofingMaterial	BuildingMaterials.kif	batch 6
@@ -243,7 +243,7 @@ liquid roofing	new	LiquidRoofing	RoofingMaterial	BuildingMaterials.kif
 metal roof	new	MetalRoof	Roof	BuildingComponents.kif	batch 6; service life at least 30 years
 sheet metal	new	SheetMetal	MetallicAlloy	BuildingMaterials.kif	check parent: also pure metals
 wall covering	new	WallCovering	Artifact	BuildingComponents.kif
-floor covering	new	FloorCovering	Artifact	BuildingComponents.kif
+floor covering	new	FloorCovering	Artifact	BuildingComponents.kif	batch 7; Rug now under FloorCovering; above the Subfloor
 concrete block	new	ConcreteBlock	BoardOrBlock	BuildingMaterials.kif	termFormat CMU, cinder block; batch 2
 reinforced concrete	new	ReinforcedConcrete	Concrete	BuildingMaterials.kif	contains Rebar; batch 2
 doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif
@@ -613,3 +613,4 @@ lath	new	Lath	Artifact	BuildingComponents.kif	batch 4; Wood or Steel strips unde
 header	new	Header	Beam	BuildingComponents.kif	batch 5; lintel
 foundation	new	BuildingFoundation	StationaryArtifact	BuildingComponents.kif	batch 5; not Foundation, which reads as the organization
 service life	new	serviceLife		BuildingMaterials.kif	batch 6; relation Object to TimeDuration; older than it -> likely Removing
+linoleum	new	Linoleum	FloorCovering	BuildingComponents.kif	batch 7; service life at least 20 years
