@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 18:21:08.703067061 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 20:20:04.483621114 -0800
 @@ -14943,7 +14943,7 @@
  02783708 06 n 01 balmoral 1 001 @ 04199027 n 0000 | a sturdy laced walking shoe &%Shoe+
  02783790 06 n 01 balsam 0 002 @ 03845550 n 0000 + 02658412 a 0101 | an ointment containing a fragrant resin &%Mixture+
@@ -403,6 +403,15 @@
  14700280 27 n 01 shingling 0 002 @ 14696793 n 0000 ;c 06115701 n 0000 | (geology) sediment in which flat pebbles are uniformly tilted in the same direction &%Mineral+
  14700438 27 n 02 pumice 0 pumice_stone 0 002 @ 14696793 n 0000 + 01250243 v 0101 | a light glass formed on the surface of some lavas; used as an abrasive &%Mineral+
  14700594 27 n 03 grit 0 gritrock 0 gritstone 0 003 @ 14995541 n 0000 + 02231502 a 0106 + 01394938 v 0101 | a hard coarse-grained siliceous sandstone &%Mineral+
+@@ -79204,7 +79204,7 @@
+ 14769160 27 n 01 ash 1 005 @ 15004501 n 0000 + 00387593 a 0103 + 00383437 v 0101 ~ 14769331 n 0000 ~ 14782689 n 0000 | the residue that remains when something is burned &%Substance+
+ 14769331 27 n 01 fly_ash 0 001 @ 14769160 n 0000 | fine solid particles of ash that are carried into the air when fuel is combusted &%Substance+
+ 14769465 27 n 01 asphalt 2 003 @ 14977504 n 0000 + 01267866 v 0101 + 02598494 a 0101 | mixed asphalt and crushed gravel or sand; used especially for paving but also for roofing &%Artifact+
+-14769644 27 n 02 mineral_wool 0 rock_wool 0 001 @ 14821590 n 0000 | a light fibrous material used as an insulator &%InsulatorSubstance+
++14769644 27 n 02 mineral_wool 0 rock_wool 0 001 @ 14821590 n 0000 | a light fibrous material used as an insulator &%MineralWool=
+ 14769760 27 n 01 austenite 0 004 @ 15051705 n 0000 #s 14769962 n 0000 + 02650303 a 0101 %s 14722240 n 0000 | a solid solution of ferric carbide or carbon in iron; cools to form pearlite or martensite &%Solution+
+ 14769962 27 n 01 austenitic_steel 0 002 @ 14802450 n 0000 %s 14769760 n 0000 | steel that has enough nickel and chromium or manganese to retain austenite at atmospheric temperatures &%CompoundSubstance+
+ 14770146 27 n 01 axle_grease 0 001 @ 14890945 n 0000 | a thick heavy grease used to lubricate axles &%Grease+
 @@ -79312,7 +79312,7 @@
  14786110 27 n 01 buffer_solution 0 004 @ 14589223 n 0000 %s 14785941 n 0000 ~ 14786257 n 0000 ~ 14786361 n 0000 | a solution containing a buffer &%Solution+
  14786257 27 n 01 starting_buffer 0 001 @ 14786110 n 0000 | buffer solution at the start of a reaction &%Solution+
@@ -421,6 +430,15 @@
  14804958 27 n 02 hydraulic_cement 0 Portland_cement 0 001 @ 14804175 n 0000 | a cement that hardens under water; made by heating limestone and clay in a kiln and pulverizing the result &%Cement+
  14805145 27 n 02 cementite 0 iron_carbide 0 002 @ 14818238 n 0000 #s 14977845 n 0000 | a chemical compound that is a constituent of steel and cast iron; very hard and brittle &%Mixture+
  14805322 27 n 01 ceresin 0 001 @ 15094294 n 0000 | a white wax extracted from ozokerite &%Wax+
+@@ -79511,7 +79511,7 @@
+ 14821043 27 n 01 conductor 0 006 @ 14580897 n 0000 + 02079933 v 0102 ! 14821590 n 0101 ~ 14635722 n 0000 ~ 14654954 n 0000 ~ 14821248 n 0000 | a substance that readily conducts e.g. electricity and heat &%ConductorSubstance+
+ 14821248 27 n 02 semiconductor 0 semiconducting_material 0 004 @ 14821043 n 0000 #s 04171831 n 0000 ~ 14638517 n 0000 ~ 14654541 n 0000 | a substance as germanium or silicon whose electrical conductivity is intermediate between that of a metal and an insulator; its conductivity increases with temperature and in the presence of impurities &%SemiconductorSubstance=
+ 14821590 27 n 03 insulator 0 dielectric 0 nonconductor 0 006 @ 14580897 n 0000 + 00495038 v 0101 ! 14821043 n 0101 ~ 02925250 n 0000 ~ 14769644 n 0000 ~ 14821852 n 0000 | a material such as glass or porcelain with negligible electrical or thermal conductivity &%InsulatorSubstance=
+-14821852 27 n 01 glass_wool 0 002 @ 14821590 n 0000 @ 03339643 n 0000 | glass fibers spun and massed into bundles resembling wool &%InsulatorSubstance+
++14821852 27 n 01 glass_wool 0 002 @ 14821590 n 0000 @ 03339643 n 0000 | glass fibers spun and massed into bundles resembling wool &%GlassWool=
+ 14821984 27 n 02 contaminant 0 contamination 0 004 @ 14580897 n 0000 + 00493259 v 0201 + 00492706 v 0203 + 00492706 v 0103 | a substance that contaminates &%Substance+
+ 14822141 27 n 01 coolant 0 004 @ 14939900 n 0000 @ 14778436 n 0000 + 00370412 v 0101 + 00369864 v 0101 | a fluid agent (gas or liquid) that produces cooling; especially one used to cool a system by transferring heat away from one part to another; "he added more coolant to the car's radiator"; "the atomic reactor used a gas coolant"; "lathe operators use an emulsion of oil and water as a coolant for the cutting tool" &%Substance+
+ 14822563 27 n 01 copper-base_alloy 0 006 @ 14586769 n 0000 ~ 14716997 n 0000 ~ 14717275 n 0000 ~ 14717925 n 0000 ~ 14722912 n 0000 ~ 14820747 n 0000 | any alloy whose principal component is copper &%Mixture+
 @@ -79797,7 +79797,7 @@
  14870924 27 n 01 flavin 0 002 @ 14926294 n 0000 #s 15091473 n 0000 | a ketone that forms the nucleus of certain natural yellow pigments like riboflavin &%CompoundSubstance+
  14871078 27 n 01 flint 0 005 @ 15041277 n 0000 + 02729457 a 0101 ~ 03469346 n 0000 ~ 14870821 n 0000 ~ 14871268 n 0000 | a hard kind of stone; a form of silica more opaque than chalcedony &%Mineral+

@@ -23,7 +23,7 @@ bookcase	new	Bookcase	Furniture	BuildingComponents.kif	relate Shelf
 brick	reuse	Brick			SUMO Brick is fired clay
 brickwork	new	Brickwork	MasonryStructure	BuildingComponents.kif
 building envelope	new	BuildingEnvelope	StationaryArtifact	BuildingComponents.kif	part of a Building
-building insulation	new	BuildingInsulation	InsulatorSubstance	BuildingMaterials.kif
+building insulation	new	BuildingInsulation	BuildingMaterial	BuildingMaterials.kif	batch 10; parent BuildingMaterial, not InsulatorSubstance (electrical); has a thermalResistance
 building restoration	skip-process
 building safety	skip-abstract				see BuildingCode
 butyl/rubber based liquid roofing.	alias	LiquidRoofing
@@ -77,14 +77,14 @@ epdm	alias	EPDMRubber
 epdm rubber	new	EPDMRubber	SyntheticRubber	BuildingMaterials.kif	low priority
 escalator	new	Escalator	TransportationDevice	BuildingComponents.kif	sibling of Elevator
 estuary	skip-noise
-expanded polystyrene	new	ExpandedPolystyrene	Polystyrene	BuildingMaterials.kif
+expanded polystyrene	new	ExpandedPolystyrene	Polystyrene	BuildingMaterials.kif	batch 10; also BuildingInsulation; not a VaporBarrier
 extruded polystyrene	new	ExtrudedPolystyrene	Polystyrene	BuildingMaterials.kif
 fabric	reuse	Fabric
 fabrication	skip-process
 faux finishing	skip-process	Painting
 felt paper	alias	TarPaper
 fiberboard	new	Fiberboard	EngineeredWood	BuildingMaterials.kif
-fiberglass	new	Fiberglass	CompositeMaterial	BuildingMaterials.kif	glass-reinforced plastic; relate MineralWool
+fiberglass	new	Fiberglass	CompositeMaterial	BuildingMaterials.kif	batch 10: the insulation is GlassWool; Fiberglass (glass-reinforced plastic) not yet defined
 fibreglass	alias	Fiberglass
 fire sheet	skip-unclear				meaning unclear in roofing article
 fire suppression	reuse	FireSprinklerSystem			also FireExtinguisher
@@ -107,7 +107,7 @@ hardwood	reuse	Hardwood
 hempcrete	new	Hempcrete	CompositeMaterial	BuildingMaterials.kif	relate HempFiber, Lime
 hollow-core slab	new	HollowCoreSlab	StructuralMember	BuildingComponents.kif	precast; low priority
 house painting	skip-process	Painting
-housewrap	new	Housewrap	Artifact	BuildingMaterials.kif	weather-resistive barrier
+housewrap	new	Housewrap	Artifact	BuildingMaterials.kif	batch 10; disjoint from BuildingInsulation and VaporBarrier
 hvac	new	HVACSystem	PhysicalSystem	BuildingComponents.kif	relate CentralHeatingSystem, AirConditioner
 i-beam	new	IBeam	Beam	BuildingComponents.kif	batch 5; likely StructuralSteel
 ice and water shield	alias	Underlayment
@@ -124,7 +124,7 @@ masterformat	skip-abstract				decision D4
 metal	reuse	Metal
 mezzanine	new	Mezzanine	BuildingLevel	BuildingComponents.kif
 millwork	new	ArchitecturalMillwork	WoodProduct	BuildingComponents.kif	SUMO Millwork is a NAICS attribute
-mineral wool	new	MineralWool	BuildingInsulation	BuildingMaterials.kif
+mineral wool	new	MineralWool	BuildingInsulation	BuildingMaterials.kif	batch 10; R 2.5 to 4 per inch
 molding	new	Molding	Artifact	BuildingComponents.kif	batch 9; covers the joint of two surfaces
 monk and nun	compositional	RoofTile
 mortar	new	MasonryMortar	Mixture	BuildingMaterials.kif	SUMO Mortar is a Weapon; disjoint; batch 2
@@ -175,7 +175,7 @@ sill	new	SillPlate	StructuralMember	BuildingComponents.kif	batch 5; likely on a 
 skylight	reuse	Skylight
 sliding glass door	new	SlidingGlassDoor	Door	BuildingComponents.kif	batch 8; glass panels, one slides
 solar shingle	new	SolarShingle	Shingle	BuildingMaterials.kif	low priority
-spray foam	new	SprayFoamInsulation	BuildingInsulation	BuildingMaterials.kif
+spray foam	new	SprayFoamInsulation	BuildingInsulation	BuildingMaterials.kif	batch 10; Fluid then Solid; R 3.4 to 6.7 per inch
 staff	new	StaffPlaster	Plaster	BuildingMaterials.kif	the artificial stone; low priority
 stairway	reuse	Stairway			also Steps
 standing-seam metal roof	compositional	MetalRoof
@@ -623,3 +623,7 @@ guardrail	new	Guardrail	Railing	BuildingComponents.kif	batch 9
 baluster	new	Baluster	StructuralMember	BuildingComponents.kif	batch 9; spindle
 balustrade	new	Balustrade	Railing	BuildingComponents.kif	batch 9
 handrail height limits	new	handrailHeightLimits		BuildingComponents.kif	batch 9; relation BuildingCode, min and max LengthMeasure
+glass wool	new	GlassWool	BuildingInsulation	BuildingMaterials.kif	batch 10; fiberglass insulation; R 2.5 to 4 per inch
+vapor barrier	new	VaporBarrier	BuildingMaterial	BuildingMaterials.kif	batch 10; likely Plastic
+r-value	new	ThermalResistanceMeasure	FunctionQuantity	BuildingMaterials.kif	batch 10; units SquareMeterKelvinPerWatt and SquareFootFahrenheitHourPerBTU (x 0.176)
+thermal resistance	new	thermalResistance		BuildingMaterials.kif	batch 10; relation; code minimum via minimumThermalResistance

@@ -13,7 +13,10 @@
 ;; 1388565530), Plank (wood) (1343698071), Structural steel (1365653645),
 ;; Roof shingle (1393899476), Roof tiles (1391274191), Slate (1386012228),
 ;; Tile (1392541342), Quarry tile (1365954082), Grout (1391887022), Terrazzo
-;; (1391887200) and Pavers (flooring) (1383905523).
+;; (1391887200), Pavers (flooring) (1383905523), Building insulation
+;; (1393025522), R-value (insulation) (1386598768), Mineral wool
+;; (1385640542), Glass wool (1386102193), Spray foam (1385746959),
+;; Housewrap (1374127724) and Vapor barrier (1389730509).
 ;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
 ;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
@@ -1551,3 +1554,267 @@ Wikipedia]")
         (instance ?S Sand)
         (supports ?S ?P)))
     Likely))
+
+;; ---------------------------------------------------------------------------
+;; Thermal resistance and insulation
+;; ---------------------------------------------------------------------------
+
+(subclass ThermalResistanceMeasure FunctionQuantity)
+(documentation ThermalResistanceMeasure EnglishWrittenLanguage "A measure
+of how well a layer, such as a sheet of &%BuildingInsulation, a &%Window or
+a whole &%Wall, resists the flow of heat through it by conduction.  In
+building this is called the R-value; a higher R-value means a better
+insulator. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ThermalResistanceMeasure "R-value")
+(termFormat EnglishWrittenLanguage ThermalResistanceMeasure "thermal resistance")
+
+(instance SquareMeterKelvinPerWatt CompositeUnitOfMeasure)
+(documentation SquareMeterKelvinPerWatt EnglishWrittenLanguage "The SI unit
+of &%ThermalResistanceMeasure for a layer of material: square meters times
+kelvins per watt.  An R-value in this unit is often called an RSI-value.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage SquareMeterKelvinPerWatt "RSI")
+(termFormat EnglishWrittenLanguage SquareMeterKelvinPerWatt "square meter kelvin per watt")
+
+(instance SquareFootFahrenheitHourPerBTU CompositeUnitOfMeasure)
+(documentation SquareFootFahrenheitHourPerBTU EnglishWrittenLanguage "The
+United States customary unit of &%ThermalResistanceMeasure for a layer of
+material: square feet times degrees Fahrenheit times hours per British
+thermal unit.  One of these is 0.176 &%SquareMeterKelvinPerWatt. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage SquareFootFahrenheitHourPerBTU "US R-value unit")
+
+(equal
+  (MeasureFn ?NUMBER SquareFootFahrenheitHourPerBTU)
+  (MeasureFn
+    (MultiplicationFn ?NUMBER 0.176) SquareMeterKelvinPerWatt))
+
+(instance thermalResistance BinaryPredicate)
+(instance thermalResistance SingleValuedRelation)
+(domain thermalResistance 1 Object)
+(domain thermalResistance 2 ThermalResistanceMeasure)
+(documentation thermalResistance EnglishWrittenLanguage "(&%thermalResistance
+?OBJ ?R) means that the layer ?OBJ has the R-value (&%ThermalResistanceMeasure)
+?R. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage thermalResistance "R-value")
+(termFormat EnglishWrittenLanguage thermalResistance "thermal resistance")
+
+(=>
+  (and
+    (thermalResistance ?O ?R1)
+    (thermalResistance ?O ?R2))
+  (equal ?R1 ?R2))
+
+(instance minimumThermalResistance TernaryPredicate)
+(domain minimumThermalResistance 1 BuildingCode)
+(domainSubclass minimumThermalResistance 2 Object)
+(domain minimumThermalResistance 3 ThermalResistanceMeasure)
+(documentation minimumThermalResistance EnglishWrittenLanguage
+"(&%minimumThermalResistance ?CODE ?CLASS ?MIN) means that the &%BuildingCode
+?CODE requires every instance of ?CLASS, such as a &%Ceiling or a &%Wall,
+to have a &%thermalResistance of at least ?MIN.  An instance with less does
+not conform (&%conforms) to the code.")
+(termFormat EnglishWrittenLanguage minimumThermalResistance "minimum R-value")
+
+(=>
+  (and
+    (minimumThermalResistance ?C ?CL ?MIN)
+    (instance ?MIN ThermalResistanceMeasure)
+    (equal ?MIN
+      (MeasureFn ?A ?U))
+    (instance ?X ?CL)
+    (thermalResistance ?X ?R)
+    (instance ?R ThermalResistanceMeasure)
+    (equal ?R
+      (MeasureFn ?N ?U))
+    (lessThan ?N ?A))
+  (not
+    (conforms ?X ?C)))
+
+(subclass BuildingInsulation BuildingMaterial)
+(documentation BuildingInsulation EnglishWrittenLanguage "A
+&%BuildingMaterial put in the outer shell of a &%Building, such as its
+&%Walls, &%Roof or &%Ceilings, to reduce the flow of heat through it.  How
+well it does so is its &%thermalResistance.  &%MineralWool, &%GlassWool,
+&%ExpandedPolystyrene and &%SprayFoamInsulation are building insulation.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage BuildingInsulation "building insulation")
+(termFormat EnglishWrittenLanguage BuildingInsulation "insulation")
+(termFormat EnglishWrittenLanguage BuildingInsulation "thermal insulation")
+
+(=>
+  (instance ?I BuildingInsulation)
+  (hasPurpose ?I
+    (exists (?S ?B)
+      (and
+        (or
+          (instance ?S Wall)
+          (instance ?S Roof)
+          (instance ?S Ceiling)
+          (instance ?S Floor))
+        (instance ?B Building)
+        (part ?S ?B)
+        (part ?I ?S)))))
+
+(=>
+  (instance ?I BuildingInsulation)
+  (exists (?R)
+    (and
+      (instance ?R ThermalResistanceMeasure)
+      (thermalResistance ?I ?R))))
+
+(subclass MineralWool BuildingInsulation)
+(subclass MineralWool Mixture)
+(documentation MineralWool EnglishWrittenLanguage "A fibrous
+&%BuildingInsulation made by spinning molten &%Rock or slag into fibers.
+Its R-value (&%thermalResistance) is roughly 2.5 to 4 US units
+(&%SquareFootFahrenheitHourPerBTU) per inch (&%Inch) of &%thickness. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage MineralWool "mineral wool")
+(termFormat EnglishWrittenLanguage MineralWool "rock wool")
+(termFormat EnglishWrittenLanguage MineralWool "stone wool")
+
+(=>
+  (instance ?M MineralWool)
+  (modalAttribute
+    (ingredient Rock ?M) Likely))
+
+(subclass GlassWool BuildingInsulation)
+(subclass GlassWool Mixture)
+(documentation GlassWool EnglishWrittenLanguage "A &%BuildingInsulation
+made of fibers of &%Glass held together by a binder.  Its R-value (&%thermalResistance) is roughly
+2.5 to 4 US units (&%SquareFootFahrenheitHourPerBTU) per inch (&%Inch) of
+&%thickness. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage GlassWool "glass wool")
+(termFormat EnglishWrittenLanguage GlassWool "fiberglass insulation")
+
+(=>
+  (instance ?G GlassWool)
+  (ingredient Glass ?G))
+
+(=>
+  (and
+    (or
+      (instance ?W GlassWool)
+      (instance ?W MineralWool))
+    (thickness ?W ?T)
+    (instance ?T LengthMeasure)
+    (equal ?T
+      (MeasureFn ?N Inch))
+    (thermalResistance ?W ?R)
+    (instance ?R ThermalResistanceMeasure)
+    (equal ?R
+      (MeasureFn ?M SquareFootFahrenheitHourPerBTU)))
+  (and
+    (greaterThanOrEqualTo ?M
+      (MultiplicationFn 2.5 ?N))
+    (lessThanOrEqualTo ?M
+      (MultiplicationFn 4 ?N))))
+
+(subclass ExpandedPolystyrene BuildingInsulation)
+(subclass ExpandedPolystyrene Polystyrene)
+(documentation ExpandedPolystyrene EnglishWrittenLanguage "&%Polystyrene
+foamed into beads that are pressed into boards, used as
+&%BuildingInsulation.  It is not a &%VaporBarrier: water vapor passes
+through it. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ExpandedPolystyrene "expanded polystyrene")
+(termFormat EnglishWrittenLanguage ExpandedPolystyrene "EPS")
+
+(subclass SprayFoamInsulation BuildingInsulation)
+(subclass SprayFoamInsulation Mixture)
+(documentation SprayFoamInsulation EnglishWrittenLanguage "A
+&%BuildingInsulation sprayed in place as a liquid (&%Fluid) that expands
+and then hardens (&%Solid) into a stiff, light foam.  Its R-value
+(&%thermalResistance) is roughly 3.4 to 6.7 US units
+(&%SquareFootFahrenheitHourPerBTU) per inch (&%Inch) of &%thickness. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage SprayFoamInsulation "spray foam")
+(termFormat EnglishWrittenLanguage SprayFoamInsulation "spray foam insulation")
+(termFormat EnglishWrittenLanguage SprayFoamInsulation "expanding foam")
+
+(=>
+  (instance ?F SprayFoamInsulation)
+  (exists (?T1 ?T2)
+    (and
+      (earlier ?T1 ?T2)
+      (holdsDuring ?T1
+        (attribute ?F Fluid))
+      (holdsDuring ?T2
+        (attribute ?F Solid)))))
+
+(=>
+  (and
+    (instance ?F SprayFoamInsulation)
+    (thickness ?F ?T)
+    (instance ?T LengthMeasure)
+    (equal ?T
+      (MeasureFn ?N Inch))
+    (thermalResistance ?F ?R)
+    (instance ?R ThermalResistanceMeasure)
+    (equal ?R
+      (MeasureFn ?M SquareFootFahrenheitHourPerBTU)))
+  (and
+    (greaterThanOrEqualTo ?M
+      (MultiplicationFn 3.4 ?N))
+    (lessThanOrEqualTo ?M
+      (MultiplicationFn 6.7 ?N))))
+
+(subclass Housewrap BuildingMaterial)
+(subclass Housewrap Artifact)
+(documentation Housewrap EnglishWrittenLanguage "A synthetic sheet put on
+the outside of a &%Wall that keeps rain (&%Precipitation) from getting into
+the wall but lets water vapor out.  It is not &%BuildingInsulation. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Housewrap "housewrap")
+(termFormat EnglishWrittenLanguage Housewrap "house wrap")
+(disjoint Housewrap BuildingInsulation)
+
+(=>
+  (instance ?H Housewrap)
+  (hasPurpose ?H
+    (exists (?W)
+      (and
+        (instance ?W Wall)
+        (part ?H ?W)
+        (not
+          (exists (?P ?WET)
+            (and
+              (instance ?P Precipitation)
+              (instance ?WET Wetting)
+              (causes ?P ?WET)
+              (patient ?WET ?W))))))))
+
+(subclass VaporBarrier BuildingMaterial)
+(subclass VaporBarrier Artifact)
+(documentation VaporBarrier EnglishWrittenLanguage "A sheet, usually of
+&%Plastic or metal foil, put in a &%Wall, &%Floor, &%Ceiling or &%Roof to
+keep moisture from moving through it and condensing (&%Condensing) inside.
+Unlike &%Housewrap, it does not let water vapor through. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage VaporBarrier "vapor barrier")
+(termFormat EnglishWrittenLanguage VaporBarrier "vapour barrier")
+(termFormat EnglishWrittenLanguage VaporBarrier "vapor retarder")
+(disjoint VaporBarrier Housewrap)
+(disjoint VaporBarrier ExpandedPolystyrene)
+
+(=>
+  (instance ?V VaporBarrier)
+  (modalAttribute
+    (material Plastic ?V) Likely))
+
+(=>
+  (instance ?V VaporBarrier)
+  (hasPurpose ?V
+    (exists (?S)
+      (and
+        (or
+          (instance ?S Wall)
+          (instance ?S Floor)
+          (instance ?S Ceiling)
+          (instance ?S Roof))
+        (part ?V ?S)
+        (not
+          (exists (?C)
+            (and
+              (instance ?C Condensing)
+              (located ?C ?S))))))))
