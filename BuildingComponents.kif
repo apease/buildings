@@ -293,9 +293,9 @@ part of the wall above the opening. [from Wikipedia]")
 
 (subclass SillPlate StructuralMember)
 (documentation SillPlate EnglishWrittenLanguage "The bottom horizontal
-&%StructuralMember of a &%Wall.  It is likely to rest on (&%supports) the &%BuildingFoundation, to carry the
-studs of the wall, and to be wood that has been treated against decay
-(&%WoodPreserving). [from Wikipedia]")
+&%StructuralMember of a &%Wall.  It is likely to rest on (&%supports) the
+&%BuildingFoundation, to carry the studs of the wall, and to be wood that has
+been treated against decay (&%WoodPreserving). [from Wikipedia]")
 (termFormat EnglishWrittenLanguage SillPlate "sill plate")
 (termFormat EnglishWrittenLanguage SillPlate "sill")
 (termFormat EnglishWrittenLanguage SillPlate "sole plate")
@@ -759,9 +759,9 @@ bottom of an inside &%Wall, covering the joint between the wall and the
     Likely))
 
 (subclass ChairRail Molding)
-(documentation ChairRail EnglishWrittenLanguage "A &%Molding fixed
-horizontally along a &%Wall of a &%Room.  Its purpose is to keep the backs of &%Chairs
-from touching the wall. [from Wikipedia]")
+(documentation ChairRail EnglishWrittenLanguage "A &%Molding fixed horizontally
+along a &%Wall of a &%Room.  Its purpose is to keep the backs of &%Chairs from
+touching the wall. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage ChairRail "chair rail")
 (termFormat EnglishWrittenLanguage ChairRail "dado rail")
 
@@ -817,7 +817,7 @@ from touching the wall. [from Wikipedia]")
 (subclass Railing StationaryArtifact)
 (documentation Railing EnglishWrittenLanguage "A &%StationaryArtifact made
 of a rail held up by posts or other supports.  A &%Handrail is held for
-support; a &%Guardrail keeps people from falling (&%Falling) off an edge.
+support; a &%Guardrail keeps people from &%Falling off an edge.
 [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Railing "railing")
 (termFormat EnglishWrittenLanguage Railing "rail")
@@ -835,7 +835,7 @@ support; a &%Guardrail keeps people from falling (&%Falling) off an edge.
 (subclass Handrail Railing)
 (documentation Handrail EnglishWrittenLanguage "A &%Railing made to be
 grasped (&%Grabbing) by the hand for safety or support, such as on a
-&%Stairway, where it keeps people from falling (&%Falling).  It is usually
+&%Stairway, where it keeps people from &%Falling.  It is usually
 held up by &%Balusters or fixed to a &%Wall.  Building codes set the
 height of a handrail above the stair treads (&%handrailHeightLimits).
 [from Wikipedia]")
@@ -883,7 +883,7 @@ height of a handrail above the stair treads (&%handrailHeightLimits).
 (subclass Guardrail Railing)
 (documentation Guardrail EnglishWrittenLanguage "A &%Railing along an
 edge, such as the side of a &%Balcony or a stair, whose purpose is to keep
-people from falling (&%Falling) over the edge. [from Wikipedia]")
+people from &%Falling over the edge. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Guardrail "guardrail")
 (termFormat EnglishWrittenLanguage Guardrail "guard rail")
 
@@ -981,7 +981,7 @@ not conform (&%conforms) to the code. [from Wikipedia]")
 (subclass Pipe Tube)
 (documentation Pipe EnglishWrittenLanguage "A rigid &%Tube, usually round,
 that carries water, gas or waste through a &%Building.  Pipes are made of
-&%Copper, &%Steel, &%GalvanizedSteel or plastic (&%Plastic).  A galvanized
+&%Copper, &%Steel, &%GalvanizedSteel or &%Plastic.  A galvanized
 steel water pipe has a &%serviceLife of 30 to 50 years (&%YearDuration).
 [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Pipe "pipe")
@@ -1018,7 +1018,7 @@ steel water pipe has a &%serviceLife of 30 to 50 years (&%YearDuration).
 
 (subclass PlumbingSystem PhysicalSystem)
 (documentation PlumbingSystem EnglishWrittenLanguage "The &%PhysicalSystem
-of &%Pipes, valves (&%Valve) and &%PlumbingFixtures of a &%Building that
+of &%Pipes, &%Valves and &%PlumbingFixtures of a &%Building that
 carry water to and from its fixtures. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage PlumbingSystem "plumbing")
 (termFormat EnglishWrittenLanguage PlumbingSystem "plumbing system")
@@ -1541,7 +1541,7 @@ Wikipedia]")
 (subclass BuildingCode Policy)
 (documentation BuildingCode EnglishWrittenLanguage "A &%Policy that sets the
 standards for building &%Buildings and other &%StationaryArtifacts.  A
-building code becomes law (&%Law) where it is adopted by a
+building code becomes &%Law where it is adopted by a
 &%Government, and an object that does not meet one of its limits, such as the
 &%maximumStepRise, does not conform (&%conforms) to it. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage BuildingCode "building code")

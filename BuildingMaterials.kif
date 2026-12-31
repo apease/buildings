@@ -589,10 +589,10 @@ structure.
 
 (subclass ConcreteBlock BoardOrBlock)
 (subclass ConcreteBlock BuildingMaterial)
-(documentation ConcreteBlock EnglishWrittenLanguage "A block made of
-&%Concrete, which people use to build &%Walls.  It may have hollow cores (&%Hollow).  It is also called a cinder
-block, a breeze block or a concrete masonry unit (CMU).  It differs from a
-&%Brick, which is made of fired &%Clay. [from Wikipedia]")
+(documentation ConcreteBlock EnglishWrittenLanguage "A block made of &%Concrete,
+which people use to build &%Walls.  It may have hollow cores (&%Hollow).  It is
+also called a cinder block, a breeze block or a concrete masonry unit (CMU).  It
+differs from a &%Brick, which is made of fired &%Clay. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage ConcreteBlock "concrete block")
 (termFormat EnglishWrittenLanguage ConcreteBlock "cinder block")
 (termFormat EnglishWrittenLanguage ConcreteBlock "breeze block")
@@ -722,10 +722,10 @@ rots.  The wood is
         (patient ?D ?L))) Possibility))
 
 (subclass WoodPreserving Protecting)
-(documentation WoodPreserving EnglishWrittenLanguage "&%Protecting an
-&%Object made of &%Wood, or a &%WoodProduct, whose purpose is that the wood not undergo
-&%WoodDecay.  It is also called timber treatment or
-pressure treatment. [from Wikipedia]")
+(documentation WoodPreserving EnglishWrittenLanguage "&%Protecting an &%Object
+made of &%Wood, or a &%WoodProduct, whose purpose is that the wood not undergo
+&%WoodDecay.  It is also called timber treatment or pressure treatment. [from
+Wikipedia]")
 (termFormat EnglishWrittenLanguage WoodPreserving "wood preservation")
 (termFormat EnglishWrittenLanguage WoodPreserving "timber treatment")
 (termFormat EnglishWrittenLanguage WoodPreserving "pressure treatment")
@@ -843,7 +843,7 @@ Wikipedia]")
 (subclass Stucco BuildingMaterial)
 (documentation Stucco EnglishWrittenLanguage "A &%Mixture, usually of
 &%Sand and water with a binder, that is applied wet (&%Fluid) and hardens
-to a dense solid (&%Solid).  It is used to cover the outside of &%Buildings,
+to a dense &%Solid.  It is used to cover the outside of &%Buildings,
 where &%Plaster is used inside; the two names differ more by use than by
 what the mixture is made of. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Stucco "stucco")
@@ -885,7 +885,7 @@ what the mixture is made of. [from Wikipedia]")
 (documentation GypsumBoard EnglishWrittenLanguage "A panel with a core of
 &%GypsumPlaster between two sheets of &%Paper, used to build the inside
 &%Walls and &%Ceilings of &%Rooms.  Common thicknesses (&%thickness) are
-1/2 and 5/8 of an inch (&%Inch).  Gypsum board is easily damaged
+1/2 and 5/8 of an &%Inch.  Gypsum board is easily damaged
 (&%Damaging) by water: a &%Wet board is likely to be damaged, and a
 &%Fungus such as mold can grow on it. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage GypsumBoard "gypsum board")
@@ -989,7 +989,7 @@ Wikipedia]")
 (documentation fireResistanceRating EnglishWrittenLanguage
 "(&%fireResistanceRating ?OBJ ?TIME) means that ?OBJ, such as a &%Wall or a
 door, withstands a standard &%Fire test for ?TIME: a fire that heats
-(&%Heating) it for less than ?TIME is unlikely (&%Unlikely) to set it
+(&%Heating) it for less than ?TIME is &%Unlikely to set it
 burning (&%Combustion). [from Wikipedia]")
 (termFormat EnglishWrittenLanguage fireResistanceRating "fire-resistance rating")
 (termFormat EnglishWrittenLanguage fireResistanceRating "fire rating")
@@ -1089,7 +1089,7 @@ structural steel is made of &%Steel. [from Wikipedia]")
 (documentation serviceLife EnglishWrittenLanguage "(&%serviceLife ?OBJ
 ?TIME) means that ?OBJ, such as a roof covering, is expected to last ?TIME
 in use before it has to be replaced.  An object whose &%age is greater
-than its service life is likely (&%Likely) to be removed (&%Removing).")
+than its service life is &%Likely to be removed (&%Removing).")
 (termFormat EnglishWrittenLanguage serviceLife "service life")
 (termFormat EnglishWrittenLanguage serviceLife "lifespan")
 
@@ -1124,7 +1124,7 @@ than its service life is likely (&%Likely) to be removed (&%Removing).")
 (subclass RoofingMaterial BuildingMaterial)
 (documentation RoofingMaterial EnglishWrittenLanguage "A &%BuildingMaterial
 that covers a &%Roof.  Its purpose is to keep &%Precipitation such as rain
-from wetting (&%Wetting) the &%Rooms of the &%Building under the roof.
+from &%Wetting the &%Rooms of the &%Building under the roof.
 &%Shingles, &%RoofTiles, &%Underlayment and &%Thatch are roofing materials.
 [from Wikipedia]")
 (termFormat EnglishWrittenLanguage RoofingMaterial "roofing material")
@@ -1256,9 +1256,9 @@ sawn. [from Wikipedia]")
       (result ?P ?S))))
 
 (subclass Slate Rock)
-(documentation Slate EnglishWrittenLanguage "A fine-grained &%Rock that
-splits into smooth, flat sheets, used for &%Shingles.  A slate shingle has a &%serviceLife of at least 60 years (&%YearDuration).
-[from Wikipedia]")
+(documentation Slate EnglishWrittenLanguage "A fine-grained &%Rock that splits
+into smooth, flat sheets, used for &%Shingles.  A slate shingle has a
+&%serviceLife of at least 60 years (&%YearDuration). [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Slate "slate")
 (roomTempState Slate Solid)
 
@@ -1414,7 +1414,7 @@ Wikipedia]")
 (subclass QuarryTile CeramicTile)
 (documentation QuarryTile EnglishWrittenLanguage "A &%CeramicTile made from
 natural clay or shale pressed and fired at a high temperature, much as a
-&%Brick is.  It is between 1/2 and 3/4 of an inch (&%Inch) thick.  It is
+&%Brick is.  It is between 1/2 and 3/4 of an &%Inch thick.  It is
 used on &%Floors, as in commercial &%Kitchens. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage QuarryTile "quarry tile")
 
@@ -1669,7 +1669,7 @@ well it does so is its &%thermalResistance.  &%MineralWool, &%GlassWool,
 (documentation MineralWool EnglishWrittenLanguage "A fibrous
 &%BuildingInsulation made by spinning molten &%Rock or slag into fibers.
 Its R-value (&%thermalResistance) is roughly 2.5 to 4 US units
-(&%SquareFootFahrenheitHourPerBTU) per inch (&%Inch) of &%thickness. [from
+(&%SquareFootFahrenheitHourPerBTU) per &%Inch of &%thickness. [from
 Wikipedia]")
 (termFormat EnglishWrittenLanguage MineralWool "mineral wool")
 (termFormat EnglishWrittenLanguage MineralWool "rock wool")
@@ -1682,9 +1682,9 @@ Wikipedia]")
 
 (subclass GlassWool BuildingInsulation)
 (subclass GlassWool Mixture)
-(documentation GlassWool EnglishWrittenLanguage "A &%BuildingInsulation
-made of fibers of &%Glass held together by a binder.  Its R-value (&%thermalResistance) is roughly
-2.5 to 4 US units (&%SquareFootFahrenheitHourPerBTU) per inch (&%Inch) of
+(documentation GlassWool EnglishWrittenLanguage "A &%BuildingInsulation made of
+fibers of &%Glass held together by a binder.  Its R-value (&%thermalResistance)
+is roughly 2.5 to 4 US units (&%SquareFootFahrenheitHourPerBTU) per &%Inch of
 &%thickness. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage GlassWool "glass wool")
 (termFormat EnglishWrittenLanguage GlassWool "fiberglass insulation")
@@ -1727,7 +1727,7 @@ through it. [from Wikipedia]")
 &%BuildingInsulation sprayed in place as a liquid (&%Fluid) that expands
 and then hardens (&%Solid) into a stiff, light foam.  Its R-value
 (&%thermalResistance) is roughly 3.4 to 6.7 US units
-(&%SquareFootFahrenheitHourPerBTU) per inch (&%Inch) of &%thickness. [from
+(&%SquareFootFahrenheitHourPerBTU) per &%Inch of &%thickness. [from
 Wikipedia]")
 (termFormat EnglishWrittenLanguage SprayFoamInsulation "spray foam")
 (termFormat EnglishWrittenLanguage SprayFoamInsulation "spray foam insulation")
@@ -1789,7 +1789,7 @@ Wikipedia]")
 (subclass VaporBarrier Artifact)
 (documentation VaporBarrier EnglishWrittenLanguage "A sheet, usually of
 &%Plastic or metal foil, put in a &%Wall, &%Floor, &%Ceiling or &%Roof to
-keep moisture from moving through it and condensing (&%Condensing) inside.
+keep moisture from moving through it and &%Condensing inside.
 Unlike &%Housewrap, it does not let water vapor through. [from
 Wikipedia]")
 (termFormat EnglishWrittenLanguage VaporBarrier "vapor barrier")

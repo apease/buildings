@@ -19,15 +19,21 @@
 ;; (1392113611), Paint roller (1379564062), Abrasive (1378424038), Sandpaper
 ;; (1391481289), Sealant (1370308618), Caulk (1393883203), Concrete mixer
 ;; (1385523503), Excavator (1392386610), Backhoe (1349545623), Bulldozer
-;; (1390472108) and Hard hat (1385402052).  Documentation marked [from Wikipedia] uses or adapts
-;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
-;; 4.0 License.
+;; (1390472108) and Hard hat (1385402052).  The mixer drum speeds come from
+;; the American Concrete Institute FAQ on truck mixer drum speed
+;; <https://concrete.org/frequentlyaskedquestions.aspx?faqid=770> and the
+;; US Navy equipment operator manual, chapter 14
+;; <https://enginemechanics.tpub.com/14081/css/Chapter-14-Miscellaneous-Equipment-383.htm>.
+;; Documentation marked [from
+;; Wikipedia] uses or adapts Wikipedia text, available under the Creative
+;; Commons Attribution-ShareAlike 4.0 License.
 ;;
 ;; Terms that SUMO already defines (Hammer, Saw, Screwdriver, Drill, Ruler,
 ;; HandTool, Shovel, Pliers, Nail, ...) are reused, not redefined.  This file
 ;; depends on Merge.kif, Mid-level-ontology.kif, Geography.kif (for Stone),
 ;; Transportation.kif (for UnpoweredVehicle and PoweredVehicle), Cars.kif
-;; (for HandTool, UnpoweredDevice and Helmet), Economy.kif (for Cement),
+;; (for HandTool, UnpoweredDevice, Helmet, RevolutionsPerMinute and
+;; RotationFn), Economy.kif (for Cement),
 ;; Military.kif (for ContinuousTrack), BuildingMaterials.kif and
 ;; BuildingComponents.kif.
 ;;
@@ -45,8 +51,9 @@
 (subclass HammerHead EngineeringComponent)
 (subclass HammerHead CorpuscularObject)
 (documentation HammerHead EnglishWrittenLanguage "The weighted part of a
-&%Hammer that strikes the work, fixed to its &%Handle.  Hardened steel
-(&%Steel) is the most common material for hammer heads. [from Wikipedia]")
+&%Hammer that strikes (&%Impacting) the work, such as a &%Nail it drives, fixed
+to its &%Handle and heavier than it.  Hardened &%Steel is the most common
+material for hammer heads. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage HammerHead "hammer head")
 (termFormat EnglishWrittenLanguage HammerHead "hammerhead")
 
@@ -68,6 +75,46 @@
   (modalAttribute
     (material Steel ?HEAD) Likely))
 
+(=>
+  (instance ?HEAD HammerHead)
+  (hasPurpose ?HEAD
+    (exists (?S ?O)
+      (and
+        (instance ?S Impacting)
+        (instrument ?S ?HEAD)
+        (patient ?S ?O)))))
+
+(=>
+  (and
+    (instance ?H Hammer)
+    (instance ?I Impelling)
+    (instrument ?I ?H)
+    (patient ?I ?N)
+    (instance ?N Nail))
+  (exists (?HEAD ?S)
+    (and
+      (instance ?HEAD HammerHead)
+      (part ?HEAD ?H)
+      (instance ?S Impacting)
+      (subProcess ?S ?I)
+      (instrument ?S ?HEAD)
+      (patient ?S ?N))))
+
+(=>
+  (and
+    (instance ?H Hammer)
+    (instance ?HEAD HammerHead)
+    (part ?HEAD ?H)
+    (instance ?HANDLE Handle)
+    (part ?HANDLE ?H)
+    (weight ?HEAD ?W1)
+    (equal ?W1
+      (MeasureFn ?N1 ?U))
+    (weight ?HANDLE ?W2)
+    (equal ?W2
+      (MeasureFn ?N2 ?U)))
+  (greaterThan ?N1 ?N2))
+
 (subclass ClawHammer Hammer)
 (documentation ClawHammer EnglishWrittenLanguage "A &%Hammer used in
 carpentry for driving &%Nails into &%Wood and for pulling them out with the
@@ -86,6 +133,21 @@ claw on the back of its &%HammerHead.  The head weighs from 7 to 32 ounces
         (instance ?N Nail)
         (origin ?R ?W)
         (material Wood ?W)))))
+
+(=>
+  (instance ?C ClawHammer)
+  (exists (?HEAD ?CLAW)
+    (and
+      (instance ?HEAD HammerHead)
+      (part ?HEAD ?C)
+      (part ?CLAW ?HEAD)
+      (hasPurpose ?CLAW
+        (exists (?R ?N)
+          (and
+            (instance ?R Removing)
+            (instrument ?R ?CLAW)
+            (patient ?R ?N)
+            (instance ?N Nail)))))))
 
 (=>
   (and
@@ -318,7 +380,7 @@ It cuts &%Wood, masonry (&%Stone, &%Brick or &%Concrete), &%Plastic or
 
 (subclass Trowel HandTool)
 (documentation Trowel EnglishWrittenLanguage "A small &%HandTool used for
-digging (&%Digging), applying (&%Putting), smoothing (&%Smoothing) or moving
+&%Digging, applying (&%Putting), &%Smoothing or moving
 small amounts of viscous or particulate material.  In building, the
 material is usually &%MasonryMortar, &%Plaster or &%Concrete. [from
 Wikipedia]")
@@ -393,10 +455,11 @@ bubble of &%Air in a vial (&%Container) of &%Liquid.
 (subclass TapeMeasure MeasuringDevice)
 (subclass TapeMeasure HandTool)
 (documentation TapeMeasure EnglishWrittenLanguage "A long, flexible
-(&%Pliable) ruler used to measure length or distance (&%LengthMeasure): a
-ribbon of cloth (&%Fabric), &%Plastic or &%Metal, usually &%Steel.
-Unlike a &%Ruler, it is not
-&%Rigid. [from Wikipedia]")
+(&%Pliable) ruler used to measure length or distance: whoever measures with
+it comes to know the &%linearExtent of an object or its &%distance from
+another, a &%LengthMeasure.  It is a ribbon of cloth (&%Fabric), &%Plastic
+or &%Metal, usually &%Steel.  Unlike a &%Ruler, it is not &%Rigid. [from
+Wikipedia]")
 (termFormat EnglishWrittenLanguage TapeMeasure "tape measure")
 (termFormat EnglishWrittenLanguage TapeMeasure "measuring tape")
 (relatedInternalConcept TapeMeasure Ruler)
@@ -408,12 +471,31 @@ Unlike a &%Ruler, it is not
 (=>
   (instance ?T TapeMeasure)
   (hasPurpose ?T
-    (exists (?D ?M)
+    (exists (?M ?A ?O ?L)
       (and
-        (instance ?D LengthMeasure)
         (instance ?M Measuring)
-        (result ?M ?D)
-        (instrument ?M ?T)))))
+        (instrument ?M ?T)
+        (agent ?M ?A)
+        (patient ?M ?O)
+        (instance ?L LengthMeasure)
+        (result ?M ?L)
+        (holdsDuring
+          (EndFn
+            (WhenFn ?M))
+          (or
+            (knows ?A
+              (linearExtent ?O ?L))
+            (exists (?O2)
+              (knows ?A
+                (distance ?O ?O2 ?L)))))))))
+
+(=>
+  (and
+    (instance ?M Measuring)
+    (instrument ?M ?T)
+    (instance ?T TapeMeasure)
+    (result ?M ?Q))
+  (instance ?Q LengthMeasure))
 
 (=>
   (instance ?T TapeMeasure)
@@ -434,7 +516,7 @@ Unlike a &%Ruler, it is not
 (documentation Crowbar EnglishWrittenLanguage "A &%HandTool that is a
 &%lever: a &%Metal bar with a curved end and flattened points, used to force
 two objects apart (&%Separating).  Often the curved end has a notch for
-removing (&%Removing) &%Nails. [from Wikipedia]")
+&%Removing &%Nails. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Crowbar "crowbar")
 (termFormat EnglishWrittenLanguage Crowbar "pry bar")
 (termFormat EnglishWrittenLanguage Crowbar "wrecking bar")
@@ -526,7 +608,7 @@ removing (&%Removing) &%Nails. [from Wikipedia]")
 
 (subclass Sawhorse Holder)
 (documentation Sawhorse EnglishWrittenLanguage "A trestle (&%Holder) that
-supports (&%supports) a board (&%Plank) while it is cut with a &%Saw.  A pair
+&%supports a board (&%Plank) while it is cut with a &%Saw.  A pair
 of sawhorses can support a plank to make a &%Scaffold. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Sawhorse "sawhorse")
 (termFormat EnglishWrittenLanguage Sawhorse "saw-horse")
@@ -564,7 +646,7 @@ of sawhorses can support a plank to make a &%Scaffold. [from Wikipedia]")
 
 (subclass Scaffold StationaryArtifact)
 (documentation Scaffold EnglishWrittenLanguage "A temporary structure
-(&%StationaryArtifact) that supports (&%supports) a work crew (&%Human)
+(&%StationaryArtifact) that &%supports a work crew (&%Human)
 during the construction (&%Constructing), maintenance (&%Maintaining) or
 repair (&%Repairing) of a &%Building or other &%StationaryArtifact.  It is
 not part of what is built, and when the work is done it is usually taken
@@ -726,9 +808,9 @@ small explosive charge. [from Wikipedia]")
         (material Wood ?O))) Likely))
 
 (subclass Jackhammer PowerTool)
-(documentation Jackhammer EnglishWrittenLanguage "A &%PowerTool that drives
-a chisel bit up and down like a &%Hammer, used to break (&%Breaking) rock
-(&%Rock), pavement and &%Concrete. [from Wikipedia]")
+(documentation Jackhammer EnglishWrittenLanguage "A &%PowerTool that drives a
+chisel bit up and down like a &%Hammer, used to break (&%Breaking) &%Rock,
+pavement and &%Concrete. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage Jackhammer "jackhammer")
 (termFormat EnglishWrittenLanguage Jackhammer "pneumatic drill")
 (termFormat EnglishWrittenLanguage Jackhammer "demolition hammer")
@@ -777,7 +859,7 @@ used to apply &%Paint: bristles clamped to a &%Handle. [from Wikipedia]")
 (subclass PaintRoller HandTool)
 (disjoint PaintRoller Paintbrush)
 (documentation PaintRoller EnglishWrittenLanguage "A &%PaintingDevice for
-painting large flat (&%Flat) surfaces quickly: a frame with a &%Handle and a
+painting large &%Flat surfaces quickly: a frame with a &%Handle and a
 cylindrical roller cover that absorbs the &%Paint and turns (&%Rotating) to
 spread it on the surface. [from Wikipedia]")
 (termFormat EnglishWrittenLanguage PaintRoller "paint roller")
@@ -812,8 +894,8 @@ spread it on the surface. [from Wikipedia]")
 
 (subclass Abrasive Substance)
 (documentation Abrasive EnglishWrittenLanguage "A material used to shape or
-finish a surface by rubbing, which wears part of the surface away
-(&%SurfaceChange), as in grinding, polishing and sanding. [from
+finish a surface by rubbing, which wears away (&%Removing) part of the
+surface (&%superficialPart), as in grinding, polishing and sanding. [from
 Wikipedia]")
 (termFormat EnglishWrittenLanguage Abrasive "abrasive")
 (termFormat EnglishWrittenLanguage Abrasive "abrasive material")
@@ -821,20 +903,16 @@ Wikipedia]")
 (=>
   (instance ?A Abrasive)
   (hasPurpose ?A
-    (exists (?S ?O ?P)
+    (exists (?R ?P ?O)
       (and
-        (instance ?S SurfaceChange)
-        (instrument ?S ?A)
-        (patient ?S ?O)
+        (instance ?R Removing)
+        (instrument ?R ?A)
+        (patient ?R ?P)
+        (origin ?R ?O)
         (holdsDuring
           (BeginFn
-            (WhenFn ?S))
-          (part ?P ?O))
-        (holdsDuring
-          (EndFn
-            (WhenFn ?S))
-          (not
-            (part ?P ?O)))))))
+            (WhenFn ?R))
+          (superficialPart ?P ?O))))))
 
 (subclass Sandpaper Artifact)
 (subclass Sandpaper CorpuscularObject)
@@ -981,6 +1059,99 @@ combines (&%Combining) &%Cement, aggregate (&%Sand or &%Gravel) and water
         (part ?D ?M)
         (capability Rotating patient ?D))) Likely))
 
+(termFormat EnglishWrittenLanguage RevolutionsPerMinute "rpm")
+
+(equal
+  (MeasureFn ?NUMBER RevolutionsPerMinute)
+  (MeasureFn
+    (DivisionFn ?NUMBER 60) Hertz))
+
+(instance mixingDrumSpeedLimits TernaryPredicate)
+(domain mixingDrumSpeedLimits 1 Policy)
+(domain mixingDrumSpeedLimits 2 FunctionQuantity)
+(domain mixingDrumSpeedLimits 3 FunctionQuantity)
+(documentation mixingDrumSpeedLimits EnglishWrittenLanguage
+"(&%mixingDrumSpeedLimits ?POLICY ?MIN ?MAX) means that the &%Policy ?POLICY,
+such as a mixer's rating or a truck mixer standard, intends the drum
+(&%Container) of a &%ConcreteMixer to turn (&%Rotating) at a speed
+(&%RotationFn) from ?MIN to ?MAX while it mixes (&%Combining) &%Concrete.  A
+mixer whose drum turns faster or slower while mixing, compared in any unit, does
+not conform (&%conforms) to the policy.  Truck mixer standards set 6 to 18
+revolutions per minute (&%RevolutionsPerMinute).")
+(termFormat EnglishWrittenLanguage mixingDrumSpeedLimits "mixing drum speed limits")
+(termFormat EnglishWrittenLanguage mixingDrumSpeedLimits "mixing speed")
+
+(=>
+  (and
+    (mixingDrumSpeedLimits ?POL ?MIN ?MAX)
+    (instance ?MIN FunctionQuantity)
+    (equal ?MIN
+      (MeasureFn ?A ?U))
+    (instance ?MAX FunctionQuantity)
+    (equal ?MAX
+      (MeasureFn ?B ?U))
+    (instance ?X ConcreteMixer)
+    (instance ?P Combining)
+    (instrument ?P ?X)
+    (result ?P ?K)
+    (instance ?K Concrete)
+    (instance ?R Rotating)
+    (subProcess ?R ?P)
+    (patient ?R ?D)
+    (instance ?D Container)
+    (part ?D ?X)
+    (equal
+      (RotationFn ?R)
+      (MeasureFn ?N ?U))
+    (or
+      (lessThan ?N ?A)
+      (greaterThan ?N ?B)))
+  (not
+    (conforms ?X ?POL)))
+
+(instance agitatingDrumSpeedLimits TernaryPredicate)
+(domain agitatingDrumSpeedLimits 1 Policy)
+(domain agitatingDrumSpeedLimits 2 FunctionQuantity)
+(domain agitatingDrumSpeedLimits 3 FunctionQuantity)
+(documentation agitatingDrumSpeedLimits EnglishWrittenLanguage
+"(&%agitatingDrumSpeedLimits ?POLICY ?MIN ?MAX) means that the &%Policy
+?POLICY intends the drum (&%Container) of a &%ConcreteMixer to turn
+(&%Rotating) at a speed (&%RotationFn) from ?MIN to ?MAX while the mixer carries
+(&%Transportation) mixed &%Concrete, which keeps it from setting.  A mixer
+whose drum turns faster or slower then, compared in any unit, does not
+conform (&%conforms) to the policy.  Truck mixer standards set 2 to 6
+revolutions per minute (&%RevolutionsPerMinute).")
+(termFormat EnglishWrittenLanguage agitatingDrumSpeedLimits "agitating drum speed limits")
+(termFormat EnglishWrittenLanguage agitatingDrumSpeedLimits "agitating speed")
+
+(=>
+  (and
+    (agitatingDrumSpeedLimits ?POL ?MIN ?MAX)
+    (instance ?MIN FunctionQuantity)
+    (equal ?MIN
+      (MeasureFn ?A ?U))
+    (instance ?MAX FunctionQuantity)
+    (equal ?MAX
+      (MeasureFn ?B ?U))
+    (instance ?X ConcreteMixer)
+    (instance ?T Transportation)
+    (instrument ?T ?X)
+    (patient ?T ?K)
+    (instance ?K Concrete)
+    (instance ?R Rotating)
+    (subProcess ?R ?T)
+    (patient ?R ?D)
+    (instance ?D Container)
+    (part ?D ?X)
+    (equal
+      (RotationFn ?R)
+      (MeasureFn ?N ?U))
+    (or
+      (lessThan ?N ?A)
+      (greaterThan ?N ?B)))
+  (not
+    (conforms ?X ?POL)))
+
 (instance concretePlacementTimeLimit BinaryPredicate)
 (domain concretePlacementTimeLimit 1 Policy)
 (domain concretePlacementTimeLimit 2 TimeDuration)
@@ -1019,13 +1190,27 @@ at 90 minutes (&%MinuteDuration). [from Wikipedia]")
   (not
     (conforms ?K ?POL)))
 
+(subclass TrackedVehicle LandVehicle)
+(documentation TrackedVehicle EnglishWrittenLanguage "A &%LandVehicle built to
+move on &%ContinuousTracks, such as most &%Bulldozers, many &%Excavators and
+the &%MilitaryTank.")
+(termFormat EnglishWrittenLanguage TrackedVehicle "tracked vehicle")
+(termFormat EnglishWrittenLanguage TrackedVehicle "crawler")
+
+(=>
+  (instance ?V TrackedVehicle)
+  (exists (?T)
+    (and
+      (instance ?T ContinuousTrack)
+      (part ?T ?V))))
+
 (subclass Excavator LandVehicle)
 (subclass Excavator PoweredVehicle)
 (documentation Excavator EnglishWrittenLanguage "A heavy construction
-&%PoweredVehicle with a boom, a dipper arm and a bucket (&%Container) on a
-cab that turns (&%Rotating) on an undercarriage of tracks
-(&%ContinuousTrack) or wheels (&%Wheel).  It is used to dig (&%Digging)
-trenches, holes and foundations. [from Wikipedia]")
+&%PoweredVehicle with a bucket (&%Container), used to dig (&%Digging)
+trenches, holes and foundations.  It may run on tracks (&%ContinuousTrack),
+like a &%TrackedVehicle, or on &%Wheels without tracks. [from
+Wikipedia]")
 (termFormat EnglishWrittenLanguage Excavator "excavator")
 (termFormat EnglishWrittenLanguage Excavator "power shovel")
 (termFormat EnglishWrittenLanguage Excavator "digger")
@@ -1044,6 +1229,23 @@ trenches, holes and foundations. [from Wikipedia]")
       (and
         (instance ?D Digging)
         (instrument ?D ?E)))))
+
+(=>
+  (instance ?E Excavator)
+  (modalAttribute
+    (exists (?T)
+      (and
+        (instance ?T ContinuousTrack)
+        (part ?T ?E))) Possibility))
+
+(=>
+  (instance ?E Excavator)
+  (modalAttribute
+    (not
+      (exists (?T)
+        (and
+          (instance ?T ContinuousTrack)
+          (part ?T ?E)))) Possibility))
 
 (subclass Backhoe Excavator)
 (documentation Backhoe EnglishWrittenLanguage "An &%Excavator whose digging
@@ -1064,10 +1266,10 @@ tractor or loader. [from Wikipedia]")
 (subclass Bulldozer PoweredVehicle)
 (disjoint Bulldozer Excavator)
 (documentation Bulldozer EnglishWrittenLanguage "A large tractor
-(&%PoweredVehicle) with a &%Metal blade at the front (&%FrontFn) for pushing
-(&%Pushing) soil (&%Soil), &%Sand, &%Snow, rubble or rock (&%Rock) during
-construction work.  It usually travels on tracks (&%ContinuousTrack).
-[from Wikipedia]")
+(&%PoweredVehicle) with a &%Metal blade at the front (&%FrontFn) for &%Pushing
+&%Soil, &%Sand, &%Snow, rubble or &%Rock during construction work.  It usually
+travels on tracks (&%ContinuousTrack), like a &%TrackedVehicle. [from
+Wikipedia]")
 (termFormat EnglishWrittenLanguage Bulldozer "bulldozer")
 (termFormat EnglishWrittenLanguage Bulldozer "dozer")
 
@@ -1108,7 +1310,7 @@ construction work.  It usually travels on tracks (&%ContinuousTrack).
 (subclass HardHat Helmet)
 (documentation HardHat EnglishWrittenLanguage "A &%Helmet worn at
 construction and industrial sites to protect the &%Head of the wearer
-(&%wears) from injury (&%Injuring) by falling (&%Falling) objects.  A
+(&%wears) from injury (&%Injuring) by &%Falling objects.  A
 suspension inside, which rests on the head, keeps the shell away from it.
 [from Wikipedia]")
 (termFormat EnglishWrittenLanguage HardHat "hard hat")

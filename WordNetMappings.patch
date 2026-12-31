@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-31 08:34:57.443505258 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-31 10:10:18.782289441 -0800
 @@ -14411,7 +14411,7 @@
  02688895 06 n 02 Air_Force_Research_Laboratory 0 AFRL 0 002 @i 08337324 n 0000 #p 08196230 n 0000 | a United States Air Force defense laboratory responsible for discovering and developing and integrating fighting technologies for aerospace forces &%PoliticalOrganization@
  02689144 06 n 01 airframe 0 001 @ 03391770 n 0000 | the framework and covering of an airplane or rocket (excluding the engines) &%Artifact+
@@ -582,6 +582,15 @@
  04435378 06 n 01 tile 1 001 @ 03716327 n 0000 | game equipment consisting of a flat thin piece marked with characters and used in board games like Mah-Jong, Scrabble, etc. &%GamePiece+
  04435552 06 n 01 tile_cutter 0 001 @ 03154073 n 0000 | a cutter (tool for cutting) for floor tiles &%CuttingDevice+
  04435653 06 n 01 tile_roof 0 002 @ 04105068 n 0000 %p 04435180 n 0000 | a roof made of fired clay tiles &%Roof+
+@@ -24965,7 +24965,7 @@
+ 04464211 06 n 02 track 4 data_track 0 002 @ 08616311 n 0000 ;c 06128570 n 0000 | (computer science) one of the circular magnetic paths on a magnetic disk that serve as a guide for writing and reading data &%Device+
+ 04464418 06 n 03 track 6 caterpillar_track 0 caterpillar_tread 0 003 @ 02827883 n 0000 #p 04464852 n 0000 ~ 03478491 n 0000 | an endless metal belt on which tracked vehicles move over the ground &%Drivebelt+
+ 04464615 06 n 01 trackball 0 001 @ 03277771 n 0000 | an electronic device consisting of a rotatable ball in a housing; used to position the cursor and move images on a computer screen; "a trackball is essentially an upside-down mouse" &%Trackball=
+-04464852 06 n 01 tracked_vehicle 0 006 @ 04170037 n 0000 ~ 02983507 n 0000 ~ 03478589 n 0000 ~ 04252077 n 0000 ~ 04389033 n 0000 %p 04464418 n 0000 | a self-propelled vehicle that moves on tracks &%LandVehicle+
++04464852 06 n 01 tracked_vehicle 0 006 @ 04170037 n 0000 ~ 02983507 n 0000 ~ 03478589 n 0000 ~ 04252077 n 0000 ~ 04389033 n 0000 %p 04464418 n 0000 | a self-propelled vehicle that moves on tracks &%TrackedVehicle=
+ 04465050 06 n 01 tract_house 0 002 @ 03544360 n 0000 #p 04465203 n 0000 | one of many houses of similar design constructed together on a tract of land &%House+
+ 04465203 06 n 01 tract_housing 0 002 @ 03546340 n 0000 %p 04465050 n 0000 | housing consisting of similar houses constructed together on a tract of land &%Building+
+ 04465358 06 n 01 traction_engine 0 001 @ 03684823 n 0000 | steam-powered locomotive for drawing heavy loads along surfaces other than tracks &%Locomotive+
 @@ -25017,7 +25017,7 @@
  04474466 06 n 01 trap 0 015 @ 03183080 n 0000 ;c 00015388 n 0000 + 01480770 v 0101 %p 02776205 n 0000 ~ 03374570 n 0000 ~ 03680858 n 0000 ~ 03719826 n 0000 ~ 03794056 n 0000 ~ 03819994 n 0000 ~ 03949663 n 0000 ~ 03993878 n 0000 ~ 04056413 n 0000 ~ 04248851 n 0000 ~ 04311873 n 0000 ~ 04568557 n 0000 | a device in which something (usually an animal) can be caught and penned &%TrapOrCage+
  04474843 06 n 01 trap 1 001 @ 02968473 n 0000 | a light two-wheeled carriage &%UnpoweredVehicle+

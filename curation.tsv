@@ -672,3 +672,7 @@ excavator	new	Excavator	PoweredVehicle	ConstructionTools.kif	batch 13; also Land
 backhoe	new	Backhoe	Excavator	ConstructionTools.kif	batch 13; bucket at the back
 bulldozer	new	Bulldozer	PoweredVehicle	ConstructionTools.kif	batch 13; also LandVehicle; disjoint from Excavator; likely ContinuousTrack (Military.kif)
 hard hat	new	HardHat	Helmet	ConstructionTools.kif	batch 13; suspension rests on the head, shell does not
+tracked vehicle	new	TrackedVehicle	LandVehicle	ConstructionTools.kif	batch 13 revision; implies a ContinuousTrack part; not inferred from tracks (instance is rigid in the modal translation)
+revolutions per minute	reuse	RevolutionsPerMinute			batch 13 revision; Cars.kif unit, with RotationFn; conversion to Hertz added in ConstructionTools.kif
+mixing speed	new	mixingDrumSpeedLimits		ConstructionTools.kif	batch 13 revision; 6 to 18 rpm in truck mixer standards (ACI FAQ, Navy manual)
+agitating speed	new	agitatingDrumSpeedLimits		ConstructionTools.kif	batch 13 revision; 2 to 6 rpm in truck mixer standards
