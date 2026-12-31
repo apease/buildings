@@ -16,8 +16,10 @@
 ;; (1387285035), Window (1391202873), Sash window (1362697499), Casement
 ;; window (1389722021), Bay window (1362694866), Dormer (1368997632), Door
 ;; (1390267847), Sliding glass door (1393351209), Folding door (1391709742),
-;; Garage door (1386065362), Door furniture (1370139677) and Door handle
-;; (1391896968).  Documentation marked [from Wikipedia] uses or adapts
+;; Garage door (1386065362), Door furniture (1370139677), Door handle
+;; (1391896968), Molding (decorative) (1383847660), Baseboard (1378571158),
+;; Dado rail (1391371408), Handrail (1375862066), Baluster (1380791327)
+;; and Guard rail (1366107633).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
@@ -679,6 +681,292 @@ attached (&%connected) to a &%Door to make it work, such as a &%Hinge, a
         (instance ?O Opening)
         (patient ?O ?D)
         (causes ?T ?O)))))
+
+;; ---------------------------------------------------------------------------
+;; Trim
+;; ---------------------------------------------------------------------------
+
+(subclass Molding Artifact)
+(subclass Molding CorpuscularObject)
+(documentation Molding EnglishWrittenLanguage "A long, narrow
+(&%LongAndThin) strip with a shaped profile, used to cover the joint
+where two surfaces meet.  Moldings are made of &%Wood,
+&%Stone, &%Plaster or &%Plastic, among other materials. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Molding "molding")
+(termFormat EnglishWrittenLanguage Molding "moulding")
+(termFormat EnglishWrittenLanguage Molding "trim")
+
+(=>
+  (instance ?M Molding)
+  (attribute ?M LongAndThin))
+
+(=>
+  (instance ?M Molding)
+  (and
+    (modalAttribute
+      (material Wood ?M) Possibility)
+    (modalAttribute
+      (material Stone ?M) Possibility)
+    (modalAttribute
+      (exists (?P)
+        (and
+          (instance ?P Plaster)
+          (part ?P ?M)))
+      Possibility)
+    (modalAttribute
+      (material Plastic ?M) Possibility)))
+
+(=>
+  (instance ?M Molding)
+  (hasPurpose ?M
+    (exists (?S1 ?S2)
+      (and
+        (not
+          (equal ?S1 ?S2))
+        (meetsSpatially ?S1 ?S2)
+        (meetsSpatially ?M ?S1)
+        (meetsSpatially ?M ?S2)))))
+
+(subclass Baseboard Molding)
+(documentation Baseboard EnglishWrittenLanguage "A &%Molding along the
+bottom of an inside &%Wall, covering the joint between the wall and the
+&%Floor.  It is usually made of &%Wood or &%Plastic. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Baseboard "baseboard")
+(termFormat EnglishWrittenLanguage Baseboard "skirting board")
+(termFormat EnglishWrittenLanguage Baseboard "base molding")
+
+(=>
+  (instance ?B Baseboard)
+  (exists (?W ?F)
+    (and
+      (instance ?W Wall)
+      (instance ?F Floor)
+      (meetsSpatially ?B ?W)
+      (meetsSpatially ?B ?F))))
+
+(=>
+  (instance ?B Baseboard)
+  (modalAttribute
+    (or
+      (material Wood ?B)
+      (material Plastic ?B))
+    Likely))
+
+(subclass ChairRail Molding)
+(documentation ChairRail EnglishWrittenLanguage "A &%Molding fixed
+horizontally along a &%Wall of a &%Room.  Its purpose is to keep the backs of &%Chairs
+from touching the wall. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage ChairRail "chair rail")
+(termFormat EnglishWrittenLanguage ChairRail "dado rail")
+
+(=>
+  (instance ?R ChairRail)
+  (exists (?W ?RM)
+    (and
+      (instance ?W Wall)
+      (instance ?RM Room)
+      (part ?W ?RM)
+      (connected ?R ?W))))
+
+(=>
+  (and
+    (instance ?R ChairRail)
+    (connected ?R ?W)
+    (instance ?W Wall))
+  (hasPurpose ?R
+    (not
+      (exists (?C)
+        (and
+          (instance ?C Chair)
+          (meetsSpatially ?C ?W))))))
+
+(subclass DoorCasing Molding)
+(documentation DoorCasing EnglishWrittenLanguage "A &%Molding around a
+&%Doorway or a &%Window that covers the gap between its frame and the
+&%Wall. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage DoorCasing "casing")
+(termFormat EnglishWrittenLanguage DoorCasing "door casing")
+(termFormat EnglishWrittenLanguage DoorCasing "window casing")
+
+(=>
+  (instance ?C DoorCasing)
+  (exists (?O ?W)
+    (and
+      (or
+        (instance ?O Doorway)
+        (instance ?O Window))
+      (instance ?W Wall)
+      (part ?O ?W)
+      (meetsSpatially ?C ?O)
+      (meetsSpatially ?C ?W))))
+
+(disjoint Baseboard ChairRail)
+(disjoint Baseboard DoorCasing)
+(disjoint ChairRail DoorCasing)
+
+;; ---------------------------------------------------------------------------
+;; Railings
+;; ---------------------------------------------------------------------------
+
+(subclass Railing StationaryArtifact)
+(documentation Railing EnglishWrittenLanguage "A &%StationaryArtifact made
+of a rail held up by posts or other supports.  A &%Handrail is held for
+support; a &%Guardrail keeps people from falling (&%Falling) off an edge.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Railing "railing")
+(termFormat EnglishWrittenLanguage Railing "rail")
+
+(=>
+  (instance ?R Railing)
+  (exists (?S ?RAIL)
+    (and
+      (part ?S ?R)
+      (part ?RAIL ?R)
+      (not
+        (equal ?S ?RAIL))
+      (supports ?S ?RAIL))))
+
+(subclass Handrail Railing)
+(documentation Handrail EnglishWrittenLanguage "A &%Railing made to be
+grasped (&%Grabbing) by the hand for safety or support, such as on a
+&%Stairway, where it keeps people from falling (&%Falling).  It is usually
+held up by &%Balusters or fixed to a &%Wall.  Building codes set the
+height of a handrail above the stair treads (&%handrailHeightLimits).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Handrail "handrail")
+(termFormat EnglishWrittenLanguage Handrail "banister")
+
+(=>
+  (instance ?H Handrail)
+  (hasPurpose ?H
+    (exists (?G ?P)
+      (and
+        (instance ?G Grabbing)
+        (instance ?P Human)
+        (agent ?G ?P)
+        (patient ?G ?H)))))
+
+(=>
+  (and
+    (instance ?H Handrail)
+    (part ?H ?S)
+    (instance ?S Stairway))
+  (hasPurpose ?H
+    (not
+      (exists (?F ?P)
+        (and
+          (instance ?F Falling)
+          (instance ?P Human)
+          (patient ?F ?P)
+          (located ?F ?S))))))
+
+(=>
+  (instance ?H Handrail)
+  (modalAttribute
+    (or
+      (exists (?B)
+        (and
+          (instance ?B Baluster)
+          (supports ?B ?H)))
+      (exists (?W)
+        (and
+          (instance ?W Wall)
+          (connected ?H ?W))))
+    Likely))
+
+(subclass Guardrail Railing)
+(documentation Guardrail EnglishWrittenLanguage "A &%Railing along an
+edge, such as the side of a &%Balcony or a stair, whose purpose is to keep
+people from falling (&%Falling) over the edge. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Guardrail "guardrail")
+(termFormat EnglishWrittenLanguage Guardrail "guard rail")
+
+(=>
+  (instance ?G Guardrail)
+  (hasPurpose ?G
+    (not
+      (exists (?F ?P)
+        (and
+          (instance ?F Falling)
+          (instance ?P Human)
+          (patient ?F ?P)
+          (path ?F ?G))))))
+
+(subclass Baluster StructuralMember)
+(documentation Baluster EnglishWrittenLanguage "An upright
+&%StructuralMember, often a turned or molded shaft, that holds up
+(&%supports) the rail of a &%Stairway or a &%Balcony.  A row of balusters
+with its rail is a &%Balustrade.  Balusters may be made of &%Wood or
+&%Stone. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Baluster "baluster")
+(termFormat EnglishWrittenLanguage Baluster "spindle")
+
+(=>
+  (instance ?B Baluster)
+  (hasPurpose ?B
+    (exists (?R)
+      (and
+        (instance ?R Railing)
+        (supports ?B ?R)))))
+
+(=>
+  (instance ?B Baluster)
+  (and
+    (modalAttribute
+      (material Wood ?B) Possibility)
+    (modalAttribute
+      (material Stone ?B) Possibility)))
+
+(subclass Balustrade Railing)
+(documentation Balustrade EnglishWrittenLanguage "A &%Railing made of a row
+of &%Balusters that hold up its rail. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Balustrade "balustrade")
+
+(=>
+  (instance ?B Balustrade)
+  (exists (?B1 ?B2 ?R)
+    (and
+      (instance ?B1 Baluster)
+      (instance ?B2 Baluster)
+      (not
+        (equal ?B1 ?B2))
+      (part ?B1 ?B)
+      (part ?B2 ?B)
+      (part ?R ?B)
+      (supports ?B1 ?R)
+      (supports ?B2 ?R))))
+
+(instance handrailHeightLimits TernaryPredicate)
+(domain handrailHeightLimits 1 BuildingCode)
+(domain handrailHeightLimits 2 LengthMeasure)
+(domain handrailHeightLimits 3 LengthMeasure)
+(documentation handrailHeightLimits EnglishWrittenLanguage
+"(&%handrailHeightLimits ?CODE ?MIN ?MAX) means that the &%BuildingCode ?CODE
+requires the &%distance from a &%Handrail down to the &%StairTreads below it
+to be at least ?MIN and at most ?MAX.  A handrail outside those limits does
+not conform (&%conforms) to the code. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage handrailHeightLimits "handrail height limits")
+
+(=>
+  (and
+    (handrailHeightLimits ?C ?MIN ?MAX)
+    (instance ?MIN LengthMeasure)
+    (equal ?MIN
+      (MeasureFn ?A ?U))
+    (instance ?MAX LengthMeasure)
+    (equal ?MAX
+      (MeasureFn ?B ?U))
+    (instance ?H Handrail)
+    (instance ?T StairTread)
+    (distance ?H ?T ?D)
+    (instance ?D LengthMeasure)
+    (equal ?D
+      (MeasureFn ?N ?U))
+    (or
+      (lessThan ?N ?A)
+      (greaterThan ?N ?B)))
+  (not
+    (conforms ?H ?C)))
 
 ;; ---------------------------------------------------------------------------
 ;; Lath

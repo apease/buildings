@@ -16,7 +16,7 @@ asphalt roll roofing	new	RollRoofing	RoofingMaterial	BuildingMaterials.kif
 asphalt shingle	new	AsphaltShingle	Shingle	BuildingMaterials.kif	batch 6; an Asphalt part; service life 12 to 30 years
 australian	skip-noise
 bamboo	check-sense	Bamboo			Food.kif Bamboo is the plant; material use needs a substance term
-baseboard	new	Baseboard	Molding	BuildingComponents.kif	not ArtWork
+baseboard	new	Baseboard	Molding	BuildingComponents.kif	batch 9; meets a Wall and a Floor; not ArtWork
 bay window	new	BayWindow	Window	BuildingComponents.kif	batch 8; a window between two others
 biocomposite	new	Biocomposite	CompositeMaterial	BuildingMaterials.kif
 bookcase	new	Bookcase	Furniture	BuildingComponents.kif	relate Shelf
@@ -33,10 +33,10 @@ carpentry	skip-process	Carpentry			existing process
 carpet	new	Carpet	FloorCovering	BuildingComponents.kif	batch 7; also a Fabric; possibly a Wool part or Plastic; likely fixed to a room floor
 case-building products	skip-abstract				grouping heading
 casement	new	CasementWindow	Window	BuildingComponents.kif
-casing	new	DoorCasing	Molding	BuildingComponents.kif	not CartridgeCase
+casing	new	DoorCasing	Molding	BuildingComponents.kif	batch 9; around a Doorway or Window; not CartridgeCase
 cement render	new	CementRender	Mixture	BuildingMaterials.kif	relate Stucco, Plaster
 ceramic tile	new	CeramicTile	Tile	BuildingMaterials.kif	batch 7; material Clay, heated
-chair rail	new	ChairRail	Molding	BuildingComponents.kif
+chair rail	new	ChairRail	Molding	BuildingComponents.kif	batch 9; purpose: keep chairs off the wall
 cinder block	alias	ConcreteBlock
 circuit breaker	reuse	CircuitBreaker
 clad	new	Cladding	Artifact	BuildingComponents.kif	part of BuildingEnvelope; termFormat siding
@@ -125,7 +125,7 @@ metal	reuse	Metal
 mezzanine	new	Mezzanine	BuildingLevel	BuildingComponents.kif
 millwork	new	ArchitecturalMillwork	WoodProduct	BuildingComponents.kif	SUMO Millwork is a NAICS attribute
 mineral wool	new	MineralWool	BuildingInsulation	BuildingMaterials.kif
-molding	new	Molding	Artifact	BuildingComponents.kif	termFormat trim, moulding
+molding	new	Molding	Artifact	BuildingComponents.kif	batch 9; covers the joint of two surfaces
 monk and nun	compositional	RoofTile
 mortar	new	MasonryMortar	Mixture	BuildingMaterials.kif	SUMO Mortar is a Weapon; disjoint; batch 2
 mosaic	new	Mosaic	ArtWork	BuildingComponents.kif	tile mosaic
@@ -155,7 +155,7 @@ purlin	new	Purlin	StructuralMember	BuildingComponents.kif	batch 5
 pvc	new	PolyvinylChloride	Plastic	BuildingMaterials.kif	not the disease sense
 quarry tile	new	QuarryTile	CeramicTile	BuildingMaterials.kif	batch 7; 1/2 to 3/4 in thick, any unit
 rafter	new	Rafter	StructuralMember	BuildingComponents.kif	batch 3
-railing	new	Railing	StationaryArtifact	BuildingComponents.kif	termFormat handrail
+railing	new	Railing	StationaryArtifact	BuildingComponents.kif	batch 9; a part that supports the rail; Handrail, Guardrail, Balustrade below it
 rammed earth	new	RammedEarth	Mixture	BuildingMaterials.kif
 rebar	new	Rebar	BuildingMaterial	BuildingMaterials.kif	batch 2; redefined here from legacy Steel.kif (bar object, not a Steel subclass)
 red cedar	skip-species				wood species
@@ -618,3 +618,8 @@ casement window	new	CasementWindow	Window	BuildingComponents.kif	batch 8; sash o
 double-hung window	new	DoubleHungWindow	Window	BuildingComponents.kif	batch 8; two sashes, one above the other, slide
 window sash	new	WindowSash	Artifact	BuildingComponents.kif	batch 8; holds the Glass; possibly vinyl
 garage door	new	GarageDoor	Door	BuildingComponents.kif	batch 8; part of a Garage; purpose: an Automobile passes
+handrail	new	Handrail	Railing	BuildingComponents.kif	batch 9; banister; code height limits via handrailHeightLimits
+guardrail	new	Guardrail	Railing	BuildingComponents.kif	batch 9
+baluster	new	Baluster	StructuralMember	BuildingComponents.kif	batch 9; spindle
+balustrade	new	Balustrade	Railing	BuildingComponents.kif	batch 9
+handrail height limits	new	handrailHeightLimits		BuildingComponents.kif	batch 9; relation BuildingCode, min and max LengthMeasure

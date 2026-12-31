@@ -1,5 +1,32 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 17:09:57.779780635 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 18:21:08.703067061 -0800
+@@ -14943,7 +14943,7 @@
+ 02783708 06 n 01 balmoral 1 001 @ 04199027 n 0000 | a sturdy laced walking shoe &%Shoe+
+ 02783790 06 n 01 balsam 0 002 @ 03845550 n 0000 + 02658412 a 0101 | an ointment containing a fragrant resin &%Mixture+
+ 02783900 06 n 02 balsa_raft 0 Kon_Tiki 0 001 @ 04045397 n 0000 | a light raft made of balsa &%WaterVehicle+
+-02783994 06 n 01 baluster 0 002 @ 04359589 n 0000 #p 02788148 n 0000 | one of a number of closely spaced supports for a railing &%Device+
++02783994 06 n 01 baluster 0 002 @ 04359589 n 0000 #p 02788148 n 0000 | one of a number of closely spaced supports for a railing &%Baluster=
+ 02784124 06 n 01 banana_boat 0 001 @ 02965300 n 0000 | a ship designed to transport bananas &%CargoShip+
+ 02784218 06 n 01 band 0 020 @ 04339291 n 0000 ~ 02738449 n 0000 ~ 02739427 n 0000 ~ 02767815 n 0000 ~ 02827148 n 0000 ~ 03068181 n 0000 ~ 03068486 n 0000 ~ 03421117 n 0000 ~ 03438071 n 0000 ~ 03502042 n 0000 ~ 03506028 n 0000 ~ 03533972 n 0000 ~ 04116098 n 0000 ~ 04333500 n 0000 ~ 04369618 n 0000 ~ 04369732 n 0000 ~ 04556204 n 0000 ~ 04570680 n 0000 ~ 04607398 n 0000 ~ 04607532 n 0000 | a thin flat strip of flexible material that is worn around the body or one of the limbs (especially to decorate the body) &%Clothing+
+ 02784732 06 n 03 band 1 banding 0 stripe 0 008 @ 02681518 n 0000 #p 03419014 n 0000 + 01790807 a 0302 + 01273263 v 0301 ~ 03030262 n 0000 ~ 03498316 n 0000 ~ 03814528 n 0000 ~ 03943714 n 0000 | an adornment consisting of a strip of a contrasting color or material &%Fabric+
+@@ -14966,7 +14966,7 @@
+ 02787622 06 n 01 banjo 0 002 @ 04338517 n 0000 %p 03341297 n 0000 | a stringed instrument of the guitar family that has long neck and circular body &%StringInstrument+
+ 02787772 06 n 02 bank 0 bank_building 0 005 @ 03177349 n 0000 + 02343374 v 0101 + 02343056 v 0101 + 02310855 v 0102 %p 04523831 n 0000 | a building in which the business of banking transacted; "the bank is on the corner of Nassau and Witherspoon" &%Building+
+ 02788021 06 n 02 banner 0 streamer 0 001 @ 03354903 n 0000 | long strip of cloth or paper used for decoration or advertising &%Fabric+
+-02788148 06 n 05 bannister 0 banister 0 balustrade 0 balusters 0 handrail 0 004 @ 02796623 n 0000 #p 02777734 n 0000 %p 02783994 n 0000 %p 04047401 n 0000 | a railing at the side of a staircase or balcony to prevent people from falling &%Handle+
++02788148 06 n 05 bannister 0 banister 0 balustrade 0 balusters 0 handrail 0 004 @ 02796623 n 0000 #p 02777734 n 0000 %p 02783994 n 0000 %p 04047401 n 0000 | a railing at the side of a staircase or balcony to prevent people from falling &%Handrail=
+ 02788386 06 n 01 banquette 0 001 @ 02828884 n 0000 | an upholstered bench &%Bench+
+ 02788462 06 n 02 banyan 0 banian 0 001 @ 03589791 n 0000 | a loose fitting jacket; originally worn in India &%Coat+
+ 02788572 06 n 04 baptismal_font 0 baptistry 0 baptistery 0 font 0 001 @ 02801525 n 0000 | bowl for baptismal water &%Artifact+
+@@ -15035,7 +15035,7 @@
+ 02799593 06 n 03 baseball_diamond 0 diamond 0 infield 0 009 @ 08673395 n 0000 #p 02780916 n 0000 ;c 00471613 n 0000 + 10205457 n 0301 ! 03859717 n 0301 %p 02797881 n 0000 %p 02810270 n 0000 %p 03792334 n 0000 %p 04204619 n 0000 | the area of a baseball field that is enclosed by 3 bases and home plate &%LandArea+
+ 02799897 06 n 01 baseball_equipment 0 013 @ 04285146 n 0000 ;c 00471613 n 0000 ~ 02797881 n 0000 ~ 02799071 n 0000 ~ 02799175 n 0000 ~ 02800213 n 0000 ~ 02811059 n 0000 ~ 02811204 n 0000 ~ 02811350 n 0000 ~ 02983189 n 0000 ~ 03792334 n 0000 ~ 03942397 n 0000 ~ 04110281 n 0000 | equipment used in playing baseball &%Device+
+ 02800213 06 n 04 baseball_glove 0 glove 1 baseball_mitt 0 mitt 0 001 @ 02799897 n 0000 | the handwear used by fielders in playing baseball &%Glove+
+-02800354 06 n 03 baseboard 0 mopboard 0 skirting_board 0 001 @ 03780392 n 0000 | a molding covering the joint formed by a wall and the floor &%ArtWork+
++02800354 06 n 03 baseboard 0 mopboard 0 skirting_board 0 001 @ 03780392 n 0000 | a molding covering the joint formed by a wall and the floor &%Baseboard=
+ 02800497 06 n 02 basement 0 cellar 0 002 @ 03365991 n 0000 ~ 02991950 n 0000 | the lowermost portion of a structure partly or wholly below ground level; often used for storage &%Basement+
+ 02800675 06 n 01 basement 1 001 @ 04360501 n 0000 | the ground floor facade or interior in Renaissance architecture &%StationaryArtifact+
+ 02800793 06 n 02 basic 0 staple 0 002 @ 03076708 n 0000 ;u 06295235 n 0000 | (usually plural) a necessary commodity for which demand is constant &%Product+
 @@ -15120,7 +15120,7 @@
  02812949 06 n 01 bayonet 0 002 @ 03624134 n 0000 + 01231980 v 0101 | a knife that can be fixed to the end of a rifle and used as a weapon &%Weapon+
  02813089 06 n 01 Bayonne_Bridge 0 002 @i 04311004 n 0000 #p 09113207 n 0000 | a steel arch bridge connecting New Jersey and Staten Island at Bayonne, New Jersey &%StationaryArtifact+
@@ -29,6 +56,15 @@
  02976552 06 n 01 casern 0 001 @ 02794779 n 0000 | military barracks in a garrison town &%Building+
  02976641 06 n 03 case_shot 0 canister 1 canister_shot 0 002 @ 02703275 n 0000 %p 04205759 n 0000 | a metallic cylinder packed with shot and used as ammunition in a firearm &%Device+
  02976815 06 n 01 cash_bar 0 001 @ 02789487 n 0000 | a counter at a large party where you can purchase drinks by the glass &%Corporation+
+@@ -16129,7 +16129,7 @@
+ 02977058 06 n 07 cash_machine 0 cash_dispenser 0 automated_teller_machine 0 automatic_teller_machine 0 automated_teller 0 automatic_teller 0 ATM 0 001 @ 03699975 n 0000 | an unattended machine (outside some banks) that dispenses money when a personal coded card is used &%ATMMachine=
+ 02977330 06 n 01 cashmere 0 001 @ 03309808 n 0000 | a soft fabric made from the wool of the Cashmere goat &%Fabric+
+ 02977438 06 n 02 cash_register 0 register 2 002 @ 02976939 n 0000 %p 02679257 n 0000 | a cashbox with an adding machine to register transactions; used in shops to add up the bill &%SafeContainer+
+-02977619 06 n 02 casing 0 case 7 003 @ 03391770 n 0000 #p 03224032 n 0000 #p 04587648 n 0000 | the enclosing frame around a door or window opening; "the casings had rotted away and had to be replaced" &%Artifact+
++02977619 06 n 02 casing 0 case 7 003 @ 03391770 n 0000 #p 03224032 n 0000 #p 04587648 n 0000 | the enclosing frame around a door or window opening; "the casings had rotted away and had to be replaced" &%DoorCasing=
+ 02977822 06 n 01 casing 2 002 @ 03122748 n 0000 #p 03971422 n 0000 | the outermost covering of a pneumatic tire &%Artifact+
+ 02977936 06 n 02 casino 0 gambling_casino 0 001 @ 03413428 n 0000 | a public building for gambling and entertainment &%Casino=
+ 02978055 06 n 02 casket 0 jewel_casket 0 002 @ 02883344 n 0000 + 01599539 v 0101 | small and often ornate box for holding jewels or other valuables &%Box+
 @@ -16461,7 +16461,7 @@
  03031422 06 n 03 cigar_lighter 0 cigarette_lighter 0 pocket_lighter 0 001 @ 03666591 n 0000 | a lighter for cigars or cigarettes &%Device+
  03031553 06 n 02 cimetidine 0 Tagamet 0 003 @ 03522239 n 0000 @ 14778019 n 0000 ;u 06845599 n 0201 | a drug (trade name Tagamet) used to treat peptic ulcers by decreasing the secretion of stomach acid &%Antacid+
@@ -155,6 +191,15 @@
  03646296 06 n 01 lathe 0 006 @ 04184435 n 0000 ~ 02829510 n 0000 %p 02969010 n 0000 %p 03027250 n 0000 %p 03490449 n 0000 %p 03490649 n 0000 | machine tool for shaping metal or wood; the workpiece turns about a horizontal axis against a fixed tool &%Lathe=
  03646546 06 n 02 lathi 0 lathee 0 001 @ 03053474 n 0000 | club consisting of a heavy stick (often bamboo) bound with iron; used by police in India &%Weapon+
  03646695 06 n 01 Latin_cross 0 001 @ 03135152 n 0000 | a cross with the lowest arm being longer than the others &%Artifact+
+@@ -20856,7 +20856,7 @@
+ 03779884 06 n 02 moldboard 0 mouldboard 0 002 @ 04569520 n 0000 #p 03780047 n 0000 | wedge formed by the curved part of a steel plow blade that turns the furrow &%EngineeringComponent+
+ 03780047 06 n 02 moldboard_plow 0 mouldboard_plough 0 006 @ 03967562 n 0000 %p 03073384 n 0000 %p 03640456 n 0000 ~ 03677766 n 0000 %p 03779884 n 0000 %p 03967788 n 0000 | plow that has a moldboard &%Device+
+ 03780247 06 n 03 molding 0 moulding 0 border 1 002 @ 03264542 n 0000 #p 03931765 n 0000 | a decorative recessed or relieved surface on an edge &%ArtWork+
+-03780392 06 n 02 molding 1 moulding 1 017 @ 03169390 n 0000 ~ 02713835 n 0000 ~ 02734994 n 0000 ~ 02800354 n 0000 ~ 02815237 n 0000 ~ 02987706 n 0000 ~ 03090598 n 0000 ~ 03111177 n 0000 ~ 03156990 n 0000 ~ 03266195 n 0000 ~ 03448491 n 0000 ~ 03866721 n 0000 ~ 04035634 n 0000 ~ 04087290 n 0000 ~ 04347004 n 0000 ~ 04361801 n 0000 ~ 04458299 n 0000 | a decorative strip used for ornamentation or finishing &%ArtWork+
++03780392 06 n 02 molding 1 moulding 1 017 @ 03169390 n 0000 ~ 02713835 n 0000 ~ 02734994 n 0000 ~ 02800354 n 0000 ~ 02815237 n 0000 ~ 02987706 n 0000 ~ 03090598 n 0000 ~ 03111177 n 0000 ~ 03156990 n 0000 ~ 03266195 n 0000 ~ 03448491 n 0000 ~ 03866721 n 0000 ~ 04035634 n 0000 ~ 04087290 n 0000 ~ 04347004 n 0000 ~ 04361801 n 0000 ~ 04458299 n 0000 | a decorative strip used for ornamentation or finishing &%Molding=
+ 03780799 06 n 01 moleskin 0 001 @ 03309808 n 0000 | a durable cotton fabric with a velvety nap &%Fabric+
+ 03780896 06 n 02 molindone 0 Moban 0 002 @ 03713736 n 0000 ;u 06845599 n 0201 | antipsychotic drug (trade name Moban) used in the treatment of schizophrenia &%Antipsychotic+
+ 03781055 06 n 03 Molotov_cocktail 0 petrol_bomb 0 gasoline_bomb 0 001 @ 03565565 n 0000 | a crude incendiary bomb made of a bottle filled with flammable liquid and fitted with a rag wick &%MolotovCocktail=
 @@ -21588,7 +21588,7 @@
  03900509 06 n 01 paved_surface 0 008 @ 03536348 n 0000 ~ 02731123 n 0000 ~ 03900750 n 0000 ~ 04097527 n 0000 ~ 04120842 n 0000 ~ 04229195 n 0000 ~ 04394630 n 0000 ~ 04396466 n 0000 | a level horizontal surface covered with paving material &%Region+
  03900750 06 n 02 pavement 0 paving 0 008 @ 03900509 n 0000 #s 04096066 n 0000 #s 04334599 n 0000 #s 04215402 n 0000 + 01267098 v 0201 + 01267098 v 0101 ~ 03149531 n 0000 %s 03901074 n 0000 | the paved surface of a thoroughfare &%Region+
@@ -191,6 +236,15 @@
  04045787 06 n 01 raft_foundation 0 001 @ 03387016 n 0000 | a foundation (usually on soft ground) consisting of an extended layer of reinforced concrete &%StationaryArtifact+
  04045941 06 n 05 rag 0 shred 0 tag 1 tag_end 0 tatter 0 003 @ 03932670 n 0000 + 01573891 v 0201 ~ 03942397 n 0000 | a small piece of cloth or paper &%Fabric+
  04046091 06 n 01 ragbag 0 001 @ 02773037 n 0000 | a bag in which rags are kept &%Bag+
+@@ -22449,7 +22449,7 @@
+ 04046974 06 n 01 rail_fence 0 003 @ 03327234 n 0000 %p 04282872 n 0000 ~ 04604644 n 0000 | a fence (usually made of split logs laid across each other at an angle) &%Fence+
+ 04047139 06 n 01 railhead 0 001 @ 04329190 n 0000 | a railroad depot in a theater of operations where military supplies are unloaded for distribution &%Warehouse+
+ 04047291 06 n 01 railhead 1 001 @ 08566028 n 0000 | the end of the completed track on an unfinished railway &%Railhead=
+-04047401 06 n 02 railing 0 rail 2 013 @ 02796623 n 0000 #p 02788148 n 0000 + 02031430 v 0201 + 02330407 v 0201 + 02711543 v 0201 + 02711543 v 0101 + 02330407 v 0101 + 02031430 v 0101 ~ 02789770 n 0000 ~ 03334667 n 0000 %p 03653975 n 0000 ~ 04127395 n 0000 ~ 04383923 n 0000 | a barrier consisting of a horizontal bar and supports &%Handle+
++04047401 06 n 02 railing 0 rail 2 013 @ 02796623 n 0000 #p 02788148 n 0000 + 02031430 v 0201 + 02330407 v 0201 + 02711543 v 0201 + 02711543 v 0101 + 02330407 v 0101 + 02031430 v 0101 ~ 02789770 n 0000 ~ 03334667 n 0000 %p 03653975 n 0000 ~ 04127395 n 0000 ~ 04383923 n 0000 | a barrier consisting of a horizontal bar and supports &%Railing=
+ 04047733 06 n 01 railing 1 001 @ 03729951 n 0000 | material for making rails or rails collectively &%Device+
+ 04047834 06 n 01 railroad_bed 0 002 @ 02819697 n 0000 #p 03671272 n 0000 | a bed on which railroad track is laid &%Region+
+ 04047949 06 n 01 railroad_flat 0 001 @ 02726305 n 0000 | an apartment whose rooms are all in a line with doors between them &%ApartmentUnit+
 @@ -22719,7 +22719,7 @@
  04094250 06 n 01 ripping_bar 0 002 @ 03659292 n 0000 %p 04094438 n 0000 | a steel lever with one end formed into a ripping chisel and the other a gooseneck with a claw for pulling nails &%Lever+
  04094438 06 n 01 ripping_chisel 0 002 @ 03020692 n 0000 #p 04094250 n 0000 | a long chisel with a slightly bent cutting end; used for heavy prying or cleaning mortises &%CuttingDevice+
@@ -218,6 +272,15 @@
  04118538 06 n 01 rugby_ball 0 001 @ 02778669 n 0000 | inflated oval ball used in playing rugby &%RugbyBall=
  04118635 06 n 01 ruin 0 003 @ 02913152 n 0000 + 00578993 v 0101 + 01566490 v 0101 | a ruined building; "they explored several Roman ruins" &%Building+
  04118776 06 n 02 rule 0 ruler 0 007 @ 03735637 n 0000 + 01690020 v 0201 + 01690020 v 0101 ~ 02967081 n 0000 ~ 03380647 n 0000 ~ 03753514 n 0000 ~ 04611916 n 0000 | measuring stick consisting of a strip of wood or metal or plastic with a straight edge that is used for drawing straight lines and measuring lengths &%Ruler+
+@@ -22923,7 +22923,7 @@
+ 04126980 06 n 02 safety_match 0 book_matches 0 001 @ 03728437 n 0000 | a paper match that strikes only on a specially prepared surface &%MatchDevice+
+ 04127117 06 n 01 safety_net 0 001 @ 03819595 n 0000 | a large strong net to catch circus acrobats who fall or jump from a trapeze &%Fabric+
+ 04127249 06 n 01 safety_pin 0 001 @ 03940256 n 0000 | a pin in the form of a clasp; has a guard so the point of the pin will not stick the user &%Device+
+-04127395 06 n 02 safety_rail 0 guardrail 0 001 @ 04047401 n 0000 | a railing placed alongside a stairway or road for safety &%Artifact+
++04127395 06 n 02 safety_rail 0 guardrail 0 001 @ 04047401 n 0000 | a railing placed alongside a stairway or road for safety &%Guardrail=
+ 04127521 06 n 01 safety_razor 0 001 @ 04057047 n 0000 | a razor with a guard to prevent deep cuts in the skin &%CuttingDevice+
+ 04127633 06 n 05 safety_valve 0 relief_valve 0 escape_valve 0 escape_cock 0 escape 0 002 @ 04519153 n 0000 @ 04072193 n 0000 | a valve in a container in which pressure can build up (as a steam boiler); it opens automatically when the pressure reaches a dangerous level &%ReliefValve=
+ 04127904 06 n 04 sail 0 canvas 3 canvass 3 sheet 4 019 @ 03932670 n 0000 #p 04128837 n 0000 + 01945516 v 0101 + 01846658 v 0101 ~ 02782602 n 0000 ~ 03137473 n 0000 ~ 03381776 n 0000 ~ 03383099 n 0000 %p 03458961 n 0000 ~ 03505383 n 0000 ~ 03712337 n 0000 ~ 03712981 n 0000 ~ 04000998 n 0000 ~ 04115802 n 0000 ~ 04139642 n 0000 ~ 04233027 n 0000 ~ 04292080 n 0000 ~ 04454792 n 0000 ~ 04455652 n 0000 | a large piece of fabric (usually canvas fabric) by means of which wind is used to propel a sailing vessel &%Sail=
 @@ -22979,11 +22979,11 @@
  04136045 06 n 01 sarcophagus 0 001 @ 03064758 n 0000 | a stone coffin (usually bearing sculpture or inscriptions) &%Artifact+
  04136161 06 n 02 sari 0 saree 0 001 @ 03236735 n 0000 | a dress worn primarily by Hindu women; consists of several yards of light material that is draped around the body &%Dress+
