@@ -69,13 +69,13 @@ drip edge	new	DripEdge	EngineeringComponent	BuildingComponents.kif	low priority
 dropped ceiling	new	DroppedCeiling	Ceiling	BuildingComponents.kif
 dutch roof tiles	compositional	RoofTile
 electrical connector	new	ElectricalConnector	EngineeringComponent	BuildingComponents.kif	ElectricalPlug becomes a subclass
-electrical wiring	new	ElectricalWiring	ElectricalCircuit	BuildingComponents.kif	building wiring
+electrical wiring	new	ElectricalWiring	PhysicalSystem	BuildingComponents.kif	batch 11; parent PhysicalSystem (ElectricalCircuit in engineering.kif is a device)
 elevator	reuse	Elevator
 engineered wood	new	EngineeredWood	WoodProduct	BuildingMaterials.kif
 england	skip-noise
 epdm	alias	EPDMRubber
 epdm rubber	new	EPDMRubber	SyntheticRubber	BuildingMaterials.kif	low priority
-escalator	new	Escalator	TransportationDevice	BuildingComponents.kif	sibling of Elevator
+escalator	new	Escalator	TransportationDevice	BuildingComponents.kif	batch 11; disjoint from Elevator
 estuary	skip-noise
 expanded polystyrene	new	ExpandedPolystyrene	Polystyrene	BuildingMaterials.kif	batch 10; also BuildingInsulation; not a VaporBarrier
 extruded polystyrene	new	ExtrudedPolystyrene	Polystyrene	BuildingMaterials.kif
@@ -108,7 +108,7 @@ hempcrete	new	Hempcrete	CompositeMaterial	BuildingMaterials.kif	relate HempFiber
 hollow-core slab	new	HollowCoreSlab	StructuralMember	BuildingComponents.kif	precast; low priority
 house painting	skip-process	Painting
 housewrap	new	Housewrap	Artifact	BuildingMaterials.kif	batch 10; disjoint from BuildingInsulation and VaporBarrier
-hvac	new	HVACSystem	PhysicalSystem	BuildingComponents.kif	relate CentralHeatingSystem, AirConditioner
+hvac	new	HVACSystem	PhysicalSystem	BuildingComponents.kif	batch 11; systemPart a heater or air conditioner; likely ducts
 i-beam	new	IBeam	Beam	BuildingComponents.kif	batch 5; likely StructuralSteel
 ice and water shield	alias	Underlayment
 igbo	skip-noise
@@ -143,7 +143,7 @@ plank	new	Plank	Lumber	BuildingMaterials.kif	batch 5; thickness over 1.5 in and 
 plaster	new	Plaster	Mixture	BuildingMaterials.kif	batch 4
 plastic	reuse	Plastic
 plastic laminate	new	PlasticLaminate	Plastic	BuildingMaterials.kif
-plumbing	new	PlumbingSystem	PhysicalSystem	BuildingComponents.kif	relate Toilet, Faucet, Pipe
+plumbing	new	PlumbingSystem	PhysicalSystem	BuildingComponents.kif	batch 11; systemPart pipes and fixtures
 plywood	new	Plywood	EngineeredWood	BuildingMaterials.kif
 polyester	new	Polyester	Plastic	BuildingMaterials.kif
 polyisocyanurate	new	Polyisocyanurate	Plastic	BuildingMaterials.kif	insulation board; low priority
@@ -251,7 +251,7 @@ slate	new	Slate	Rock	BuildingMaterials.kif	batch 6; slate shingles last at least
 granite	new	Granite	Rock	BuildingMaterials.kif	coverage-check gap
 limestone	new	Limestone	Rock	BuildingMaterials.kif	coverage-check gap
 sandstone	new	Sandstone	Rock	BuildingMaterials.kif	coverage-check gap
-pipe	new	Pipe	Tube	BuildingComponents.kif	check Tube exists; coverage-check gap
+pipe	new	Pipe	Tube	BuildingComponents.kif	batch 11; related to Pipeline (a Transitway); galvanized steel pipe life 30 to 50 years
 building code	new	BuildingCode	Policy	BuildingComponents.kif	batch 3; policyOwner Government gives property Law; limits via maximumStepRise, conforms and confersNorm
 gypsum	new	Gypsum	Mineral	BuildingMaterials.kif	batch 4; redefined from legacy Cement.kif under Mineral (was CompoundSubstance)
 pound per square inch	new	PoundForcePerSquareInch	CompositeUnitOfMeasure	BuildingMaterials.kif	instance, not subclass; psi for concrete-strength unit tests; batch 2
@@ -627,3 +627,9 @@ glass wool	new	GlassWool	BuildingInsulation	BuildingMaterials.kif	batch 10; fibe
 vapor barrier	new	VaporBarrier	BuildingMaterial	BuildingMaterials.kif	batch 10; likely Plastic
 r-value	new	ThermalResistanceMeasure	FunctionQuantity	BuildingMaterials.kif	batch 10; units SquareMeterKelvinPerWatt and SquareFootFahrenheitHourPerBTU (x 0.176)
 thermal resistance	new	thermalResistance		BuildingMaterials.kif	batch 10; relation; code minimum via minimumThermalResistance
+plumbing fixture	new	PlumbingFixture	Device	BuildingComponents.kif	batch 11; Toilet, Shower and BathTub now under it
+sink	new	Sink	PlumbingFixture	BuildingComponents.kif	batch 11; WashBasin now under it; has a Faucet (engineering.kif)
+bathtub	reuse	BathTub			batch 11; Mid-level BathTub, now a PlumbingFixture
+trap	new	PlumbingTrap	Pipe	BuildingComponents.kif	batch 11; P-trap; not TrapOrCage
+duct	new	Duct	Tube	BuildingComponents.kif	batch 11; likely GalvanizedSteel
+galvanized steel	new	GalvanizedSteel	Steel	BuildingMaterials.kif	batch 11; zinc superficial part

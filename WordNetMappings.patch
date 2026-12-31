@@ -1,5 +1,5 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 20:20:04.483621114 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 21:13:46.901898740 -0800
 @@ -14943,7 +14943,7 @@
  02783708 06 n 01 balmoral 1 001 @ 04199027 n 0000 | a sturdy laced walking shoe &%Shoe+
  02783790 06 n 01 balsam 0 002 @ 03845550 n 0000 + 02658412 a 0101 | an ointment containing a fragrant resin &%Mixture+
@@ -110,6 +110,24 @@
  03227317 06 n 01 double_knit 0 001 @ 03625355 n 0000 | a knit fabric similar to jersey that is made with two sets of needles producing a double thickness joined by interlocking stitches &%Fabric+
  03227505 06 n 04 double-prop 0 double-propeller_plane 0 twin-prop 0 twin-propeller-plane 0 001 @ 04012084 n 0000 | a propeller plane with an engine that drives two propellers in opposite directions (for stability) &%PropellerPlane+
  03227721 06 n 01 doubler 0 001 @ 03277771 n 0000 | an electronic device that doubles the voltage or the frequency of an input signal &%ElectricDevice+
+@@ -17756,7 +17756,7 @@
+ 03253071 06 n 01 duck 0 001 @ 03309808 n 0000 | a heavy cotton fabric of plain weave; used for clothing and tents &%Fabric+
+ 03253187 06 n 01 duckboard 0 001 @ 02858179 n 0000 | a boardwalk laid across muddy ground &%StationaryArtifact+
+ 03253279 06 n 01 duckpin 0 001 @ 02882647 n 0000 | a bowling pin that is short and squat by comparison with a tenpin &%GamePiece+
+-03253398 06 n 01 duct 0 003 @ 03089014 n 0000 ~ 02689961 n 0000 ~ 02690941 n 0000 | an enclosed conduit for a fluid &%Device+
++03253398 06 n 01 duct 0 003 @ 03089014 n 0000 ~ 02689961 n 0000 ~ 02690941 n 0000 | an enclosed conduit for a fluid &%Duct=
+ 03253516 06 n 01 duct_tape 0 001 @ 02680337 n 0000 | a wide silvery adhesive tape intended to seal joints in sheet metal duct work but having many other uses; "duct tape holds the world together" &%Tape+
+ 03253714 06 n 01 dudeen 0 001 @ 03039618 n 0000 | a clay pipe with a short stem &%SmokingPipe+
+ 03253796 06 n 02 duffel 0 duffle 0 001 @ 03309808 n 0000 | a coarse heavy woolen fabric &%Fabric+
+@@ -17987,7 +17987,7 @@
+ 03295140 06 n 01 erection 0 002 @ 04341686 n 0000 + 01661243 v 0102 | a structure that has been erected &%Building=
+ 03295246 06 n 01 Erlenmeyer_flask 0 001 @ 03359566 n 0000 | a conical flask with a wide base and narrow neck &%Bottle+
+ 03295357 06 n 06 erythromycin 0 Erythrocin 0 E-Mycin 0 Ethril 0 Ilosone 0 Pediamycin 0 006 @ 02716866 n 0000 ;u 06845599 n 0601 ;u 06845599 n 0501 ;u 06845599 n 0401 ;u 06845599 n 0301 ;u 06845599 n 0201 | an antibiotic (trade name Erythrocin or E-Mycin or Ethril or Ilosone or Pediamycin) obtained from the actinomycete Streptomyces erythreus; effective against many Gram-positive bacteria and some Gram-negative &%Erythromycin=
+-03295773 06 n 03 escalator 0 moving_staircase 0 moving_stairway 0 001 @ 04298308 n 0000 | a stairway whose steps move continuously on a circulating belt &%Device+
++03295773 06 n 03 escalator 0 moving_staircase 0 moving_stairway 0 001 @ 04298308 n 0000 | a stairway whose steps move continuously on a circulating belt &%Escalator=
+ 03295928 06 n 01 escape_hatch 0 003 @ 03499142 n 0000 #p 04347754 n 0000 #p 02691156 n 0000 | hatchway that provides a means of escape in an emergency &%Device+
+ 03296081 06 n 01 escapement 0 003 @ 03736970 n 0000 #p 04437953 n 0000 %p 03296217 n 0000 | mechanical device that regulates movement &%EngineeringComponent+
+ 03296217 06 n 01 escape_wheel 0 002 @ 03430551 n 0000 #p 03296081 n 0000 | gear that engages a rocking lever &%Gear+
 @@ -18178,7 +18178,7 @@
  03330947 06 n 02 fetter 0 hobble 0 003 @ 04181228 n 0000 + 01289633 v 0202 + 01288052 v 0101 | a shackle for the ankles or feet &%Device+
  03331077 06 n 02 fez 0 tarboosh 0 001 @ 02954340 n 0000 | a felt cap (usually red) for a man; shaped like a flat-topped cone with a tassel that hangs from the crown &%Hat+
@@ -209,6 +227,15 @@
  03901229 06 n 03 pavior 0 paviour 0 paving_machine 0 001 @ 03699975 n 0000 | a machine for laying pavement &%Machine+
  03901338 06 n 02 pavis 0 pavise 0 002 @ 04192698 n 0000 ;c 15259284 n 0000 | (Middle Ages) a large heavy oblong shield protecting the whole body; originally carried but sometimes set up in permanent position &%Shield+
  03901548 06 n 04 pawl 0 detent 0 click 0 dog 0 002 @ 02982790 n 0000 #p 04055180 n 0000 | a hinged catch that fits into a notch of a ratchet to move a wheel forward or prevent it from moving backward &%EngineeringComponent+
+@@ -21853,7 +21853,7 @@
+ 03944138 06 n 02 pinwheel 1 pinwheel_wind_collector 0 001 @ 03964744 n 0000 | a toy consisting of vanes of colored paper or plastic that is pinned to a stick and spins when it is pointed into the wind &%Toy+
+ 03944341 06 n 01 pinwheel 2 001 @ 04574999 n 0000 | a wheel that has numerous pins that are set at right angles to its rim; "he spun the pinwheel and it stopped with the pointer on `Go'" &%Artifact+
+ 03944530 06 n 01 pin_wrench 0 001 @ 04606574 n 0000 | a wrench that has a projecting pin that fits into a socket on the object to be turned &%Wrench+
+-03944672 06 n 03 pipe 0 pipage 0 piping 0 020 @ 04493505 n 0000 + 01950295 v 0301 + 01950295 v 0201 + 01950295 v 0101 ~ 03017931 n 0000 ~ 03206158 n 0000 ~ 03231912 n 0000 ~ 03240482 n 0000 ~ 03268553 n 0000 ~ 03303510 n 0000 ~ 03401500 n 0000 ~ 03711145 n 0000 ~ 03717750 n 0000 ~ 03946325 n 0000 ~ 04094859 n 0000 ~ 04267985 n 0000 %p 04287153 n 0000 ~ 04302527 n 0000 ~ 04309925 n 0000 ~ 04385536 n 0000 | a long tube made of metal or plastic that is used to carry water or oil or gas etc. &%Pipeline+
++03944672 06 n 03 pipe 0 pipage 0 piping 0 020 @ 04493505 n 0000 + 01950295 v 0301 + 01950295 v 0201 + 01950295 v 0101 ~ 03017931 n 0000 ~ 03206158 n 0000 ~ 03231912 n 0000 ~ 03240482 n 0000 ~ 03268553 n 0000 ~ 03303510 n 0000 ~ 03401500 n 0000 ~ 03711145 n 0000 ~ 03717750 n 0000 ~ 03946325 n 0000 ~ 04094859 n 0000 ~ 04267985 n 0000 %p 04287153 n 0000 ~ 04302527 n 0000 ~ 04309925 n 0000 ~ 04385536 n 0000 | a long tube made of metal or plastic that is used to carry water or oil or gas etc. &%Pipe=
+ 03945167 06 n 02 pipe 1 tobacco_pipe 0 010 @ 04493505 n 0000 %p 02881397 n 0000 ~ 02897572 n 0000 ~ 02937614 n 0000 ~ 02941408 n 0000 ~ 03039618 n 0000 ~ 03533014 n 0000 ~ 03742416 n 0000 %p 03794957 n 0000 %p 04313771 n 0000 | a tube with a small bowl at one end; used for smoking tobacco &%SmokingPipe=
+ 03945459 06 n 01 tabor_pipe 0 001 @ 03355468 n 0000 | a small fipple flute that is played with the left hand while the right hand is free to beat a tabor &%WindInstrument+
+ 03945615 06 n 01 pipe 4 008 @ 04586932 n 0000 + 01727684 v 0101 ~ 02775483 n 0000 ~ 03006626 n 0000 ~ 03245724 n 0000 ~ 03343354 n 0000 ~ 03884397 n 0000 ~ 03950647 n 0000 | a tubular wind instrument &%WindInstrument+
 @@ -21925,7 +21925,7 @@
  03957315 06 n 01 planter 0 002 @ 03991062 n 0000 + 01567275 v 0101 | a decorative pot for house plants &%Container+
  03957420 06 n 03 plaster 0 adhesive_plaster 0 sticking_plaster 0 002 @ 02680337 n 0000 ~ 03121556 n 0000 | adhesive tape used in dressing wounds &%Mixture+
@@ -218,6 +245,17 @@
  03957991 06 n 01 plastering_trowel 0 001 @ 04489817 n 0000 | a trowel used to spread and smooth plaster &%HandTool+
  03958097 06 n 01 plastic_art 0 002 @ 02743547 n 0000 ~ 04157320 n 0000 | the arts of shaping or modeling; carving and sculpture &%FieldOfStudy+
  03958227 06 n 01 plastic_bag 0 002 @ 02773037 n 0000 ~ 02841063 n 0000 | a bag made of thin plastic material &%Bag+
+@@ -21985,8 +21985,8 @@
+ 03968581 06 n 01 plughole 0 002 @ 03526198 n 0000 ;r 08860123 n 0000 | a hole into which a plug fits (especially a hole where water drains away) &%Hole+
+ 03968728 06 n 03 plumb_bob 0 plumb 0 plummet 0 004 @ 02860239 n 0000 #p 03969627 n 0000 + 01487830 v 0201 + 00465634 v 0201 | the metal bob of a plumb line &%Artifact+
+ 03968886 06 n 02 plumber's_snake 0 auger 1 002 @ 04248010 n 0000 @ 03489162 n 0000 | a long flexible steel coil for dislodging stoppages in curved pipes &%HandTool+
+-03969041 06 n 02 plumbing 0 plumbing_system 0 002 @ 04516874 n 0000 %p 03969259 n 0000 | utility consisting of the pipes and fixtures for the distribution of water or gas in a building and for the disposal of sewage &%Device+
+-03969259 06 n 01 plumbing_fixture 0 008 @ 03354613 n 0000 #p 03969041 n 0000 ~ 03387815 n 0000 ~ 04208936 n 0000 ~ 04223580 n 0000 ~ 04446521 n 0000 ~ 04515991 n 0000 ~ 04559451 n 0000 | a fixture for the distribution and use of water in a building &%Device+
++03969041 06 n 02 plumbing 0 plumbing_system 0 002 @ 04516874 n 0000 %p 03969259 n 0000 | utility consisting of the pipes and fixtures for the distribution of water or gas in a building and for the disposal of sewage &%PlumbingSystem=
++03969259 06 n 01 plumbing_fixture 0 008 @ 03354613 n 0000 #p 03969041 n 0000 ~ 03387815 n 0000 ~ 04208936 n 0000 ~ 04223580 n 0000 ~ 04446521 n 0000 ~ 04515991 n 0000 ~ 04559451 n 0000 | a fixture for the distribution and use of water in a building &%PlumbingFixture=
+ 03969510 06 n 01 plumb_level 0 001 @ 02966786 n 0000 | a carpenter's level with a plumb line at right angles to it &%Device+
+ 03969627 06 n 02 plumb_line 0 perpendicular 1 004 @ 03106110 n 0000 ~ 03651947 n 0000 %p 03968728 n 0000 ~ 03969902 n 0000 | a cord from which a metal weight is suspended pointing directly to the earth's center of gravity; used to determine the vertical from a given point &%Device+
+ 03969902 06 n 01 plumb_rule 0 001 @ 03969627 n 0000 | a plumb line attached to a narrow board &%Device+
 @@ -21997,7 +21997,7 @@
  03970673 06 n 02 plutonium_trigger 0 plutonium_pit 0 002 @ 04483073 n 0000 #p 02753044 n 0000 | a steel or beryllium sphere containing plutonium 239 that triggers nuclear fission when compressed by explosives &%Device+
  03970884 06 n 01 ply 0 002 @ 03650173 n 0000 ;u 06307152 n 0000 | (usually in combinations) one of several layers of cloth or paper or wood as in plywood &%Object+
@@ -313,6 +351,15 @@
  04220250 06 n 01 silo 0 001 @ 04460130 n 0000 | a cylindrical tower used for storing silage &%Building+
  04220344 06 n 01 silo 1 002 @ 03763133 n 0000 ;c 08199025 n 0000 | military installation consisting of an underground structure where ballistic missiles can be stored and fired &%MilitaryInstallation+
  04220523 06 n 02 silver_medal 0 silver 1 001 @ 04487996 n 0000 | a trophy made of silver (or having the appearance of silver) that is usually awarded for winning second place in a competition &%Icon+
+@@ -23491,7 +23491,7 @@
+ 04223170 06 n 03 singlestick 0 fencing_stick 0 backsword 1 001 @ 04317420 n 0000 | a stick used instead of a sword for fencing &%Device+
+ 04223299 06 n 03 singlet 0 vest 0 undershirt 0 001 @ 04508163 n 0000 | a collarless men's undergarment for the upper part of the body &%Shirt+
+ 04223435 06 n 01 singleton 0 001 @ 03963982 n 0000 | the playing card that is the only card in a suit held in a bridge hand as initially dealt &%PlayingCard+
+-04223580 06 n 01 sink 0 004 @ 03969259 n 0000 %p 03232543 n 0000 ~ 03620889 n 0000 ~ 04553920 n 0000 | plumbing fixture consisting of a water basin fixed to a wall or floor and having a drainpipe &%WashBasin+
++04223580 06 n 01 sink 0 004 @ 03969259 n 0000 %p 03232543 n 0000 ~ 03620889 n 0000 ~ 04553920 n 0000 | plumbing fixture consisting of a water basin fixed to a wall or floor and having a drainpipe &%Sink=
+ 04223778 06 n 01 sinker 0 002 @ 04571088 n 0000 + 01989873 v 0101 | a weight that sinks (as to hold nets or fishing lines under water) &%Artifact+
+ 04223915 06 n 02 sinusoidal_projection 0 Sanson-Flamsteed_projection 0 001 @ 03293471 n 0000 | an equal-area map projection showing parallels and the equator as straight lines and other meridians as curved; used to map tropical latitudes &%Icon+
+ 04224155 06 n 02 siphon 0 syphon 0 003 @ 04493505 n 0000 + 01853542 v 0202 + 01613391 v 0101 | a tube running from the liquid in a vessel to a lower level outside the vessel so that atmospheric pressure forces the liquid through the tube &%Tube+
 @@ -24078,7 +24078,7 @@
  04314522 06 n 01 Sten_gun 0 002 @ 04347519 n 0000 ;r 08860123 n 0000 | a lightweight British submachine gun &%Gun+
  04314632 06 n 01 stenograph 0 001 @ 04505036 n 0000 | a machine for typewriting shorthand characters &%Device+
@@ -340,6 +387,15 @@
  04435378 06 n 01 tile 1 001 @ 03716327 n 0000 | game equipment consisting of a flat thin piece marked with characters and used in board games like Mah-Jong, Scrabble, etc. &%GamePiece+
  04435552 06 n 01 tile_cutter 0 001 @ 03154073 n 0000 | a cutter (tool for cutting) for floor tiles &%CuttingDevice+
  04435653 06 n 01 tile_roof 0 002 @ 04105068 n 0000 %p 04435180 n 0000 | a roof made of fired clay tiles &%Roof+
+@@ -25017,7 +25017,7 @@
+ 04474466 06 n 01 trap 0 015 @ 03183080 n 0000 ;c 00015388 n 0000 + 01480770 v 0101 %p 02776205 n 0000 ~ 03374570 n 0000 ~ 03680858 n 0000 ~ 03719826 n 0000 ~ 03794056 n 0000 ~ 03819994 n 0000 ~ 03949663 n 0000 ~ 03993878 n 0000 ~ 04056413 n 0000 ~ 04248851 n 0000 ~ 04311873 n 0000 ~ 04568557 n 0000 | a device in which something (usually an animal) can be caught and penned &%TrapOrCage+
+ 04474843 06 n 01 trap 1 001 @ 02968473 n 0000 | a light two-wheeled carriage &%UnpoweredVehicle+
+ 04474922 06 n 01 trap 3 001 @ 03736970 n 0000 | a device to hurl clay pigeons into the air for trapshooters &%Device+
+-04475032 06 n 01 trap 4 001 @ 03231912 n 0000 | drain consisting of a U-shaped section of drainpipe that holds liquid and so prevents a return flow of sewer gas &%Device+
++04475032 06 n 01 trap 4 001 @ 03231912 n 0000 | drain consisting of a U-shaped section of drainpipe that holds liquid and so prevents a return flow of sewer gas &%PlumbingTrap=
+ 04475195 06 n 01 trap-and-drain_auger 0 001 @ 04248010 n 0000 | a plumber's snake for clearing a trap and drain &%Device+
+ 04475309 06 n 01 trap_door 0 001 @ 03221720 n 0000 | a hinged or sliding door in a floor or ceiling &%Door+
+ 04475411 06 n 01 trapeze 0 001 @ 04371774 n 0000 | a swing used by circus acrobats &%RecreationOrExerciseDevice+
 @@ -25029,7 +25029,7 @@
  04476259 06 n 01 tray 0 009 @ 04060904 n 0000 ~ 02698244 n 0000 ~ 02936176 n 0000 ~ 03012159 n 0000 ~ 03558739 n 0000 ~ 03572205 n 0000 ~ 04131929 n 0000 ~ 04399046 n 0000 ~ 04501837 n 0000 | an open receptacle for holding or displaying or serving articles or food &%Tray=
  04476526 06 n 01 tray_cloth 0 001 @ 04380617 n 0000 | table linen consisting of a small cloth for a tray &%Fabric+
@@ -367,6 +423,15 @@
  04548280 06 n 01 wall_clock 0 001 @ 03046257 n 0000 | a clock mounted on a wall &%Clock+
  04548362 06 n 04 wallet 0 billfold 0 notecase 0 pocketbook 2 001 @ 02974697 n 0000 | a pocket-size case for holding papers and paper money &%Container+
  04548503 06 n 01 wall_panel 0 002 @ 03882611 n 0000 #p 04546855 n 0000 | paneling that forms part of a wall &%EngineeringComponent+
+@@ -25743,7 +25743,7 @@
+ 04595501 06 n 01 wire_recorder 0 001 @ 03707597 n 0000 | an early type of magnetic recorder using iron wire &%TapeRecorder+
+ 04595611 06 n 01 wire_stripper 0 001 @ 03489162 n 0000 | a hand tool used by electricians to remove insulation from the cut end of an insulated wire &%HandTool+
+ 04595762 06 n 02 wirework 0 grillwork 0 001 @ 03819595 n 0000 | mesh netting made of wires &%Artifact+
+-04595855 06 n 01 wiring 0 003 @ 03033362 n 0000 + 02354536 v 0101 ~ 03666238 n 0000 | a circuit of wires for the distribution of electricity &%ElectricalCircuit+
++04595855 06 n 01 wiring 0 003 @ 03033362 n 0000 + 02354536 v 0101 ~ 03666238 n 0000 | a circuit of wires for the distribution of electricity &%ElectricalWiring=
+ 04595998 06 n 01 wiring_diagram 0 001 @ 04145578 n 0000 | a schematic drawing of the wiring of an electrical system &%Icon+
+ 04596116 06 n 01 wishing_cap 0 001 @ 02954340 n 0000 | a magical cap that secures whatever one wishes for &%Hat+
+ 04596224 06 n 02 witch_hazel 0 wych_hazel 0 001 @ 03691128 n 0000 | lotion consisting of an astringent alcoholic solution containing an extract from the witch hazel plant &%BiologicallyActiveSubstance+
 @@ -36106,7 +36106,7 @@
  06667792 10 n 01 legal_code 0 007 @ 06667317 n 0000 ;c 08441203 n 0000 ~ 06534659 n 0000 ~ 06534918 n 0000 ~ 06539178 n 0000 ~ 06668019 n 0000 ~ 06668147 n 0000 | a code of laws adopted by a state or nation; "a code of laws" &%Law+
  06668019 10 n 01 penal_code 0 002 @ 06667792 n 0000 ;c 08441203 n 0000 | the legal code governing crimes and their punishment &%Law+

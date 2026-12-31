@@ -18,15 +18,21 @@
 ;; (1390267847), Sliding glass door (1393351209), Folding door (1391709742),
 ;; Garage door (1386065362), Door furniture (1370139677), Door handle
 ;; (1391896968), Molding (decorative) (1383847660), Baseboard (1378571158),
-;; Dado rail (1391371408), Handrail (1375862066), Baluster (1380791327)
-;; and Guard rail (1366107633).  Documentation marked [from Wikipedia] uses or adapts
+;; Dado rail (1391371408), Handrail (1375862066), Baluster (1380791327),
+;; Guard rail (1366107633), Plumbing (1393181768), Pipe (fluid conveyance)
+;; (1393043494), Plumbing fixture (1382630371), Trap (plumbing)
+;; (1374021542), Bathtub (1393451543), Duct (flow) (1394083301), Electrical
+;; wiring (1392355105) and Escalator (1391054537).  Faucet comes from
+;; engineering.kif and CentralHeatingSystem from HouseholdAppliances.kif.  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
 ;; Terms that SUMO already defines (Wall, Floor, Ceiling, Roof, Stairway,
 ;; Truss, Policy, policyOwner, conforms, confersNorm, ...) are reused, not
 ;; redefined.  This file depends on Merge.kif, Mid-level-ontology.kif,
-;; Geography.kif (for Stone), ElectricalEngineering.kif (for Truss) and
+;; Geography.kif (for Stone), ElectricalEngineering.kif (for Truss),
+;; engineering.kif (for Faucet and Valve), HouseholdAppliances.kif (for
+;; CentralHeatingSystem), Transportation.kif (for Automobile) and
 ;; BuildingMaterials.kif.
 ;;
 ;; Access to and use of these products is governed by the GNU General Public
@@ -967,6 +973,288 @@ not conform (&%conforms) to the code. [from Wikipedia]")
       (greaterThan ?N ?B)))
   (not
     (conforms ?H ?C)))
+
+;; ---------------------------------------------------------------------------
+;; Plumbing
+;; ---------------------------------------------------------------------------
+
+(subclass Pipe Tube)
+(documentation Pipe EnglishWrittenLanguage "A rigid &%Tube, usually round,
+that carries water, gas or waste through a &%Building.  Pipes are made of
+&%Copper, &%Steel, &%GalvanizedSteel or plastic (&%Plastic).  A galvanized
+steel water pipe has a &%serviceLife of 30 to 50 years (&%YearDuration).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Pipe "pipe")
+(termFormat EnglishWrittenLanguage Pipe "piping")
+(relatedInternalConcept Pipe Pipeline)
+
+(=>
+  (instance ?P Pipe)
+  (and
+    (modalAttribute
+      (material Copper ?P) Possibility)
+    (modalAttribute
+      (material Steel ?P) Possibility)
+    (modalAttribute
+      (material Plastic ?P) Possibility)))
+
+(=>
+  (and
+    (instance ?P Pipe)
+    (material GalvanizedSteel ?P)
+    (serviceLife ?P ?LIFE)
+    (instance ?LIFE TimeDuration)
+    (equal ?LIFE
+      (MeasureFn ?N ?U))
+    (equal
+      (MeasureFn 30 YearDuration)
+      (MeasureFn ?MIN ?U))
+    (equal
+      (MeasureFn 50 YearDuration)
+      (MeasureFn ?MAX ?U)))
+  (and
+    (greaterThanOrEqualTo ?N ?MIN)
+    (lessThanOrEqualTo ?N ?MAX)))
+
+(subclass PlumbingSystem PhysicalSystem)
+(documentation PlumbingSystem EnglishWrittenLanguage "The &%PhysicalSystem
+of &%Pipes, valves (&%Valve) and &%PlumbingFixtures of a &%Building that
+carry water to and from its fixtures. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage PlumbingSystem "plumbing")
+(termFormat EnglishWrittenLanguage PlumbingSystem "plumbing system")
+
+(=>
+  (instance ?S PlumbingSystem)
+  (exists (?B ?P ?F)
+    (and
+      (instance ?B Building)
+      (located ?S ?B)
+      (instance ?P Pipe)
+      (systemPart ?P ?S)
+      (instance ?F PlumbingFixture)
+      (systemPart ?F ?S))))
+
+(subclass PlumbingFixture Device)
+(documentation PlumbingFixture EnglishWrittenLanguage "A &%Device connected
+to a &%PlumbingSystem that delivers water and drains it away, such as a
+&%Sink, a &%BathTub, a &%Shower or a &%Toilet.  Each fixture has a drain,
+with a &%PlumbingTrap that keeps sewer gas out of the building. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage PlumbingFixture "plumbing fixture")
+(subclass Toilet PlumbingFixture)
+(subclass Shower PlumbingFixture)
+
+(=>
+  (instance ?F PlumbingFixture)
+  (exists (?S)
+    (and
+      (instance ?S PlumbingSystem)
+      (systemPart ?F ?S))))
+
+(=>
+  (instance ?F PlumbingFixture)
+  (exists (?D ?T)
+    (and
+      (instance ?D Pipe)
+      (connected ?D ?F)
+      (instance ?T PlumbingTrap)
+      (part ?T ?D))))
+
+(subclass Sink PlumbingFixture)
+(subclass Sink Container)
+(documentation Sink EnglishWrittenLanguage "A &%PlumbingFixture made of a
+basin with a &%Faucet that fills it and a drain that empties it, as in a
+&%Kitchen or a &%Bathroom. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Sink "sink")
+(termFormat EnglishWrittenLanguage Sink "washbasin")
+(subclass WashBasin Sink)
+
+(=>
+  (instance ?S Sink)
+  (exists (?F)
+    (and
+      (instance ?F Faucet)
+      (connected ?F ?S))))
+
+(=>
+  (instance ?S Sink)
+  (modalAttribute
+    (exists (?R)
+      (and
+        (or
+          (instance ?R Kitchen)
+          (instance ?R Bathroom))
+        (located ?S ?R)))
+    Likely))
+
+(subclass BathTub PlumbingFixture)
+(termFormat EnglishWrittenLanguage BathTub "bathtub")
+(termFormat EnglishWrittenLanguage BathTub "bath")
+
+(=>
+  (instance ?B BathTub)
+  (modalAttribute
+    (exists (?R)
+      (and
+        (instance ?R Bathroom)
+        (located ?B ?R)))
+    Likely))
+
+(=>
+  (instance ?B BathTub)
+  (and
+    (modalAttribute
+      (material Plastic ?B) Possibility)
+    (modalAttribute
+      (material Steel ?B) Possibility)))
+
+(subclass PlumbingTrap Pipe)
+(documentation PlumbingTrap EnglishWrittenLanguage "A U-shaped section of a
+drain &%Pipe that holds water.  The water seals the pipe, so that sewer gas
+cannot come back up the drain into the &%Building while waste still flows
+through. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage PlumbingTrap "trap")
+(termFormat EnglishWrittenLanguage PlumbingTrap "P-trap")
+(termFormat EnglishWrittenLanguage PlumbingTrap "U-bend")
+
+(=>
+  (instance ?T PlumbingTrap)
+  (modalAttribute
+    (exists (?W)
+      (and
+        (instance ?W WaterSolution)
+        (contains ?T ?W)))
+    Likely))
+
+(=>
+  (instance ?T PlumbingTrap)
+  (hasPurpose ?T
+    (not
+      (exists (?G ?M)
+        (and
+          (attribute ?G Gas)
+          (instance ?M Motion)
+          (patient ?M ?G)
+          (path ?M ?T))))))
+
+;; ---------------------------------------------------------------------------
+;; Heating, ventilation, air conditioning and wiring
+;; ---------------------------------------------------------------------------
+
+(subclass Duct Tube)
+(documentation Duct EnglishWrittenLanguage "A &%Tube that carries air to
+and from the &%Rooms of a &%Building as part of an &%HVACSystem.  Ducts
+are usually made of &%GalvanizedSteel. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Duct "duct")
+(termFormat EnglishWrittenLanguage Duct "ductwork")
+(termFormat EnglishWrittenLanguage Duct "air duct")
+
+(=>
+  (instance ?D Duct)
+  (hasPurpose ?D
+    (exists (?M ?A ?R)
+      (and
+        (instance ?M Motion)
+        (instance ?A Air)
+        (patient ?M ?A)
+        (path ?M ?D)
+        (instance ?R Room)
+        (or
+          (destination ?M ?R)
+          (origin ?M ?R))))))
+
+(=>
+  (instance ?D Duct)
+  (modalAttribute
+    (material GalvanizedSteel ?D) Likely))
+
+(subclass HVACSystem PhysicalSystem)
+(documentation HVACSystem EnglishWrittenLanguage "The &%PhysicalSystem that
+heats, ventilates and cools the air of a &%Building, made of heating
+devices such as a &%CentralHeatingSystem, &%AirConditioners and the
+&%Ducts that join them to the &%Rooms. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage HVACSystem "HVAC")
+(termFormat EnglishWrittenLanguage HVACSystem "HVAC system")
+(termFormat EnglishWrittenLanguage HVACSystem "heating, ventilation, and air conditioning")
+
+(=>
+  (instance ?S HVACSystem)
+  (exists (?B ?H)
+    (and
+      (instance ?B Building)
+      (located ?S ?B)
+      (or
+        (instance ?H HeatingDevice)
+        (instance ?H CentralHeatingSystem)
+        (instance ?H AirConditioner))
+      (systemPart ?H ?S))))
+
+(=>
+  (instance ?S HVACSystem)
+  (modalAttribute
+    (exists (?D)
+      (and
+        (instance ?D Duct)
+        (systemPart ?D ?S)))
+    Likely))
+
+(subclass ElectricalWiring PhysicalSystem)
+(documentation ElectricalWiring EnglishWrittenLanguage "The &%PhysicalSystem
+of &%Wires and devices, such as &%ElectricalOutlets, switches and
+&%CircuitBreakers, that carries &%Electricity through a &%Building. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage ElectricalWiring "electrical wiring")
+(termFormat EnglishWrittenLanguage ElectricalWiring "wiring")
+
+(=>
+  (instance ?S ElectricalWiring)
+  (exists (?B ?W ?O)
+    (and
+      (instance ?B Building)
+      (located ?S ?B)
+      (instance ?W Wire)
+      (systemPart ?W ?S)
+      (instance ?O ElectricalOutlet)
+      (systemPart ?O ?S)
+      (connected ?W ?O))))
+
+;; ---------------------------------------------------------------------------
+;; Escalators
+;; ---------------------------------------------------------------------------
+
+(subclass Escalator TransportationDevice)
+(documentation Escalator EnglishWrittenLanguage "A moving staircase: a
+&%TransportationDevice in a &%Building that carries people up
+(&%MotionUpward) or down (&%MotionDownward) between two &%BuildingLevels.
+It is not an &%Elevator. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Escalator "escalator")
+(termFormat EnglishWrittenLanguage Escalator "moving staircase")
+(disjoint Escalator Elevator)
+(capability MotionUpward instrument Escalator)
+(capability MotionDownward instrument Escalator)
+
+(=>
+  (instance ?E Escalator)
+  (exists (?B)
+    (and
+      (instance ?B Building)
+      (part ?E ?B))))
+
+(=>
+  (instance ?E Escalator)
+  (hasPurpose ?E
+    (exists (?M ?H ?L1 ?L2)
+      (and
+        (instance ?M Translocation)
+        (instance ?H Human)
+        (patient ?M ?H)
+        (instrument ?M ?E)
+        (instance ?L1 BuildingLevel)
+        (instance ?L2 BuildingLevel)
+        (not
+          (equal ?L1 ?L2))
+        (origin ?M ?L1)
+        (destination ?M ?L2)))))
 
 ;; ---------------------------------------------------------------------------
 ;; Lath

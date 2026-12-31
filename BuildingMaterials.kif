@@ -16,7 +16,8 @@
 ;; (1391887200), Pavers (flooring) (1383905523), Building insulation
 ;; (1393025522), R-value (insulation) (1386598768), Mineral wool
 ;; (1385640542), Glass wool (1386102193), Spray foam (1385746959),
-;; Housewrap (1374127724) and Vapor barrier (1389730509).
+;; Housewrap (1374127724), Vapor barrier (1389730509) and Pipe (fluid
+;; conveyance) (1393043494).
 ;; Documentation marked [from Wikipedia] uses or adapts Wikipedia text,
 ;; available under the Creative Commons Attribution-ShareAlike 4.0 License.
 ;;
@@ -1818,3 +1819,26 @@ Wikipedia]")
             (and
               (instance ?C Condensing)
               (located ?C ?S))))))))
+
+;; ---------------------------------------------------------------------------
+;; Galvanized steel
+;; ---------------------------------------------------------------------------
+
+(subclass GalvanizedSteel Steel)
+(documentation GalvanizedSteel EnglishWrittenLanguage "&%Steel coated with
+&%Zinc.  It is the usual material of
+&%Ducts, and it was long used for water &%Pipes, which last 30 to 50 years
+(&%serviceLife) carrying drinking water. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage GalvanizedSteel "galvanized steel")
+(termFormat EnglishWrittenLanguage GalvanizedSteel "galvanised steel")
+
+(=>
+  (material GalvanizedSteel ?O)
+  (exists (?Z)
+    (and
+      (instance ?Z Zinc)
+      (superficialPart ?Z ?O))))
+
+(=>
+  (material GalvanizedSteel ?O)
+  (material Steel ?O))
