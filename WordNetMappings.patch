@@ -1,5 +1,23 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-31 05:44:27.008513794 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-31 08:34:57.443505258 -0800
+@@ -14411,7 +14411,7 @@
+ 02688895 06 n 02 Air_Force_Research_Laboratory 0 AFRL 0 002 @i 08337324 n 0000 #p 08196230 n 0000 | a United States Air Force defense laboratory responsible for discovering and developing and integrating fighting technologies for aerospace forces &%PoliticalOrganization@
+ 02689144 06 n 01 airframe 0 001 @ 03391770 n 0000 | the framework and covering of an airplane or rocket (excluding the engines) &%Artifact+
+ 02689274 06 n 03 air_gun 0 airgun 0 air_rifle 0 003 @ 03467984 n 0000 ~ 02814116 n 0000 ~ 03875955 n 0000 | a gun that propels a projectile by compressed air &%Gun+
+-02689434 06 n 03 air_hammer 0 jackhammer 0 pneumatic_hammer 0 001 @ 03481521 n 0000 | a hammer driven by compressed air &%Device+
++02689434 06 n 03 air_hammer 0 jackhammer 0 pneumatic_hammer 0 001 @ 03481521 n 0000 | a hammer driven by compressed air &%Jackhammer=
+ 02689556 06 n 01 air_hole 0 001 @ 03526198 n 0000 | a hole that allows the passage of air &%Hole+
+ 02689648 06 n 01 air_horn 0 002 @ 03576617 n 0000 #p 02962200 n 0000 | air intake of a carburetor &%Hole+
+ 02689748 06 n 01 air_horn 1 001 @ 03536761 n 0000 | a pneumatic horn &%Device+
+@@ -14856,7 +14856,7 @@
+ 02768864 06 n 03 backdrop 0 background 0 backcloth 0 001 @ 04145056 n 0000 | scenery hung at back of stage &%PerformanceStage+
+ 02768973 06 n 01 backgammon_board 0 001 @ 02857023 n 0000 | the board on which backgammon is played &%Device+
+ 02769075 06 n 03 background 1 desktop 0 screen_background 0 002 @ 04152593 n 0000 ;c 06128570 n 0000 | (computer science) the area of the screen in graphical user interfaces against which icons and windows appear &%Region+
+-02769290 06 n 01 backhoe 0 002 @ 03996416 n 0000 %p 04149208 n 0000 | an excavator whose shovel bucket is attached to a hinged boom and is drawn backward to move earth &%Device+
++02769290 06 n 01 backhoe 0 002 @ 03996416 n 0000 %p 04149208 n 0000 | an excavator whose shovel bucket is attached to a hinged boom and is drawn backward to move earth &%Backhoe=
+ 02769460 06 n 02 backing 0 mount 0 006 @ 03650173 n 0000 @ 04336034 n 0000 #p 03391770 n 0000 + 00407633 v 0201 + 01343204 v 0201 + 00185857 v 0101 | something forming a back that is added for strengthening &%Device+
+ 02769669 06 n 01 backlighting 0 001 @ 03667235 n 0000 | lighting from behind &%LightFixture+
+ 02769748 06 n 06 backpack 0 back_pack 0 knapsack 0 packsack 0 rucksack 0 haversack 0 004 @ 02773037 n 0000 + 09830629 n 0101 + 01926031 v 0101 ~ 03619793 n 0000 | a bag carried by a strap on your back or shoulder &%Bag+
 @@ -14943,7 +14943,7 @@
  02783708 06 n 01 balmoral 1 001 @ 04199027 n 0000 | a sturdy laced walking shoe &%Shoe+
  02783790 06 n 01 balsam 0 002 @ 03845550 n 0000 + 02658412 a 0101 | an ointment containing a fragrant resin &%Mixture+
@@ -54,6 +72,15 @@
  02816381 06 n 01 beam 2 001 @ 04213626 n 0000 | the broad side of a ship; "they sighted land on the port beam" &%Device+
  02816494 06 n 01 beam_balance 0 002 @ 02777100 n 0000 ~ 02708555 n 0000 | a balance consisting of a lever with two equal arms and a pan suspended from each arm &%Device+
  02816656 06 n 01 beanbag 0 001 @ 02773037 n 0000 | a small cloth bag filled with dried beans; thrown in games &%Bag+
+@@ -15754,7 +15754,7 @@
+ 02915807 06 n 01 bulla 0 001 @ 04159058 n 0000 | the round leaden seal affixed to a papal bull &%Icon+
+ 02915904 06 n 02 bulldog_clip 0 alligator_clip 0 003 @ 03043958 n 0000 #p 03044671 n 0000 %p 03594277 n 0000 | a clip with a spring that closes the metal jaws &%Device+
+ 02916065 06 n 01 bulldog_wrench 0 001 @ 04606574 n 0000 | a wrench designed to provide a firm grip on something &%Wrench+
+-02916179 06 n 02 bulldozer 0 dozer 0 003 @ 04465501 n 0000 + 01575388 v 0101 ~ 02712643 n 0000 | large powerful tractor; a large blade in front flattens areas of ground &%PoweredVehicle+
++02916179 06 n 02 bulldozer 0 dozer 0 003 @ 04465501 n 0000 + 01575388 v 0101 ~ 02712643 n 0000 | large powerful tractor; a large blade in front flattens areas of ground &%Bulldozer=
+ 02916350 06 n 02 bullet 0 slug 0 006 @ 04008634 n 0000 #p 02971691 n 0000 ~ 03255488 n 0000 ~ 03402369 n 0000 ~ 04090548 n 0000 ~ 04116389 n 0000 | a projectile that is fired from a gun &%Bullet=
+ 02916538 06 n 02 bulletin_board 0 notice_board 0 002 @ 02856463 n 0000 ~ 02940289 n 0000 | a board that hangs on a wall; displays announcements &%Sign+
+ 02916684 06 n 04 bulletin_board_system 0 bulletin_board 1 electronic_bulletin_board 0 bbs 0 002 @ 03196324 n 0000 ;c 06128570 n 0000 | a computer that is running software that allows users to leave messages and access information of general interest &%Machine+
 @@ -16062,9 +16062,9 @@
  02966068 06 n 01 caroche 0 001 @ 02968473 n 0000 | a luxurious carriage suitable for nobility in the 16th and 17th century &%UnpoweredVehicle+
  02966193 06 n 05 carousel 0 carrousel 0 merry-go-round 0 roundabout 1 whirligig 0 001 @ 04088797 n 0000 | a large, rotating machine with seats for children to ride or amusement &%Device+
@@ -122,6 +149,15 @@
  03074380 06 n 02 column 1 pillar 1 003 @ 04341686 n 0000 ~ 03837869 n 0000 ~ 04458633 n 0000 | a vertical cylindrical structure standing alone and not supporting anything (such as a monument) &%StationaryArtifact+
  03074574 06 n 02 column 2 chromatography_column 0 001 @ 04493505 n 0000 | a vertical glass tube used in column chromatography; a mixture is poured in the top and washed through a stationary substance where components of the mixture are adsorbed selectively to form colored bands &%Filter=
  03074855 06 n 01 comb 0 007 @ 03183080 n 0000 + 01596645 v 0101 + 00038365 v 0101 ~ 03150661 n 0000 ~ 03341035 n 0000 ~ 03973285 n 0000 %p 04452848 n 0000 | a flat device with narrow pointed teeth on one edge; disentangles or arranges hair &%BrushOrComb+
+@@ -16777,7 +16777,7 @@
+ 03086670 06 n 01 concertina 0 003 @ 03393324 n 0000 + 02083694 v 0101 ~ 02786736 n 0000 | free-reed instrument played like an accordion by pushing its ends together to force air through the reeds &%WindInstrument+
+ 03086868 06 n 01 concertina 1 001 @ 02790823 n 0000 | coiled barbed wire used as an obstacle &%Device+
+ 03086963 06 n 01 concourse 0 001 @ 03479952 n 0000 | a wide hallway in a building where people can walk &%Hallway+
+-03087069 06 n 02 concrete_mixer 0 cement_mixer 0 001 @ 03699975 n 0000 | a machine with a large revolving drum in which cement is mixed with other materials to make concrete &%Machine+
++03087069 06 n 02 concrete_mixer 0 cement_mixer 0 001 @ 03699975 n 0000 | a machine with a large revolving drum in which cement is mixed with other materials to make concrete &%ConcreteMixer=
+ 03087245 06 n 02 condensation_pump 0 diffusion_pump 0 001 @ 02692513 n 0000 | vacuum pump used to obtain a high vacuum &%AirPump+
+ 03087366 06 n 02 condenser 0 optical_condenser 0 003 @ 03656484 n 0000 + 00244625 v 0102 ~ 02667244 n 0000 | lens used to concentrate light on an object &%Lens+
+ 03087521 06 n 01 condenser 2 002 @ 03066029 n 0000 + 00366275 v 0101 | a hollow coil that condenses by abstracting heat &%Device+
 @@ -17070,7 +17070,7 @@
  03137973 06 n 01 cross_street 0 001 @ 04334599 n 0000 | a street intersecting a main street (usually at right angles) and continuing on both sides of it &%Roadway+
  03138128 06 n 01 crotchet 0 001 @ 03532342 n 0000 | a small tool or hooklike implement &%Device+
@@ -248,6 +284,15 @@
  03488438 06 n 02 handset 0 French_telephone 0 002 @ 04401088 n 0000 %p 03485997 n 0000 | telephone set with the mouthpiece and earpiece mounted on a single handle &%TelephoneHandset=
  03488603 06 n 01 hand_shovel 0 006 @ 04208210 n 0000 @ 03489162 n 0000 ~ 03056493 n 0000 ~ 03291413 n 0000 ~ 04266486 n 0000 ~ 04289964 n 0000 | a shovel that is operated by hand &%Shovel+
  03488784 06 n 01 handspike 0 001 @ 02788689 n 0000 | a metal bar (or length of pipe) used as a lever &%Handle+
+@@ -19170,7 +19170,7 @@
+ 03492391 06 n 02 hardback 0 hardcover 0 003 @ 02870092 n 0000 + 00200258 a 0204 + 00200258 a 0102 | a book with cardboard or cloth or leather covers &%Book+
+ 03492542 06 n 03 hard_disc 0 hard_disk 0 fixed_disk 0 003 @ 03706653 n 0000 #p 03209666 n 0000 ~ 04075468 n 0000 | a rigid magnetic disk mounted permanently in a drive unit &%HardDisk=
+ 03492717 06 n 01 hard_drug 0 005 @ 03808564 n 0000 @ 03097890 n 0000 ! 04256993 n 0101 ~ 03060294 n 0000 ~ 03516011 n 0000 | a narcotic that is considered relatively strong and likely to cause addiction &%Narcotic+
+-03492922 06 n 03 hard_hat 0 tin_hat 0 safety_hat 0 001 @ 03513137 n 0000 | a lightweight protective helmet (plastic or metal) worn by construction workers &%Helmet+
++03492922 06 n 03 hard_hat 0 tin_hat 0 safety_hat 0 001 @ 03513137 n 0000 | a lightweight protective helmet (plastic or metal) worn by construction workers &%HardHat=
+ 03493079 06 n 01 hard_shoulder 0 002 @ 04206948 n 0000 ;r 08860123 n 0000 | a paved strip beside a motorway (for stopping in emergencies) &%LandTransitway+
+ 03493219 06 n 01 hardtop 0 001 @ 02958343 n 0000 | a car that resembles a convertible but has a fixed rigid top &%Automobile+
+ 03493333 06 n 02 hardware 1 computer_hardware 0 009 @ 03081021 n 0000 #p 03082979 n 0000 ;c 06128570 n 0000 ! 06566077 n 0101 ~ 02995345 n 0000 ~ 03744276 n 0000 ~ 04145417 n 0000 ~ 04173344 n 0000 ~ 04513686 n 0000 | (computer science) the mechanical, magnetic, electronic, and electrical components making up a computer system &%ComputerHardware=
 @@ -19233,7 +19233,7 @@
  03502777 06 n 01 header 0 001 @ 03496892 n 0000 | a machine that cuts the heads off grain and moves them into a wagon &%Machine+
  03502897 06 n 01 header 1 001 @ 02815950 n 0000 | a framing member crossing and supporting the ends of joists, studs, or rafters so as to transfer their weight to parallel joists, studs, or rafters &%EngineeringComponent+
@@ -311,6 +356,19 @@
  03780799 06 n 01 moleskin 0 001 @ 03309808 n 0000 | a durable cotton fabric with a velvety nap &%Fabric+
  03780896 06 n 02 molindone 0 Moban 0 002 @ 03713736 n 0000 ;u 06845599 n 0201 | antipsychotic drug (trade name Moban) used in the treatment of schizophrenia &%Antipsychotic+
  03781055 06 n 03 Molotov_cocktail 0 petrol_bomb 0 gasoline_bomb 0 001 @ 03565565 n 0000 | a crude incendiary bomb made of a bottle filled with flammable liquid and fitted with a rag wick &%MolotovCocktail=
+@@ -21432,10 +21432,10 @@
+ 03875806 06 n 01 paintball 0 001 @ 02957755 n 0000 | a capsule filled with water-soluble dye used as a projectile in playing the game of paintball &%Container+
+ 03875955 06 n 01 paintball_gun 0 002 @ 02689274 n 0000 @ 03414162 n 0000 | an air gun used in the game of paintball; designed to simulate a semiautomatic &%Gun+
+ 03876111 06 n 01 paintbox 0 001 @ 02883344 n 0000 | a box containing a collection of cubes or tubes of artists' paint &%Box+
+-03876231 06 n 01 paintbrush 0 002 @ 02908217 n 0000 @ 02730265 n 0000 | a brush used as an applicator (to apply paint) &%PaintingDevice+
++03876231 06 n 01 paintbrush 0 002 @ 02908217 n 0000 @ 02730265 n 0000 | a brush used as an applicator (to apply paint) &%Paintbrush=
+ 03876352 06 n 01 painter 0 002 @ 03670849 n 0000 ;c 02858304 n 0000 | a line that is attached to the bow of a boat and used for tying up (as when docking or towing) &%Device+
+ 03876519 06 n 02 painting 0 picture 1 026 @ 03453809 n 0000 + 02861617 a 0202 + 01686956 v 0201 + 01688256 v 0202 + 01684899 v 0101 + 01684663 v 0101 ~ 02669001 n 0000 ~ 03036149 n 0000 ~ 03164532 n 0000 ~ 03212535 n 0000 ~ 03342127 n 0000 ~ 03558971 n 0000 ~ 03640166 n 0000 ~ 03769397 n 0000 ~ 03783304 n 0000 ~ 03799710 n 0000 ~ 03835197 n 0000 ~ 03844349 n 0000 ~ 03912929 n 0000 ~ 04134862 n 0000 ~ 04161233 n 0000 ~ 04171373 n 0000 ~ 04319432 n 0000 ~ 04389340 n 0000 ~ 04487576 n 0000 ~ 04558578 n 0000 | graphic art consisting of an artistic composition made by applying paints to a surface; "a small painting by Picasso"; "he bought the painting as an investment"; "his pictures hang in the Louvre" &%PaintedPicture=
+-03877229 06 n 01 paint_roller 0 001 @ 04101497 n 0000 | a roller that has an absorbent surface used for spreading paint &%Device+
++03877229 06 n 01 paint_roller 0 001 @ 04101497 n 0000 | a roller that has an absorbent surface used for spreading paint &%PaintRoller=
+ 03877351 06 n 01 paisley 0 001 @ 03309808 n 0000 | a soft wool fabric with a colorful swirled pattern of curved shapes &%Fabric+
+ 03877472 06 n 04 pajama 0 pyjama 0 pj's 0 jammies 0 002 @ 03825080 n 0000 ~ 04235771 n 0000 | (usually plural) loose-fitting nightclothes worn for sleeping or lounging; have a jacket top and trousers &%Pajamas=
+ 03877674 06 n 02 pajama 2 pyjama 2 001 @ 04489008 n 0000 | a pair of loose trousers tied by a drawstring around the waist; worn by men and women in some Asian countries &%Trousers+
 @@ -21588,7 +21588,7 @@
  03900509 06 n 01 paved_surface 0 008 @ 03536348 n 0000 ~ 02731123 n 0000 ~ 03900750 n 0000 ~ 04097527 n 0000 ~ 04120842 n 0000 ~ 04229195 n 0000 ~ 04394630 n 0000 ~ 04396466 n 0000 | a level horizontal surface covered with paving material &%Region+
  03900750 06 n 02 pavement 0 paving 0 008 @ 03900509 n 0000 #s 04096066 n 0000 #s 04334599 n 0000 #s 04215402 n 0000 + 01267098 v 0201 + 01267098 v 0101 ~ 03149531 n 0000 %s 03901074 n 0000 | the paved surface of a thoroughfare &%Region+
@@ -358,7 +416,13 @@
  03971321 06 n 01 pneumatic_drill 0 001 @ 03995372 n 0000 | a power drill powered by compressed air &%Device+
  03971422 06 n 02 pneumatic_tire 0 pneumatic_tyre 0 010 @ 04440749 n 0000 #p 02974003 n 0000 #p 02836035 n 0000 %p 02977822 n 0000 ~ 03359950 n 0000 %p 03573005 n 0000 ~ 04040247 n 0000 ~ 04252814 n 0000 %p 04477091 n 0000 ~ 04494762 n 0000 | a tire made of reinforced rubber and filled with compressed air; used on motor vehicles and bicycles etc &%Tire+
  03971771 06 n 02 pneumococcal_vaccine 0 Pneumovax 0 002 @ 04517535 n 0000 ;u 06845599 n 0201 | vaccine (trade name Pneumovax) effective against the 23 most common strains of pneumococcus &%Vaccine+
-@@ -22159,7 +22159,7 @@
+@@ -22154,12 +22154,12 @@
+ 03995856 06 n 02 power_mower 0 motor_mower 0 003 @ 03649909 n 0000 ! 03487774 n 0101 ~ 04089976 n 0000 | a lawn mower powered by a gasoline motor &%GrassMower+
+ 03996004 06 n 01 power_pack 0 001 @ 03269203 n 0000 | a device for converting a power supply to a voltage required by particular equipment &%Machine+
+ 03996145 06 n 03 power_saw 0 saw 1 sawing_machine 0 010 @ 03997484 n 0000 + 01559590 v 0201 ~ 02786837 n 0000 ~ 03000684 n 0000 ~ 03034663 n 0000 ~ 03415626 n 0000 ~ 03598783 n 0000 ~ 04121728 n 0000 ~ 04140777 n 0000 %p 04452848 n 0000 | a power tool for cutting wood &%Saw+
+-03996416 06 n 04 power_shovel 0 excavator 0 digger 0 shovel 2 008 @ 03699975 n 0000 + 01312810 v 0401 + 01311103 v 0301 + 01309701 v 0301 + 01311378 v 0201 ~ 02769290 n 0000 ~ 03236217 n 0000 ~ 04310507 n 0000 | a machine for excavating &%Machine+
++03996416 06 n 04 power_shovel 0 excavator 0 digger 0 shovel 2 008 @ 03699975 n 0000 + 01312810 v 0401 + 01311103 v 0301 + 01309701 v 0301 + 01311378 v 0201 ~ 02769290 n 0000 ~ 03236217 n 0000 ~ 04310507 n 0000 | a machine for excavating &%Excavator=
+ 03996655 06 n 03 power_station 0 power_plant 0 powerhouse 0 005 @ 04306080 n 0000 #p 03997027 n 0000 %p 02924713 n 0000 %p 04498873 n 0000 ~ 04586761 n 0000 | an electrical generating station &%PowerStation=
  03996849 06 n 02 power_steering 0 power-assisted_steering 0 001 @ 04313220 n 0000 | automotive steering where engineer power amplifies the torque applied to the steering wheel &%Device+
  03997027 06 n 03 power_system 0 power_grid 0 grid 2 005 @ 03315023 n 0000 #p 03569964 n 0000 %p 03272696 n 0000 %p 03995535 n 0000 %p 03996655 n 0000 | a system of high tension cables by which electrical power is distributed throughout a region &%ElectricalGrid=
  03997274 06 n 02 power_takeoff 0 PTO 0 001 @ 03183080 n 0000 | a device that transfers power from an engine (as in a tractor or other motor vehicle) to another piece of equipment (as to a pump or jackhammer) &%Device+
@@ -608,6 +672,15 @@
  14700280 27 n 01 shingling 0 002 @ 14696793 n 0000 ;c 06115701 n 0000 | (geology) sediment in which flat pebbles are uniformly tilted in the same direction &%Mineral+
  14700438 27 n 02 pumice 0 pumice_stone 0 002 @ 14696793 n 0000 + 01250243 v 0101 | a light glass formed on the surface of some lavas; used as an abrasive &%Mineral+
  14700594 27 n 03 grit 0 gritrock 0 gritstone 0 003 @ 14995541 n 0000 + 02231502 a 0106 + 01394938 v 0101 | a hard coarse-grained siliceous sandstone &%Mineral+
+@@ -78855,7 +78855,7 @@
+ 14705287 27 n 01 paste 1 001 @ 14588492 n 0000 | any mixture of a soft and malleable consistency &%Mixture+
+ 14705386 27 n 01 rubber_cement 0 001 @ 14702416 n 0000 | an adhesive made by dissolving unvulcanized rubber in a solvent like benzene or naphtha &%Glue+
+ 14705533 27 n 01 sealing_material 0 004 @ 14580897 n 0000 ~ 14705718 n 0000 ~ 14706026 n 0000 ~ 14706214 n 0000 | any substance used to seal joints or fill cracks in a porous surface &%Substance+
+-14705718 27 n 02 sealant 0 sealer 0 007 @ 14705533 n 0000 + 01269008 v 0202 + 01354006 v 0201 + 01353405 v 0101 + 01269008 v 0102 + 01354006 v 0101 ~ 15014696 n 0000 | a kind of sealing material that is used to form a hard coating on a porous surface (as a coat of paint or varnish used to size a surface) &%Substance+
++14705718 27 n 02 sealant 0 sealer 0 007 @ 14705533 n 0000 + 01269008 v 0202 + 01354006 v 0201 + 01353405 v 0101 + 01269008 v 0102 + 01354006 v 0101 ~ 15014696 n 0000 | a kind of sealing material that is used to form a hard coating on a porous surface (as a coat of paint or varnish used to size a surface) &%Sealant=
+ 14706026 27 n 01 filler 0 006 @ 14705533 n 0000 + 00261533 v 0101 ~ 14703797 n 0000 ~ 14704851 n 0000 ~ 14706372 n 0000 ~ 15060825 n 0000 | used for filling cracks or holes in a surface &%Substance+
+ 14706214 27 n 02 lute 0 luting 0 001 @ 14705533 n 0000 | a substance for packing a joint or coating a porous surface to make it impervious to gas or liquid &%Substance+
+ 14706372 27 n 02 size 0 sizing 0 003 @ 14706026 n 0000 + 01610278 v 0201 + 01610278 v 0101 | any glutinous material used to fill pores in surfaces or to stiffen fabrics; "size gives body to a fabric" &%Substance+
 @@ -79204,7 +79204,7 @@
  14769160 27 n 01 ash 1 005 @ 15004501 n 0000 + 00387593 a 0103 + 00383437 v 0101 ~ 14769331 n 0000 ~ 14782689 n 0000 | the residue that remains when something is burned &%Substance+
  14769331 27 n 01 fly_ash 0 001 @ 14769160 n 0000 | fine solid particles of ash that are carried into the air when fuel is combusted &%Substance+
@@ -626,6 +699,15 @@
  14786943 27 n 01 lagging 0 002 @ 14920844 n 0000 + 01339050 v 0101 | used to wrap around pipes or boilers or laid in attics to prevent loss of heat &%Device+
  14787093 27 n 02 butylene 0 butene 0 003 @ 14877585 n 0000 ~ 14787270 n 0000 ~ 14787386 n 0000 | any of three isomeric hydrocarbons C4H8; all used in making synthetic rubbers &%CompoundSubstance+
  14787270 27 n 01 isobutylene 0 002 @ 14787093 n 0000 #s 15008025 n 0000 | used also in making gasoline components &%CompoundSubstance+
+@@ -79383,7 +79383,7 @@
+ 14798709 27 n 01 fulminate 0 002 @ 15010703 n 0000 ~ 14798815 n 0000 | a salt or ester of fulminic acid &%ChemicalSalt+
+ 14798815 27 n 03 mercury_fulminate 0 fulminate_of_mercury 0 fulminating_mercury 0 003 @ 14798709 n 0000 #p 02850060 n 0000 #p 03915320 n 0000 | a fulminate that when dry explodes violently if struck or heated; used in detonators and blasting caps and percussion caps &%CompoundSubstance+
+ 14799084 27 n 01 carbonic_acid 0 002 @ 14607521 n 0000 + 02627221 v 0101 | a weak acid known only in solution; formed when carbon dioxide combines with water &%ChemicalAcid+
+-14799244 27 n 03 abrasive 0 abradant 0 abrasive_material 0 007 @ 14580897 n 0000 + 01254013 v 0201 + 02239289 a 0101 ~ 14799476 n 0000 ~ 14803578 n 0000 ~ 14849789 n 0000 ~ 14849880 n 0000 | a substance that abrades or wears down &%Substance+
++14799244 27 n 03 abrasive 0 abradant 0 abrasive_material 0 007 @ 14580897 n 0000 + 01254013 v 0201 + 02239289 a 0101 ~ 14799476 n 0000 ~ 14803578 n 0000 ~ 14849789 n 0000 ~ 14849880 n 0000 | a substance that abrades or wears down &%Abrasive=
+ 14799476 27 n 01 carborundum 0 002 @ 14799244 n 0000 ;u 06851742 n 0000 | an abrasive composed of silicon carbide crystals &%Substance+
+ 14799601 27 n 02 cardboard 0 composition_board 0 008 @ 14974264 n 0000 @ 14976448 n 0000 ~ 14776391 n 0000 ~ 14800034 n 0000 ~ 14800979 n 0000 ~ 14801146 n 0000 ~ 14801271 n 0000 ~ 14801493 n 0000 | a stiff moderately thick paper &%Paper+
+ 14799833 27 n 01 cartridge_paper 0 001 @ 14974264 n 0000 | paper for making cartridge cases &%Paper+
 @@ -79417,7 +79417,7 @@
  14804175 27 n 01 cement 0 007 @ 14786479 n 0000 #s 14820180 n 0000 #s 14955889 n 0000 + 02686439 a 0101 + 01366926 v 0101 + 01366653 v 0101 ~ 14804958 n 0000 | a building material that is a powder made of a mixture of calcined limestone and clay; used with water and sand or gravel to make concrete and mortar &%Cement=
  14804487 27 n 01 cement 3 001 @ 14820180 n 0000 | concrete pavement is sometimes referred to as cement; "they stood on the grey cement beside the pool" &%Concrete+
@@ -644,6 +726,15 @@
  14821984 27 n 02 contaminant 0 contamination 0 004 @ 14580897 n 0000 + 00493259 v 0201 + 00492706 v 0203 + 00492706 v 0103 | a substance that contaminates &%Substance+
  14822141 27 n 01 coolant 0 004 @ 14939900 n 0000 @ 14778436 n 0000 + 00370412 v 0101 + 00369864 v 0101 | a fluid agent (gas or liquid) that produces cooling; especially one used to cool a system by transferring heat away from one part to another; "he added more coolant to the car's radiator"; "the atomic reactor used a gas coolant"; "lathe operators use an emulsion of oil and water as a coolant for the cutting tool" &%Substance+
  14822563 27 n 01 copper-base_alloy 0 006 @ 14586769 n 0000 ~ 14716997 n 0000 ~ 14717275 n 0000 ~ 14717925 n 0000 ~ 14722912 n 0000 ~ 14820747 n 0000 | any alloy whose principal component is copper &%Mixture+
+@@ -79670,7 +79670,7 @@
+ 14849540 27 n 01 elastase 0 001 @ 14732946 n 0000 | a pancreatic enzyme that catalyzes the hydrolysis of elastin &%Enzyme+
+ 14849655 27 n 01 emerald 0 002 @ 15078050 n 0000 @ 14668539 n 0000 | a green transparent form of beryl; highly valued as a gemstone &%Mineral+
+ 14849789 27 n 01 emery_cloth 0 001 @ 14799244 n 0000 | cloth covered with powdered emery &%Device+
+-14849880 27 n 02 emery_paper 0 sandpaper 0 004 @ 14799244 n 0000 + 02242582 a 0201 + 01386433 v 0201 %s 14674143 n 0000 | stiff paper coated with powdered emery or sand &%Device+
++14849880 27 n 02 emery_paper 0 sandpaper 0 004 @ 14799244 n 0000 + 02242582 a 0201 + 01386433 v 0201 %s 14674143 n 0000 | stiff paper coated with powdered emery or sand &%Sandpaper=
+ 14850051 27 n 02 emery_stone 0 emery_rock 0 001 @ 14696793 n 0000 | a mixture of emery dust and a binder; can be molded into grindstones &%Device+
+ 14850190 27 n 01 enterokinase 0 001 @ 14732946 n 0000 | enzyme in the intestinal juice that converts inactive trypsinogen into active trypsin &%Enzyme+
+ 14850334 27 n 01 erythropoietin 0 001 @ 14888310 n 0000 | a glycoprotein secreted by the kidneys that stimulates the production of red blood cells &%Protein+
 @@ -79797,7 +79797,7 @@
  14870924 27 n 01 flavin 0 002 @ 14926294 n 0000 #s 15091473 n 0000 | a ketone that forms the nucleus of certain natural yellow pigments like riboflavin &%CompoundSubstance+
  14871078 27 n 01 flint 0 005 @ 15041277 n 0000 + 02729457 a 0101 ~ 03469346 n 0000 ~ 14870821 n 0000 ~ 14871268 n 0000 | a hard kind of stone; a form of silica more opaque than chalcedony &%Mineral+
@@ -709,6 +800,15 @@
  14992945 27 n 01 puddle 0 003 @ 14825062 n 0000 + 01484267 v 0101 + 01624743 v 0101 | a mixture of wet clay and sand that can be used to line a pond and that is impervious to water when dry &%Mixture+
  14993137 27 n 05 podzol 0 podzol_soil 0 podsol 0 podsol_soil 0 podsolic_soil 0 001 @ 14844693 n 0000 | a soil that develops in temperate to cold moist climates under coniferous or heath vegetation; an organic mat over a grey leached layer &%Soil+
  14993378 27 n 01 poison_gas 0 004 @ 14877585 n 0000 @ 03013162 n 0000 ~ 14957270 n 0000 ~ 14960721 n 0000 | a gas that is poisonous to breath or contact; used in chemical warfare &%Gas+
+@@ -80634,7 +80634,7 @@
+ 15014170 27 n 01 silver_nitrate 0 004 @ 15015501 n 0000 @ 15014529 n 0000 #s 03284482 n 0000 ~ 15014406 n 0000 | a nitrate used in making photographic emulsions; also used in medicine as a cautery and as a topical antibacterial agent &%CompoundSubstance+
+ 15014406 27 n 01 lunar_caustic 0 001 @ 15014170 n 0000 | silver nitrate fused into sticks and formerly used as a caustic &%Artifact+
+ 15014529 27 n 01 caustic 0 004 @ 14818238 n 0000 + 00587376 a 0101 ~ 14943814 n 0000 ~ 15014170 n 0000 | any chemical substance that burns or destroys living tissue &%BiologicallyActiveSubstance+
+-15014696 27 n 02 caulk 0 caulking 0 001 @ 14705718 n 0000 | a waterproof filler and sealant that is used in building and repair to make watertight &%Substance+
++15014696 27 n 02 caulk 0 caulking 0 001 @ 14705718 n 0000 | a waterproof filler and sealant that is used in building and repair to make watertight &%Caulk=
+ 15014845 27 n 01 roan 0 001 @ 14759722 n 0000 | a soft sheepskin leather that is colored and finished to resemble morocco; used in bookbinding &%Leather+
+ 15014990 27 n 02 sodium_hydroxide 0 caustic_soda 0 002 @ 14935555 n 0000 @ 14943814 n 0000 | a strongly alkaline caustic used in manufacturing soap and paper and aluminum and various sodium compounds &%CompoundSubstance+
+ 15015192 27 n 01 silver_bromide 0 002 @ 14785625 n 0000 #s 03284482 n 0000 | a bromide that darkens when exposed to light; used in making photographic emulsions &%CompoundSubstance+
 @@ -80774,7 +80774,7 @@
  15038987 27 n 02 shark_oil 0 shark-liver_oil 0 001 @ 14755077 n 0000 | a fatty yellow to brown oil obtained from the livers of sharks; used for dressing leather and as a source of vitamin A &%FatTissue+
  15039179 27 n 01 sheep_dip 0 002 @ 14980215 n 0000 @ 14940386 n 0000 | a liquid mixture containing pesticides in which sheep are dipped to kill parasites &%Antiparasitic+

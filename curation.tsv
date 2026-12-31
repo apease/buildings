@@ -655,3 +655,20 @@ scaffolding	new	Scaffold	StationaryArtifact	ConstructionTools.kif	batch 12; temp
 scaffold	new	Scaffold	StationaryArtifact	ConstructionTools.kif	batch 12; see scaffolding
 scaffold standard	new	ScaffoldStandard	StructuralMember	ConstructionTools.kif	batch 12; upright
 scaffold ledger	new	ScaffoldLedger	StructuralMember	ConstructionTools.kif	batch 12; joins two standards; maximumScaffoldBayLength
+nail gun	new	NailGun	PowerTool	ConstructionTools.kif	batch 13; not under Hammer (a HandTool); likely drives into wood
+jackhammer	new	Jackhammer	PowerTool	ConstructionTools.kif	batch 13; breaks rock or concrete; related to Hammer
+paintbrush	new	Paintbrush	PaintingDevice	ConstructionTools.kif	batch 13; also HandTool; has a Handle
+paint roller	new	PaintRoller	PaintingDevice	ConstructionTools.kif	batch 13; also HandTool; a rotating part; likely flat surfaces
+roller	alias	PaintRoller			batch 13; the painting tool sense
+abrasive	new	Abrasive	Substance	ConstructionTools.kif	batch 13; wears part of a surface away
+sandpaper	new	Sandpaper	Artifact	ConstructionTools.kif	batch 13; Abrasive superficial part on paper or fabric; likely Smoothing
+sealant	new	Sealant	Substance	ConstructionTools.kif	batch 13; partially fills a HoleRegion so no Fluid passes
+caulk	new	Caulk	Sealant	ConstructionTools.kif	batch 13; Pliable; fills holes in a StationaryArtifact
+caulking	new	Caulk	Sealant	ConstructionTools.kif	batch 13; see caulk
+caulking gun	new	CaulkingGun	Device	ConstructionTools.kif	batch 13; not under HandTool (motorized ones exist)
+concrete mixer	new	ConcreteMixer	Machine	ConstructionTools.kif	batch 13; cement, sand or gravel and water into Concrete; concretePlacementTimeLimit
+mixer	alias	ConcreteMixer			batch 13; the construction sense
+excavator	new	Excavator	PoweredVehicle	ConstructionTools.kif	batch 13; also LandVehicle; purpose Digging
+backhoe	new	Backhoe	Excavator	ConstructionTools.kif	batch 13; bucket at the back
+bulldozer	new	Bulldozer	PoweredVehicle	ConstructionTools.kif	batch 13; also LandVehicle; disjoint from Excavator; likely ContinuousTrack (Military.kif)
+hard hat	new	HardHat	Helmet	ConstructionTools.kif	batch 13; suspension rests on the head, shell does not

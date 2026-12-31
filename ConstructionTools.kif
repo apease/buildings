@@ -3,7 +3,9 @@
 ;;
 ;; An ontology of the tools and equipment of the building trades that
 ;; extends SUMO: hammers, chisels, saws, power tools, trowels, levels, tape
-;; measures, crowbars, wheelbarrows, sawhorses and scaffolds.  Terms were
+;; measures, crowbars, wheelbarrows, sawhorses, scaffolds, nail guns,
+;; jackhammers, painting tools, abrasives, sealants, concrete mixers,
+;; earthmoving machines and hard hats.  Terms were
 ;; taken from the Wikipedia "List of building materials"
 ;; <https://en.wikipedia.org/wiki/List_of_building_materials> (revision
 ;; 1386218326), its "List of tools and equipment", and the articles they
@@ -12,16 +14,22 @@
 ;; (1390781230), Hand saw (1389865491), Hacksaw (1300376518), Power tool
 ;; (1373855617), Circular saw (1381143804), Trowel (1368361170), Spirit
 ;; level (1383493815), Tape measure (1391814074), Crowbar (1390919984),
-;; Wheelbarrow (1392096749), Sawhorse (1377163706) and Scaffolding
-;; (1384653288).  Documentation marked [from Wikipedia] uses or adapts
+;; Wheelbarrow (1392096749), Sawhorse (1377163706), Scaffolding
+;; (1384653288), Nail gun (1393011528), Jackhammer (1360754282), Paintbrush
+;; (1392113611), Paint roller (1379564062), Abrasive (1378424038), Sandpaper
+;; (1391481289), Sealant (1370308618), Caulk (1393883203), Concrete mixer
+;; (1385523503), Excavator (1392386610), Backhoe (1349545623), Bulldozer
+;; (1390472108) and Hard hat (1385402052).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
 ;; Terms that SUMO already defines (Hammer, Saw, Screwdriver, Drill, Ruler,
 ;; HandTool, Shovel, Pliers, Nail, ...) are reused, not redefined.  This file
 ;; depends on Merge.kif, Mid-level-ontology.kif, Geography.kif (for Stone),
-;; Transportation.kif (for UnpoweredVehicle), Cars.kif (for HandTool and
-;; UnpoweredDevice), BuildingMaterials.kif and BuildingComponents.kif.
+;; Transportation.kif (for UnpoweredVehicle and PoweredVehicle), Cars.kif
+;; (for HandTool, UnpoweredDevice and Helmet), Economy.kif (for Cement),
+;; Military.kif (for ContinuousTrack), BuildingMaterials.kif and
+;; BuildingComponents.kif.
 ;;
 ;; Access to and use of these products is governed by the GNU General Public
 ;; License <http://www.gnu.org/copyleft/gpl.html>.  By using these products,
@@ -679,3 +687,463 @@ does not conform (&%conforms) to the policy. [from Wikipedia]")
     (greaterThan ?N ?M))
   (not
     (conforms ?S ?P)))
+
+;; ---------------------------------------------------------------------------
+;; Nail guns and jackhammers
+;; ---------------------------------------------------------------------------
+
+(subclass NailGun PowerTool)
+(documentation NailGun EnglishWrittenLanguage "A &%PowerTool used like a
+&%Hammer to drive &%Nails into &%Wood or other materials.  It is usually
+driven by compressed air; others use electromagnetism, a flammable gas or a
+small explosive charge. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage NailGun "nail gun")
+(termFormat EnglishWrittenLanguage NailGun "nailgun")
+(termFormat EnglishWrittenLanguage NailGun "nailer")
+(relatedInternalConcept NailGun Hammer)
+
+(=>
+  (instance ?G NailGun)
+  (hasPurpose ?G
+    (exists (?I ?N ?O)
+      (and
+        (instance ?I Impelling)
+        (instrument ?I ?G)
+        (patient ?I ?N)
+        (instance ?N Nail)
+        (destination ?I ?O)))))
+
+(=>
+  (instance ?G NailGun)
+  (modalAttribute
+    (exists (?I ?N ?O)
+      (and
+        (instance ?I Impelling)
+        (instrument ?I ?G)
+        (patient ?I ?N)
+        (instance ?N Nail)
+        (destination ?I ?O)
+        (material Wood ?O))) Likely))
+
+(subclass Jackhammer PowerTool)
+(documentation Jackhammer EnglishWrittenLanguage "A &%PowerTool that drives
+a chisel bit up and down like a &%Hammer, used to break (&%Breaking) rock
+(&%Rock), pavement and &%Concrete. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Jackhammer "jackhammer")
+(termFormat EnglishWrittenLanguage Jackhammer "pneumatic drill")
+(termFormat EnglishWrittenLanguage Jackhammer "demolition hammer")
+(termFormat EnglishWrittenLanguage Jackhammer "breaker")
+(relatedInternalConcept Jackhammer Hammer)
+
+(=>
+  (instance ?J Jackhammer)
+  (hasPurpose ?J
+    (exists (?B ?O)
+      (and
+        (instance ?B Breaking)
+        (instrument ?B ?J)
+        (patient ?B ?O)
+        (or
+          (material Rock ?O)
+          (instance ?O Concrete))))))
+
+;; ---------------------------------------------------------------------------
+;; Painting and finishing tools
+;; ---------------------------------------------------------------------------
+
+(subclass Paintbrush PaintingDevice)
+(subclass Paintbrush HandTool)
+(documentation Paintbrush EnglishWrittenLanguage "A brush (&%PaintingDevice)
+used to apply &%Paint: bristles clamped to a &%Handle. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Paintbrush "paintbrush")
+(termFormat EnglishWrittenLanguage Paintbrush "paint brush")
+
+(=>
+  (instance ?B Paintbrush)
+  (exists (?H)
+    (and
+      (instance ?H Handle)
+      (part ?H ?B))))
+
+(=>
+  (instance ?B Paintbrush)
+  (hasPurpose ?B
+    (exists (?P)
+      (and
+        (instance ?P Painting)
+        (instrument ?P ?B)))))
+
+(subclass PaintRoller PaintingDevice)
+(subclass PaintRoller HandTool)
+(disjoint PaintRoller Paintbrush)
+(documentation PaintRoller EnglishWrittenLanguage "A &%PaintingDevice for
+painting large flat (&%Flat) surfaces quickly: a frame with a &%Handle and a
+cylindrical roller cover that absorbs the &%Paint and turns (&%Rotating) to
+spread it on the surface. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage PaintRoller "paint roller")
+
+(=>
+  (instance ?R PaintRoller)
+  (exists (?H)
+    (and
+      (instance ?H Handle)
+      (part ?H ?R))))
+
+(=>
+  (and
+    (instance ?R PaintRoller)
+    (instance ?P Painting)
+    (instrument ?P ?R))
+  (exists (?C ?T)
+    (and
+      (part ?C ?R)
+      (instance ?T Rotating)
+      (subProcess ?T ?P)
+      (patient ?T ?C))))
+
+(=>
+  (and
+    (instance ?R PaintRoller)
+    (instance ?P Painting)
+    (instrument ?P ?R)
+    (patient ?P ?O))
+  (modalAttribute
+    (attribute ?O Flat) Likely))
+
+(subclass Abrasive Substance)
+(documentation Abrasive EnglishWrittenLanguage "A material used to shape or
+finish a surface by rubbing, which wears part of the surface away
+(&%SurfaceChange), as in grinding, polishing and sanding. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Abrasive "abrasive")
+(termFormat EnglishWrittenLanguage Abrasive "abrasive material")
+
+(=>
+  (instance ?A Abrasive)
+  (hasPurpose ?A
+    (exists (?S ?O ?P)
+      (and
+        (instance ?S SurfaceChange)
+        (instrument ?S ?A)
+        (patient ?S ?O)
+        (holdsDuring
+          (BeginFn
+            (WhenFn ?S))
+          (part ?P ?O))
+        (holdsDuring
+          (EndFn
+            (WhenFn ?S))
+          (not
+            (part ?P ?O)))))))
+
+(subclass Sandpaper Artifact)
+(subclass Sandpaper CorpuscularObject)
+(documentation Sandpaper EnglishWrittenLanguage "A sheet of &%Paper or cloth
+(&%Fabric) with an &%Abrasive glued to one face, used to remove material from
+a surface, usually to make it smoother (&%Smoothing). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Sandpaper "sandpaper")
+(termFormat EnglishWrittenLanguage Sandpaper "coated abrasive")
+(termFormat EnglishWrittenLanguage Sandpaper "emery paper")
+
+(=>
+  (instance ?S Sandpaper)
+  (exists (?A ?B)
+    (and
+      (instance ?A Abrasive)
+      (superficialPart ?A ?S)
+      (part ?B ?S)
+      (or
+        (instance ?B Paper)
+        (material Fabric ?B)))))
+
+(=>
+  (instance ?S Sandpaper)
+  (hasPurpose ?S
+    (exists (?C)
+      (and
+        (instance ?C SurfaceChange)
+        (instrument ?C ?S)))))
+
+(=>
+  (instance ?S Sandpaper)
+  (modalAttribute
+    (exists (?M)
+      (and
+        (instance ?M Smoothing)
+        (instrument ?M ?S))) Likely))
+
+;; ---------------------------------------------------------------------------
+;; Sealants, caulk and caulking guns
+;; ---------------------------------------------------------------------------
+
+(subclass Sealant Substance)
+(documentation Sealant EnglishWrittenLanguage "A &%Substance used to block
+the passage of &%Fluids through an opening in a material. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage Sealant "sealant")
+(termFormat EnglishWrittenLanguage Sealant "sealer")
+
+(=>
+  (instance ?S Sealant)
+  (hasPurpose ?S
+    (exists (?H)
+      (and
+        (instance ?H HoleRegion)
+        (partiallyFills ?S ?H)
+        (not
+          (exists (?M ?F)
+            (and
+              (instance ?M Motion)
+              (patient ?M ?F)
+              (attribute ?F Fluid)
+              (path ?M ?H))))))))
+
+(subclass Caulk Sealant)
+(documentation Caulk EnglishWrittenLanguage "A flexible (&%Pliable)
+&%Sealant used to close up joints and gaps in &%Buildings and other
+structures against water, air, dust and insects. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Caulk "caulk")
+(termFormat EnglishWrittenLanguage Caulk "caulking")
+(termFormat EnglishWrittenLanguage Caulk "calking")
+
+(=>
+  (instance ?C Caulk)
+  (attribute ?C Pliable))
+
+(=>
+  (instance ?C Caulk)
+  (hasPurpose ?C
+    (exists (?H ?S)
+      (and
+        (instance ?H HoleRegion)
+        (partiallyFills ?C ?H)
+        (hole ?H ?S)
+        (instance ?S StationaryArtifact)))))
+
+(subclass CaulkingGun Device)
+(documentation CaulkingGun EnglishWrittenLanguage "A &%Device that pushes
+&%Caulk out of a cartridge (&%Container) into a joint: a trigger moves a
+rod that pushes a plunger.  The rod may also be worked by a motor or by
+compressed air. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage CaulkingGun "caulking gun")
+(termFormat EnglishWrittenLanguage CaulkingGun "caulk gun")
+
+(=>
+  (instance ?G CaulkingGun)
+  (hasPurpose ?G
+    (exists (?P ?C ?K ?H)
+      (and
+        (instance ?P Putting)
+        (instrument ?P ?G)
+        (patient ?P ?C)
+        (instance ?C Caulk)
+        (origin ?P ?K)
+        (instance ?K Container)
+        (destination ?P ?H)
+        (instance ?H HoleRegion)))))
+
+;; ---------------------------------------------------------------------------
+;; Concrete mixers and earthmoving machines
+;; ---------------------------------------------------------------------------
+
+(subclass ConcreteMixer Machine)
+(documentation ConcreteMixer EnglishWrittenLanguage "A &%Machine that
+combines (&%Combining) &%Cement, aggregate (&%Sand or &%Gravel) and water
+(&%WaterSolution) into &%Concrete, usually in a revolving drum (&%Container).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage ConcreteMixer "concrete mixer")
+(termFormat EnglishWrittenLanguage ConcreteMixer "cement mixer")
+
+(=>
+  (instance ?M ConcreteMixer)
+  (hasPurpose ?M
+    (exists (?P ?K ?C ?A ?W)
+      (and
+        (instance ?P Combining)
+        (instrument ?P ?M)
+        (result ?P ?K)
+        (instance ?K Concrete)
+        (resource ?P ?C)
+        (instance ?C Cement)
+        (resource ?P ?A)
+        (or
+          (instance ?A Sand)
+          (instance ?A Gravel))
+        (resource ?P ?W)
+        (instance ?W WaterSolution)))))
+
+(=>
+  (instance ?M ConcreteMixer)
+  (modalAttribute
+    (exists (?D)
+      (and
+        (instance ?D Container)
+        (part ?D ?M)
+        (capability Rotating patient ?D))) Likely))
+
+(instance concretePlacementTimeLimit BinaryPredicate)
+(domain concretePlacementTimeLimit 1 Policy)
+(domain concretePlacementTimeLimit 2 TimeDuration)
+(documentation concretePlacementTimeLimit EnglishWrittenLanguage
+"(&%concretePlacementTimeLimit ?POLICY ?DURATION) means that the &%Policy
+?POLICY, such as a contract, requires &%Concrete loaded into a
+&%ConcreteMixer to be in place (&%Pouring) within ?DURATION after the
+loading ends.  Concrete placed later, with the time compared in any unit,
+does not conform (&%conforms) to the policy.  Many contractors set the limit
+at 90 minutes (&%MinuteDuration). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage concretePlacementTimeLimit "concrete placement time limit")
+
+(=>
+  (and
+    (concretePlacementTimeLimit ?POL ?MAX)
+    (instance ?MAX TimeDuration)
+    (equal ?MAX
+      (MeasureFn ?M ?U))
+    (instance ?K Concrete)
+    (instance ?L Putting)
+    (patient ?L ?K)
+    (destination ?L ?X)
+    (instance ?X ConcreteMixer)
+    (instance ?P Pouring)
+    (patient ?P ?K)
+    (duration
+      (TimeIntervalFn
+        (EndFn
+          (WhenFn ?L))
+        (BeginFn
+          (WhenFn ?P))) ?D)
+    (instance ?D TimeDuration)
+    (equal ?D
+      (MeasureFn ?N ?U))
+    (greaterThan ?N ?M))
+  (not
+    (conforms ?K ?POL)))
+
+(subclass Excavator LandVehicle)
+(subclass Excavator PoweredVehicle)
+(documentation Excavator EnglishWrittenLanguage "A heavy construction
+&%PoweredVehicle with a boom, a dipper arm and a bucket (&%Container) on a
+cab that turns (&%Rotating) on an undercarriage of tracks
+(&%ContinuousTrack) or wheels (&%Wheel).  It is used to dig (&%Digging)
+trenches, holes and foundations. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Excavator "excavator")
+(termFormat EnglishWrittenLanguage Excavator "power shovel")
+(termFormat EnglishWrittenLanguage Excavator "digger")
+
+(=>
+  (instance ?E Excavator)
+  (exists (?B)
+    (and
+      (instance ?B Container)
+      (part ?B ?E))))
+
+(=>
+  (instance ?E Excavator)
+  (hasPurpose ?E
+    (exists (?D)
+      (and
+        (instance ?D Digging)
+        (instrument ?D ?E)))))
+
+(subclass Backhoe Excavator)
+(documentation Backhoe EnglishWrittenLanguage "An &%Excavator whose digging
+bucket is on the end of a two-part arm mounted on the back (&%BackFn) of a
+tractor or loader. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage Backhoe "backhoe")
+
+(=>
+  (instance ?B Backhoe)
+  (exists (?C)
+    (and
+      (instance ?C Container)
+      (part ?C ?B)
+      (part ?C
+        (BackFn ?B)))))
+
+(subclass Bulldozer LandVehicle)
+(subclass Bulldozer PoweredVehicle)
+(disjoint Bulldozer Excavator)
+(documentation Bulldozer EnglishWrittenLanguage "A large tractor
+(&%PoweredVehicle) with a &%Metal blade at the front (&%FrontFn) for pushing
+(&%Pushing) soil (&%Soil), &%Sand, &%Snow, rubble or rock (&%Rock) during
+construction work.  It usually travels on tracks (&%ContinuousTrack).
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Bulldozer "bulldozer")
+(termFormat EnglishWrittenLanguage Bulldozer "dozer")
+
+(=>
+  (instance ?B Bulldozer)
+  (exists (?L)
+    (and
+      (instance ?L EngineeringComponent)
+      (material Metal ?L)
+      (part ?L
+        (FrontFn ?B)))))
+
+(=>
+  (instance ?B Bulldozer)
+  (hasPurpose ?B
+    (exists (?P ?O)
+      (and
+        (instance ?P Pushing)
+        (instrument ?P ?B)
+        (patient ?P ?O)
+        (or
+          (instance ?O Soil)
+          (instance ?O Snow)
+          (material Rock ?O))))))
+
+(=>
+  (instance ?B Bulldozer)
+  (modalAttribute
+    (exists (?T)
+      (and
+        (instance ?T ContinuousTrack)
+        (part ?T ?B))) Likely))
+
+;; ---------------------------------------------------------------------------
+;; Hard hats
+;; ---------------------------------------------------------------------------
+
+(subclass HardHat Helmet)
+(documentation HardHat EnglishWrittenLanguage "A &%Helmet worn at
+construction and industrial sites to protect the &%Head of the wearer
+(&%wears) from injury (&%Injuring) by falling (&%Falling) objects.  A
+suspension inside, which rests on the head, keeps the shell away from it.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage HardHat "hard hat")
+(termFormat EnglishWrittenLanguage HardHat "safety hat")
+
+(=>
+  (and
+    (instance ?H HardHat)
+    (wears ?P ?H)
+    (instance ?P Human))
+  (hasPurpose ?H
+    (not
+      (exists (?F ?O ?I ?HEAD)
+        (and
+          (instance ?F Falling)
+          (patient ?F ?O)
+          (instance ?I Injuring)
+          (causes ?F ?I)
+          (instance ?HEAD Head)
+          (part ?HEAD ?P)
+          (patient ?I ?HEAD))))))
+
+(=>
+  (and
+    (instance ?H HardHat)
+    (wears ?P ?H)
+    (instance ?HEAD Head)
+    (part ?HEAD ?P))
+  (exists (?SHELL ?SUSP)
+    (and
+      (part ?SHELL ?H)
+      (part ?SUSP ?H)
+      (not
+        (equal ?SHELL ?SUSP))
+      (connected ?SUSP ?SHELL)
+      (meetsSpatially ?SUSP ?HEAD)
+      (not
+        (meetsSpatially ?SHELL ?HEAD)))))
