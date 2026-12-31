@@ -9,6 +9,13 @@ The `.kif` ontology files are released under the GNU General Public License
 <http://www.gnu.org/copyleft/gpl.html>, as stated in each file's header, the
 same terms as the SUMO ontology they extend.
 
+## Tools, tests and reports
+
+The scripts in `tools/`, the test questions in `tests/` and the reports in
+`reports/` are also released under the GNU General Public License
+<http://www.gnu.org/copyleft/gpl.html>. Wikipedia text quoted or adapted in
+the reports stays under CC BY-SA 4.0, as described below.
+
 ## Wikipedia material (CC BY-SA 4.0)
 
 Documentation strings marked `[from Wikipedia]`, the list entries in
