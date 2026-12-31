@@ -17,7 +17,7 @@ asphalt shingle	new	AsphaltShingle	Shingle	BuildingMaterials.kif	batch 6; an Asp
 australian	skip-noise
 bamboo	check-sense	Bamboo			Food.kif Bamboo is the plant; material use needs a substance term
 baseboard	new	Baseboard	Molding	BuildingComponents.kif	not ArtWork
-bay window	new	BayWindow	Window	BuildingComponents.kif
+bay window	new	BayWindow	Window	BuildingComponents.kif	batch 8; a window between two others
 biocomposite	new	Biocomposite	CompositeMaterial	BuildingMaterials.kif
 bookcase	new	Bookcase	Furniture	BuildingComponents.kif	relate Shelf
 brick	reuse	Brick			SUMO Brick is fired clay
@@ -61,8 +61,8 @@ decking	new	Deck	StationaryArtifact	BuildingComponents.kif	relate Porch, Balcony
 decorative	skip-abstract
 dimensional lumber	new	DimensionalLumber	Lumber	BuildingMaterials.kif	nominal vs actual size tests
 door	reuse	Door
-door hardware	new	DoorHardware	EngineeringComponent	BuildingComponents.kif	groups Hinge, Lock, Doorknob
-dormer	new	Dormer	StationaryArtifact	BuildingComponents.kif	contains a Window; part of a Roof
+door hardware	new	DoorHardware	EngineeringComponent	BuildingComponents.kif	batch 8; connected to a Door; Hinge and Lock not made subclasses (they are not all on doors)
+dormer	new	Dormer	StationaryArtifact	BuildingComponents.kif	batch 8; part of a Roof; likely holds a Window
 double hung	new	DoubleHungWindow	Window	BuildingComponents.kif
 double tee	new	DoubleTee	StructuralMember	BuildingComponents.kif	precast; low priority
 drip edge	new	DripEdge	EngineeringComponent	BuildingComponents.kif	low priority
@@ -90,7 +90,7 @@ fire sheet	skip-unclear				meaning unclear in roofing article
 fire suppression	reuse	FireSprinklerSystem			also FireExtinguisher
 flat roof	new	FlatRoof	Roof	BuildingComponents.kif
 floor	reuse	Floor
-folding door	new	FoldingDoor	Door	BuildingComponents.kif
+folding door	new	FoldingDoor	Door	BuildingComponents.kif	batch 8; hinged panels
 framing	new	BuildingFrame	StationaryArtifact	BuildingComponents.kif
 furnishing	reuse	Furniture			out of scope beyond linking
 furniture	reuse	Furniture
@@ -173,7 +173,7 @@ shiplap	new	Shiplap	Lumber	BuildingMaterials.kif
 silicone based liquid roofing.	alias	LiquidRoofing
 sill	new	SillPlate	StructuralMember	BuildingComponents.kif	batch 5; likely on a BuildingFoundation and preserved against decay
 skylight	reuse	Skylight
-sliding glass door	new	SlidingGlassDoor	Door	BuildingComponents.kif
+sliding glass door	new	SlidingGlassDoor	Door	BuildingComponents.kif	batch 8; glass panels, one slides
 solar shingle	new	SolarShingle	Shingle	BuildingMaterials.kif	low priority
 spray foam	new	SprayFoamInsulation	BuildingInsulation	BuildingMaterials.kif
 staff	new	StaffPlaster	Plaster	BuildingMaterials.kif	the artificial stone; low priority
@@ -246,7 +246,7 @@ wall covering	new	WallCovering	Artifact	BuildingComponents.kif
 floor covering	new	FloorCovering	Artifact	BuildingComponents.kif	batch 7; Rug now under FloorCovering; above the Subfloor
 concrete block	new	ConcreteBlock	BoardOrBlock	BuildingMaterials.kif	termFormat CMU, cinder block; batch 2
 reinforced concrete	new	ReinforcedConcrete	Concrete	BuildingMaterials.kif	contains Rebar; batch 2
-doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif
+doorknob	new	Doorknob	DoorHardware	BuildingComponents.kif	batch 8; also a Handle; purpose: turned to open a door
 slate	new	Slate	Rock	BuildingMaterials.kif	batch 6; slate shingles last at least 60 years
 granite	new	Granite	Rock	BuildingMaterials.kif	coverage-check gap
 limestone	new	Limestone	Rock	BuildingMaterials.kif	coverage-check gap
@@ -614,3 +614,7 @@ header	new	Header	Beam	BuildingComponents.kif	batch 5; lintel
 foundation	new	BuildingFoundation	StationaryArtifact	BuildingComponents.kif	batch 5; not Foundation, which reads as the organization
 service life	new	serviceLife		BuildingMaterials.kif	batch 6; relation Object to TimeDuration; older than it -> likely Removing
 linoleum	new	Linoleum	FloorCovering	BuildingComponents.kif	batch 7; service life at least 20 years
+casement window	new	CasementWindow	Window	BuildingComponents.kif	batch 8; sash on side hinges, can rotate
+double-hung window	new	DoubleHungWindow	Window	BuildingComponents.kif	batch 8; two sashes, one above the other, slide
+window sash	new	WindowSash	Artifact	BuildingComponents.kif	batch 8; holds the Glass; possibly vinyl
+garage door	new	GarageDoor	Door	BuildingComponents.kif	batch 8; part of a Garage; purpose: an Automobile passes

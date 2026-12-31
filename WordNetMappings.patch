@@ -1,5 +1,14 @@
 --- a/WordNetMappings/WordNetMappings30-noun.txt	2026-12-29 11:14:47.151768771 -0800
-+++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 15:45:18.109203826 -0800
++++ b/WordNetMappings/WordNetMappings30-noun.txt	2026-12-30 17:09:57.779780635 -0800
+@@ -15120,7 +15120,7 @@
+ 02812949 06 n 01 bayonet 0 002 @ 03624134 n 0000 + 01231980 v 0101 | a knife that can be fixed to the end of a rifle and used as a weapon &%Weapon+
+ 02813089 06 n 01 Bayonne_Bridge 0 002 @i 04311004 n 0000 #p 09113207 n 0000 | a steel arch bridge connecting New Jersey and Staten Island at Bayonne, New Jersey &%StationaryArtifact+
+ 02813252 06 n 01 bay_rum 0 001 @ 02683791 n 0000 | an aromatic liquid originally obtained by distilling the leaves of the bayberry tree with rum &%Solution+
+-02813399 06 n 02 bay_window 0 bow_window 0 002 @ 04587648 n 0000 ~ 03855333 n 0000 | a window that sticks out from the outside wall of a house &%Window+
++02813399 06 n 02 bay_window 0 bow_window 0 002 @ 04587648 n 0000 ~ 03855333 n 0000 | a window that sticks out from the outside wall of a house &%BayWindow=
+ 02813544 06 n 02 bazaar 0 bazar 0 001 @ 04202417 n 0000 | a shop where a variety of goods are sold &%RetailStore+
+ 02813645 06 n 02 bazaar 1 bazar 1 001 @ 03722288 n 0000 | a street of small shops (especially in Orient) &%Marketplace+
+ 02813752 06 n 01 bazooka 0 001 @ 03647520 n 0000 | a portable rocket launcher used by infantrymen as an antitank weapon &%Weapon+
 @@ -15140,7 +15140,7 @@
  02815600 06 n 02 beads 0 string_of_beads 0 003 @ 04338359 n 0000 ~ 04109335 n 0000 ~ 04549407 n 0000 | several beads threaded together on a string &%ArtWork+
  02815749 06 n 01 beaker 0 001 @ 03147509 n 0000 | a cup (usually without a handle) &%Artifact+
@@ -9,6 +18,17 @@
  02816381 06 n 01 beam 2 001 @ 04213626 n 0000 | the broad side of a ship; "they sighted land on the port beam" &%Device+
  02816494 06 n 01 beam_balance 0 002 @ 02777100 n 0000 ~ 02708555 n 0000 | a balance consisting of a lever with two equal arms and a pan suspended from each arm &%Device+
  02816656 06 n 01 beanbag 0 001 @ 02773037 n 0000 | a small cloth bag filled with dried beans; thrown in games &%Bag+
+@@ -16120,8 +16120,8 @@
+ 02975994 06 n 02 casein_paint 0 casein 0 001 @ 04557308 n 0000 | a water-base paint made with a protein precipitated from milk &%Solution+
+ 02976123 06 n 02 case_knife 1 sheath_knife 0 001 @ 03623556 n 0000 | a knife with a fixed blade that is carried in a sheath &%Knife+
+ 02976249 06 n 01 case_knife 2 001 @ 04380346 n 0000 | a metal blade with a handle; used as cutlery &%Device+
+-02976350 06 n 01 casement 0 001 @ 04136510 n 0000 | a window sash that is hinged (usually on one side) &%Artifact+
+-02976455 06 n 01 casement_window 0 001 @ 04587648 n 0000 | a window with one or more casements &%Window+
++02976350 06 n 01 casement 0 001 @ 04136510 n 0000 | a window sash that is hinged (usually on one side) &%WindowSash+
++02976455 06 n 01 casement_window 0 001 @ 04587648 n 0000 | a window with one or more casements &%CasementWindow=
+ 02976552 06 n 01 casern 0 001 @ 02794779 n 0000 | military barracks in a garrison town &%Building+
+ 02976641 06 n 03 case_shot 0 canister 1 canister_shot 0 002 @ 02703275 n 0000 %p 04205759 n 0000 | a metallic cylinder packed with shot and used as ammunition in a firearm &%Device+
+ 02976815 06 n 01 cash_bar 0 001 @ 02789487 n 0000 | a counter at a large party where you can purchase drinks by the glass &%Corporation+
 @@ -16461,7 +16461,7 @@
  03031422 06 n 03 cigar_lighter 0 cigarette_lighter 0 pocket_lighter 0 001 @ 03666591 n 0000 | a lighter for cigars or cigarettes &%Device+
  03031553 06 n 02 cimetidine 0 Tagamet 0 003 @ 03522239 n 0000 @ 14778019 n 0000 ;u 06845599 n 0201 | a drug (trade name Tagamet) used to treat peptic ulcers by decreasing the secretion of stomach acid &%Antacid+
@@ -27,6 +47,33 @@
  03074380 06 n 02 column 1 pillar 1 003 @ 04341686 n 0000 ~ 03837869 n 0000 ~ 04458633 n 0000 | a vertical cylindrical structure standing alone and not supporting anything (such as a monument) &%StationaryArtifact+
  03074574 06 n 02 column 2 chromatography_column 0 001 @ 04493505 n 0000 | a vertical glass tube used in column chromatography; a mixture is poured in the top and washed through a stationary substance where components of the mixture are adsorbed selectively to form colored bands &%Filter=
  03074855 06 n 01 comb 0 007 @ 03183080 n 0000 + 01596645 v 0101 + 00038365 v 0101 ~ 03150661 n 0000 ~ 03341035 n 0000 ~ 03973285 n 0000 %p 04452848 n 0000 | a flat device with narrow pointed teeth on one edge; disentangles or arranges hair &%BrushOrComb+
+@@ -17579,7 +17579,7 @@
+ 03222516 06 n 03 doorbell 0 bell 2 buzzer 0 004 @ 04027023 n 0000 + 02182109 v 0301 + 00792304 v 0301 ~ 03824197 n 0000 | a push button at an outer door that gives a ringing or buzzing signal when pushed &%SwitchDevice+
+ 03222722 06 n 02 doorframe 0 doorcase 0 003 @ 03391770 n 0000 #p 03224032 n 0000 %p 03222857 n 0000 | the frame that supports a door &%Artifact+
+ 03222857 06 n 02 doorjamb 0 doorpost 0 002 @ 03592773 n 0000 #p 03222722 n 0000 | a jamb for a door &%Artifact+
+-03222959 06 n 02 doorknob 0 doorhandle 0 003 @ 03626014 n 0000 #p 03307274 n 0000 ;r 08860123 n 0000 | a knob used to release the catch when opening a door (often called `doorhandle' in Great Britain) &%Device+
++03222959 06 n 02 doorknob 0 doorhandle 0 003 @ 03626014 n 0000 #p 03307274 n 0000 ;r 08860123 n 0000 | a knob used to release the catch when opening a door (often called `doorhandle' in Great Britain) &%Doorknob=
+ 03223162 06 n 01 doorlock 0 004 @ 03682487 n 0000 #p 03307274 n 0000 #p 02963821 n 0000 ~ 03824589 n 0000 | a lock on an exterior door &%Lock+
+ 03223299 06 n 02 doormat 0 welcome_mat 0 001 @ 03727837 n 0000 | a mat placed outside an exterior door for wiping the shoes before entering &%Device+
+ 03223441 06 n 01 doornail 0 001 @ 03804744 n 0000 | a nail with a large head; formerly used to decorate doors &%Nail+
+@@ -17589,7 +17589,7 @@
+ 03224032 06 n 04 doorway 0 door 1 room_access 0 threshold 2 007 @ 03290771 n 0000 #p 04546855 n 0000 %p 02977619 n 0000 %p 03221720 n 0000 %p 03222722 n 0000 %p 03223686 n 0000 ~ 03307274 n 0000 | the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close; "he stuck his head in the doorway" &%Doorway=
+ 03224387 06 n 01 dooryard 0 001 @ 04610879 n 0000 | a yard outside the front or rear door of a house &%LandArea+
+ 03224490 06 n 01 Doppler_radar 0 001 @ 04039848 n 0000 | radar that uses the Doppler shift to measure velocity &%Radar+
+-03224603 06 n 02 dormer 0 dormer_window 0 001 @ 04587648 n 0000 | a gabled extension built out from a sloping roof to accommodate a vertical window &%Window+
++03224603 06 n 02 dormer 0 dormer_window 0 001 @ 04587648 n 0000 | a gabled extension built out from a sloping roof to accommodate a vertical window &%Dormer=
+ 03224753 06 n 01 dormer_window 1 002 @ 04587648 n 0000 ~ 03868324 n 0000 | the window in a gabled extension built to accommodate a window &%Window+
+ 03224893 06 n 05 dormitory 0 dorm 0 residence_hall 0 hall 4 student_residence 0 003 @ 03679384 n 0000 @ 02913152 n 0000 ~ 03479397 n 0000 | a college or university building containing living quarters for students &%Dormitory+
+ 03225108 06 n 03 dormitory 1 dormitory_room 0 dorm_room 0 001 @ 02821627 n 0000 | a large sleeping room containing several beds &%Bedroom+
+@@ -17606,7 +17606,7 @@
+ 03226743 06 n 02 double_crochet 0 double_stitch 0 003 @ 03133177 n 0000 + 01673137 v 0202 + 01673137 v 0101 | a kind of crochet stitch &%Attaching+
+ 03226880 06 n 01 double_door 0 001 @ 03221720 n 0000 | two vertical doors that meet in the middle of the door frame when closed &%Door+
+ 03227010 06 n 01 double_glazing 0 001 @ 04587648 n 0000 | a window with two panes of glass and a space between them; reduces heat and noise transmission through the window &%Window+
+-03227184 06 n 01 double-hung_window 0 002 @ 04587648 n 0000 %p 04211356 n 0000 | a window having two sashes that slide up and down &%Window+
++03227184 06 n 01 double-hung_window 0 002 @ 04587648 n 0000 %p 04211356 n 0000 | a window having two sashes that slide up and down &%DoubleHungWindow=
+ 03227317 06 n 01 double_knit 0 001 @ 03625355 n 0000 | a knit fabric similar to jersey that is made with two sets of needles producing a double thickness joined by interlocking stitches &%Fabric+
+ 03227505 06 n 04 double-prop 0 double-propeller_plane 0 twin-prop 0 twin-propeller-plane 0 001 @ 04012084 n 0000 | a propeller plane with an engine that drives two propellers in opposite directions (for stability) &%PropellerPlane+
+ 03227721 06 n 01 doubler 0 001 @ 03277771 n 0000 | an electronic device that doubles the voltage or the frequency of an input signal &%ElectricDevice+
 @@ -18178,7 +18178,7 @@
  03330947 06 n 02 fetter 0 hobble 0 003 @ 04181228 n 0000 + 01289633 v 0202 + 01288052 v 0101 | a shackle for the ankles or feet &%Device+
  03331077 06 n 02 fez 0 tarboosh 0 001 @ 02954340 n 0000 | a felt cap (usually red) for a man; shaped like a flat-topped cone with a tassel that hangs from the crown &%Hat+
@@ -45,6 +92,15 @@
  03366974 06 n 01 floor_joist 0 001 @ 03601840 n 0000 | joist that supports a floor &%EngineeringComponent+
  03367059 06 n 01 floor_lamp 0 001 @ 03636649 n 0000 | a lamp that stands on the floor &%Device+
  03367147 06 n 01 floor_plan 0 002 @ 03954199 n 0000 ~ 03463561 n 0000 | scale drawing of a horizontal section through a building at a given level; contrasts with elevation &%Blueprint+
+@@ -18462,7 +18462,7 @@
+ 03376279 06 n 01 folder 0 004 @ 03122748 n 0000 + 01277974 v 0101 ~ 03337383 n 0000 ~ 03729308 n 0000 | covering that is folded over to protect the contents &%Artifact+
+ 03376438 06 n 07 folderal 0 falderol 0 frill 1 gimcrackery 0 gimcrack 0 nonsense 0 trumpery 0 001 @ 03169390 n 0000 | ornamental objects of no great value &%SubjectiveAssessmentAttribute+
+ 03376595 06 n 01 folding_chair 0 005 @ 03001627 n 0000 ~ 02946270 n 0000 ~ 03168217 n 0000 %p 04119892 n 0000 ~ 04610176 n 0000 | a chair that can be folded flat for storage &%Chair+
+-03376771 06 n 02 folding_door 0 accordion_door 0 001 @ 03579538 n 0000 | an interior door that opens by folding back in sections (rather than by swinging on hinges) &%Artifact+
++03376771 06 n 02 folding_door 0 accordion_door 0 001 @ 03579538 n 0000 | an interior door that opens by folding back in sections (rather than by swinging on hinges) &%FoldingDoor=
+ 03376938 06 n 01 folding_saw 0 001 @ 04140064 n 0000 | a saw with a toothed blade that folds into a handle (the way a pocketknife folds) &%Saw+
+ 03377077 06 n 02 foliation 0 foliage 0 004 @ 02734423 n 0000 ;c 06123363 n 0000 + 01670051 v 0201 + 01670051 v 0101 | (architecture) leaf-like architectural ornament &%ArtWork+
+ 03377245 06 n 01 folio 0 001 @ 02870092 n 0000 | a book (or manuscript) consisting of large sheets of paper folded in the middle to make two leaves or four pages; "the first folio of Shakespeare's plays" &%Book+
 @@ -18526,7 +18526,7 @@
  03386544 06 n 01 Foucault_pendulum 0 001 @ 03909160 n 0000 | pendulum with a long wire; can swing in any direction; the change in the swing plane demonstrates the earth's rotation &%Pendulum+
  03386726 06 n 01 foulard 0 001 @ 03309808 n 0000 | a light plain-weave or twill-weave silk or silklike fabric (usually with a printed design) &%Fabric+
@@ -162,6 +218,20 @@
  04118538 06 n 01 rugby_ball 0 001 @ 02778669 n 0000 | inflated oval ball used in playing rugby &%RugbyBall=
  04118635 06 n 01 ruin 0 003 @ 02913152 n 0000 + 00578993 v 0101 + 01566490 v 0101 | a ruined building; "they explored several Roman ruins" &%Building+
  04118776 06 n 02 rule 0 ruler 0 007 @ 03735637 n 0000 + 01690020 v 0201 + 01690020 v 0101 ~ 02967081 n 0000 ~ 03380647 n 0000 ~ 03753514 n 0000 ~ 04611916 n 0000 | measuring stick consisting of a strip of wood or metal or plastic with a straight edge that is used for drawing straight lines and measuring lengths &%Ruler+
+@@ -22979,11 +22979,11 @@
+ 04136045 06 n 01 sarcophagus 0 001 @ 03064758 n 0000 | a stone coffin (usually bearing sculpture or inscriptions) &%Artifact+
+ 04136161 06 n 02 sari 0 saree 0 001 @ 03236735 n 0000 | a dress worn primarily by Hindu women; consists of several yards of light material that is draped around the body &%Dress+
+ 04136333 06 n 01 sarong 0 001 @ 04230808 n 0000 | a loose skirt consisting of brightly colored fabric wrapped around the body; worn by both women and men in the South Pacific &%Clothing+
+-04136510 06 n 02 sash 0 window_sash 0 003 @ 03391770 n 0000 #p 04587648 n 0000 ~ 02976350 n 0000 | a framework that holds the panes of a window in the window frame &%Artifact+
++04136510 06 n 02 sash 0 window_sash 0 003 @ 03391770 n 0000 #p 04587648 n 0000 ~ 02976350 n 0000 | a framework that holds the panes of a window in the window frame &%WindowSash=
+ 04136676 06 n 02 sash_cord 0 sash_line 0 001 @ 03106110 n 0000 | a strong cord connecting a sash weight to a sliding sash &%String+
+ 04136800 06 n 03 sash_fastener 0 sash_lock 0 window_lock 0 002 @ 03682487 n 0000 #p 04587648 n 0000 | a lock attached to the sashes of a double hung window that can fix both in the shut position &%Lock+
+ 04136997 06 n 01 sash_weight 0 001 @ 03118539 n 0000 | a counterweight for a sliding sash &%Device+
+-04137089 06 n 01 sash_window 0 001 @ 04587648 n 0000 | a window with (usually two) sashes that slide vertically to let in air &%Window+
++04137089 06 n 01 sash_window 0 001 @ 04587648 n 0000 | a window with (usually two) sashes that slide vertically to let in air &%DoubleHungWindow=
+ 04137217 06 n 01 satchel 0 001 @ 02774630 n 0000 | luggage consisting of a small case with a flat bottom and (usually) a shoulder strap &%TravelContainer+
+ 04137355 06 n 01 sateen 0 001 @ 03309808 n 0000 | a cotton fabric with a satiny finish &%Fabric+
+ 04137444 06 n 03 satellite 0 artificial_satellite 0 orbiter 0 011 @ 03294048 n 0000 + 02043982 v 0302 + 00969137 v 0101 ~ 02751490 n 0000 ~ 03077741 n 0000 %p 04257790 n 0000 ~ 04264914 n 0000 ~ 04266162 n 0000 ~ 04290615 n 0000 ~ 04290762 n 0000 ~ 04567593 n 0000 | man-made equipment that orbits around the earth or the moon &%ArtificialSatellite+
 @@ -23026,7 +23026,7 @@
  04142731 06 n 02 scanner 0 electronic_scanner 0 002 @ 03181293 n 0000 + 01318659 v 0101 | a radio receiver that moves automatically across some selected range of frequencies looking for some signal or condition; "they used scanners to monitor police radio channels" &%ReceiverDevice+
  04142999 06 n 01 scanner 1 002 @ 03207305 n 0000 + 01318659 v 0101 | a radar dish that rotates or oscillates in order to scan a broad area &%Device+

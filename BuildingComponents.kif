@@ -12,8 +12,12 @@
 ;; (1384485444), Lath and plaster (1391426935), Column (1388665400), Lintel
 ;; (1389084129), Sill plate (1373704821), Foundation (engineering)
 ;; (1368412007), Purlin (1286431168), I-beam (1391865056), Metal roof
-;; (1391802792), Flooring (1393883206), Carpet (1389791332) and Linoleum
-;; (1387285035).  Documentation marked [from Wikipedia] uses or adapts
+;; (1391802792), Flooring (1393883206), Carpet (1389791332), Linoleum
+;; (1387285035), Window (1391202873), Sash window (1362697499), Casement
+;; window (1389722021), Bay window (1362694866), Dormer (1368997632), Door
+;; (1390267847), Sliding glass door (1393351209), Folding door (1391709742),
+;; Garage door (1386065362), Door furniture (1370139677) and Door handle
+;; (1391896968).  Documentation marked [from Wikipedia] uses or adapts
 ;; Wikipedia text, available under the Creative Commons Attribution-ShareAlike
 ;; 4.0 License.
 ;;
@@ -431,6 +435,250 @@ which do not let water through.  A metal roof covering has a
       (MeasureFn 30 YearDuration)
       (MeasureFn ?MIN ?U)))
   (greaterThanOrEqualTo ?N ?MIN))
+
+;; ---------------------------------------------------------------------------
+;; Windows
+;; ---------------------------------------------------------------------------
+
+(subclass WindowSash Artifact)
+(subclass WindowSash CorpuscularObject)
+(documentation WindowSash EnglishWrittenLanguage "The frame that holds the
+&%Glass of a &%Window and that may be moved to open the window.  Sashes may
+be made of vinyl (&%Plastic). [from Wikipedia]")
+(termFormat EnglishWrittenLanguage WindowSash "sash")
+(termFormat EnglishWrittenLanguage WindowSash "window sash")
+
+(=>
+  (instance ?S WindowSash)
+  (exists (?W ?G)
+    (and
+      (instance ?W Window)
+      (part ?S ?W)
+      (instance ?G Glass)
+      (part ?G ?S))))
+
+(=>
+  (instance ?S WindowSash)
+  (modalAttribute
+    (material Plastic ?S) Possibility))
+
+(subclass CasementWindow Window)
+(documentation CasementWindow EnglishWrittenLanguage "A &%Window whose
+&%WindowSash is attached to the window frame by one or more &%Hinges at the
+side, so that it swings (&%Rotating) open. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage CasementWindow "casement window")
+(termFormat EnglishWrittenLanguage CasementWindow "casement")
+
+(=>
+  (instance ?W CasementWindow)
+  (exists (?S ?F ?H)
+    (and
+      (instance ?S WindowSash)
+      (part ?S ?W)
+      (part ?F ?W)
+      (not
+        (equal ?S ?F))
+      (instance ?H Hinge)
+      (connects ?H ?S ?F))))
+
+(=>
+  (and
+    (instance ?W CasementWindow)
+    (instance ?S WindowSash)
+    (part ?S ?W))
+  (capability Rotating patient ?S))
+
+(subclass DoubleHungWindow Window)
+(documentation DoubleHungWindow EnglishWrittenLanguage "A &%Window with two
+sashes (&%WindowSash), one above the other, that slide up and down in the
+window frame. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage DoubleHungWindow "double-hung window")
+(termFormat EnglishWrittenLanguage DoubleHungWindow "sash window")
+(termFormat EnglishWrittenLanguage DoubleHungWindow "hung sash window")
+
+(=>
+  (instance ?W DoubleHungWindow)
+  (exists (?S1 ?S2)
+    (and
+      (instance ?S1 WindowSash)
+      (instance ?S2 WindowSash)
+      (part ?S1 ?W)
+      (part ?S2 ?W)
+      (orientation ?S1 ?S2 Above))))
+
+(=>
+  (and
+    (instance ?W DoubleHungWindow)
+    (instance ?S WindowSash)
+    (part ?S ?W))
+  (capability Translocation patient ?S))
+
+(disjoint CasementWindow DoubleHungWindow)
+
+(subclass BayWindow Window)
+(documentation BayWindow EnglishWrittenLanguage "A &%Window that sticks out
+from the main &%Wall of a &%Building and forms a bay in a &%Room.  It is
+made of a central window between two or more smaller windows, such as
+&%CasementWindows. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage BayWindow "bay window")
+(termFormat EnglishWrittenLanguage BayWindow "bow window")
+
+(=>
+  (instance ?B BayWindow)
+  (exists (?C ?S1 ?S2)
+    (and
+      (instance ?C Window)
+      (instance ?S1 Window)
+      (instance ?S2 Window)
+      (part ?C ?B)
+      (part ?S1 ?B)
+      (part ?S2 ?B)
+      (not
+        (equal ?C ?S1))
+      (not
+        (equal ?C ?S2))
+      (not
+        (equal ?S1 ?S2))
+      (between ?S1 ?C ?S2))))
+
+(subclass Dormer StationaryArtifact)
+(documentation Dormer EnglishWrittenLanguage "A small roofed structure
+that sticks out from the slope of a &%Roof.  It usually holds a &%Window.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Dormer "dormer")
+(termFormat EnglishWrittenLanguage Dormer "dormer window")
+
+(=>
+  (instance ?D Dormer)
+  (exists (?R)
+    (and
+      (instance ?R Roof)
+      (part ?D ?R))))
+
+(=>
+  (instance ?D Dormer)
+  (modalAttribute
+    (exists (?W)
+      (and
+        (instance ?W Window)
+        (part ?W ?D)))
+    Likely))
+
+;; ---------------------------------------------------------------------------
+;; Doors and door hardware
+;; ---------------------------------------------------------------------------
+
+(subclass SlidingGlassDoor Door)
+(documentation SlidingGlassDoor EnglishWrittenLanguage "A &%Door made
+mostly of &%Glass, with two or more panels, at least one of which slides
+(&%Translocation) along a track beside the others. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage SlidingGlassDoor "sliding glass door")
+(termFormat EnglishWrittenLanguage SlidingGlassDoor "patio door")
+
+(=>
+  (instance ?D SlidingGlassDoor)
+  (exists (?P1 ?P2)
+    (and
+      (part ?P1 ?D)
+      (part ?P2 ?D)
+      (not
+        (equal ?P1 ?P2))
+      (material Glass ?P1)
+      (material Glass ?P2)
+      (capability Translocation patient ?P1))))
+
+(subclass FoldingDoor Door)
+(documentation FoldingDoor EnglishWrittenLanguage "A &%Door that opens by
+folding back in panels joined by &%Hinges.  It is also called a bi-fold
+door, though it often has more than two panels. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage FoldingDoor "folding door")
+(termFormat EnglishWrittenLanguage FoldingDoor "bi-fold door")
+
+(=>
+  (instance ?D FoldingDoor)
+  (exists (?P1 ?P2 ?H)
+    (and
+      (part ?P1 ?D)
+      (part ?P2 ?D)
+      (not
+        (equal ?P1 ?P2))
+      (instance ?H Hinge)
+      (part ?H ?D)
+      (connects ?H ?P1 ?P2))))
+
+(subclass GarageDoor Door)
+(documentation GarageDoor EnglishWrittenLanguage "A large &%Door of a
+&%Garage, big enough for an &%Automobile to drive through.  Garage doors
+may be made of &%Wood, metal (&%Steel or &%Aluminum) or fiberglass. [from
+Wikipedia]")
+(termFormat EnglishWrittenLanguage GarageDoor "garage door")
+
+(=>
+  (instance ?D GarageDoor)
+  (exists (?G)
+    (and
+      (instance ?G Garage)
+      (part ?D ?G))))
+
+(=>
+  (instance ?D GarageDoor)
+  (hasPurpose ?D
+    (exists (?M ?A ?H)
+      (and
+        (instance ?M Translocation)
+        (instance ?A Automobile)
+        (patient ?M ?A)
+        (instance ?H Human)
+        (agent ?M ?H)
+        (path ?M ?D)))))
+
+(=>
+  (instance ?D GarageDoor)
+  (and
+    (modalAttribute
+      (material Wood ?D) Possibility)
+    (modalAttribute
+      (material Steel ?D) Possibility)
+    (modalAttribute
+      (material Aluminum ?D) Possibility)))
+
+(subclass DoorHardware EngineeringComponent)
+(documentation DoorHardware EnglishWrittenLanguage "An &%EngineeringComponent
+attached (&%connected) to a &%Door to make it work, such as a &%Hinge, a
+&%Lock or a &%Doorknob. [from Wikipedia]")
+(termFormat EnglishWrittenLanguage DoorHardware "door hardware")
+(termFormat EnglishWrittenLanguage DoorHardware "door furniture")
+
+(=>
+  (instance ?H DoorHardware)
+  (exists (?D)
+    (and
+      (instance ?D Door)
+      (connected ?H ?D))))
+
+(subclass Doorknob Handle)
+(subclass Doorknob DoorHardware)
+(documentation Doorknob EnglishWrittenLanguage "A round &%Handle on a
+&%Door that a &%Human turns (&%Rotating) to open (&%Opening) the door.
+[from Wikipedia]")
+(termFormat EnglishWrittenLanguage Doorknob "doorknob")
+(termFormat EnglishWrittenLanguage Doorknob "door handle")
+(termFormat EnglishWrittenLanguage Doorknob "door knob")
+
+(=>
+  (instance ?K Doorknob)
+  (hasPurpose ?K
+    (exists (?T ?O ?H ?D)
+      (and
+        (instance ?H Human)
+        (instance ?T Rotating)
+        (agent ?T ?H)
+        (patient ?T ?K)
+        (instance ?D Door)
+        (connected ?K ?D)
+        (instance ?O Opening)
+        (patient ?O ?D)
+        (causes ?T ?O)))))
 
 ;; ---------------------------------------------------------------------------
 ;; Lath
