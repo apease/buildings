@@ -1,7 +1,7 @@
 # Batch 14: axes, workbenches, vises, ladders, saws and wrenches
 
 Date: 2026-12-31. File: `ConstructionTools.kif` in the sumo repository
-(branch `feat/buildings-ontology`, ontologyportal/sumo PR 815), the third
+(branch `feat/buildings-ontology`, ontologyportal/sumo PR 818), the third
 tools batch of phase 5 and the first written there after the move. Tests:
 `tests/Buildings/BLD186` to `BLD203` in sumo, 22 files (18 positive, 4
 negative controls).
