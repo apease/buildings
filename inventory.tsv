@@ -286,14 +286,14 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 285	1	wood shingle	new	WoodShingle	Shingle	BuildingMaterials.kif	yes	batch 6; Flammable		unknown	0	0	wp-roofing:Shingle	Wood shingle	1389775108
 286	1	wood stain	new	WoodStain	Mixture	BuildingMaterials.kif	yes	relate Paint		unknown	0	0	wp-materials:Catalogs	Wood stain	1392752992
 287	2	thermometer	reuse	Thermometer			no		Thermometer=	object	13	10	wp-tools:HVAC tools and equipment	Thermometer	1393154666
-288	2	axe	new			ConstructionTools.kif	no		CuttingDevice+	object	44	8	wp-tools:Hand tools	Axe	1393676410
-289	2	workbench	new			ConstructionTools.kif	no		Table+	object	8	8	wp-tools:Hand tools	Workbench	1384238727
+288	2	axe	new	Axe	CuttingDevice	ConstructionTools.kif	yes	batch 14; also HandTool; a Blade and a Handle; purpose: cutting wood; possibly felling	CuttingDevice+	object	44	8	wp-tools:Hand tools	Axe	1393676410
+289	2	workbench	new	Workbench	Table	ConstructionTools.kif	yes	batch 14; purpose: manual work on an object on it; likely has a Vise	Table+	object	8	8	wp-tools:Hand tools	Workbench	1384238727
 290	2	manometer	new			ConstructionTools.kif	no		PressureMeasuringDevice+	object	6	6	wp-tools:HVAC tools and equipment	Pressure measurement	1392881795
 291	2	glove	reuse	Glove			no		Glove+	object	0	6	wp-tools:Safety and Personal Protective Equipment	Glove	1391131055
 292	2	chisel	new	Chisel	CuttingDevice	ConstructionTools.kif	yes	batch 12; also HandTool; possibly driven by a Hammer or Mallet	CuttingDevice+	object	10	4	wp-tools:Hand tools	Chisel	1390781230
 293	2	tractor	new			ConstructionTools.kif	no		PoweredVehicle+	object	29	3	wp-tools:Heavy equipment	Tractor	1391691263
 294	2	hammer	reuse	Hammer			yes	batch 12; Mid-level Hammer, now a HandTool; has a HammerHead (likely Steel) and a Handle	Hammer=	object	69	2	wp-tools:Hand tools	Hammer	1393733183
-295	2	tarpaulin	new			ConstructionTools.kif	no		CottonFabric+	substance	3	2	wp-tools:Miscellaneous	Tarpaulin	1389248620
+295	2	tarpaulin	new	Tarpaulin	Artifact	ConstructionTools.kif	yes	batch 14; Pliable; likely Fabric or Plastic; purpose: covers an object against rain; WordNet CottonFabric+ remapped	CottonFabric+	substance	3	2	wp-tools:Miscellaneous	Tarpaulin	1389248620
 296	2	crusher	new			ConstructionTools.kif	no		Device+	object	1	2	wp-tools:Power tools	Crusher	1383078737
 297	2	file	reuse	FileDevice			no		FileDevice=	object	146	1	wp-tools:Hand tools	File (tool)	1387088898
 298	2	attachment	new			ConstructionTools.kif	no		Artifact+	object	116	1	wp-tools:Heavy equipment	Excavator	1392386610
@@ -301,7 +301,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 300	2	generator	reuse	Generator			no		Generator=	object	14	1	wp-tools:Temporary site utilities	Engine-generator	1392557090
 301	2	pup	skip-noise				no		MammalCub+	noise	2	1	wp-tools:Heavy equipment	Dump truck	1383682026
 302	2	sandpaper	new	Sandpaper	Artifact	ConstructionTools.kif	yes	batch 13; Abrasive superficial part on paper or fabric; likely Smoothing	Device+	object	2	1	wp-tools:Hand tools;wp-tools:Painting tools and equipment	Sandpaper	1391481289
-303	2	dump truck	new			ConstructionTools.kif	no		Truck+	object	1	1	wp-tools:Heavy equipment	Dump truck	1383682026
+303	2	dump truck	new	DumpTruck	Truck	ConstructionTools.kif	yes	batch 14; a Container bed hinged at its back; purpose: raising the bed so the load falls out; carrying soil or gravel	Truck+	object	1	1	wp-tools:Heavy equipment	Dump truck	1383682026
 304	2	power saw	reuse	Saw			yes	batch 12; a Saw that is a PowerTool; CircularSaw is the one defined	Saw+	object	1	1	wp-tools:Heavy equipment	Saw	1393486320
 305	2	snip	new			ConstructionTools.kif	no		Artifact+	object	1	1	wp-tools:Hand tools;coverage-check:1	Snips	1355142776
 306	2	sawhorse	new	Sawhorse	Holder	ConstructionTools.kif	yes	batch 12; supports a Plank while it is sawn	Device+	object	0	1	wp-tools:Miscellaneous	Sawhorse	1377163706
@@ -321,26 +321,26 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 320	2	punch	new			ConstructionTools.kif	no		Device+	object	16	0	wp-tools:Hand tools;wp-tools:Welding and metal work	Punch (tool)	1393168691
 321	2	scissors	reuse	Scissors			no		Scissors=	object	11	0	wp-tools:Hand tools	Scissors	1386758923
 322	2	shovel	reuse	Shovel			no		Machine+	object	11	0	wp-tools:Hand tools	Shovel	1390933881
-323	2	drill press	new			ConstructionTools.kif	no		Drill+	object	8	0	wp-tools:Power tools	Drill press	1379951570
+323	2	drill press	new	DrillPress	Drill	ConstructionTools.kif	yes	batch 14; also PowerTool; likely fixed to a workbench or floor; drilling moves a part down	Drill+	object	8	0	wp-tools:Power tools	Drill press	1379951570
 324	2	mallet	new	Mallet	HandTool	ConstructionTools.kif	yes	batch 12; not under Hammer, whose purpose is driving nails; related to Hammer	Hammer+	object	7	0	wp-tools:Hand tools	Mallet	1390076906
 325	2	graver	new			ConstructionTools.kif	no		HandTool+	object	6	0	wp-tools:Hand tools	Burin (engraving)	1367151343
 326	2	locomotive	reuse	Locomotive			no		Locomotive=	object	6	0	wp-tools:Heavy equipment	Locomotive	1390123278
 327	2	scaffolding	new	Scaffold	StationaryArtifact	ConstructionTools.kif	yes	batch 12; temporary; not part of what it helps build	Artifact+	object	6	0	wp-tools:Miscellaneous	Scaffolding	1384653288
-328	2	wrench	reuse	Wrench			no		Wrench=	object	6	0	wp-tools:Hand tools	Wrench	1391998897
+328	2	wrench	reuse	Wrench			yes	batch 14: AdjustableWrench and HexKey added under it	Wrench=	object	6	0	wp-tools:Hand tools	Wrench	1391998897
 329	2	roller	alias	PaintRoller			yes	batch 13; the painting tool sense	Device+	object	5	0	wp-tools:Heavy equipment	Road roller	1381173150
 330	2	gouge	new			ConstructionTools.kif	no		Device+	object	4	0	wp-tools:Hand tools	Chisel	1390781230
 331	2	harvester	new			ConstructionTools.kif	no		Machine+	object	4	0	wp-tools:Heavy equipment	Harvester (forestry)	1370492872
 332	2	mining equipment	new			ConstructionTools.kif	no			unknown	4	0	wp-tools:Heavy equipment	Mining	1391031694
 333	2	wheelbarrow	new	Wheelbarrow	UnpoweredVehicle	ConstructionTools.kif	yes	batch 12; also LandVehicle, CargoVehicle, Container; two handles, likely one wheel	CargoVehicle+	object	4	0	wp-tools:Hand tools	Wheelbarrow	1392096749
-334	2	forklift	new			ConstructionTools.kif	no		LandVehicle+	object	3	0	wp-tools:Heavy equipment	Forklift	1392470104
+334	2	forklift	new	Forklift	MaterialHandlingEquipment	ConstructionTools.kif	yes	batch 14; also LandVehicle, PoweredVehicle; disjoint from Truck; two forks at its front	LandVehicle+	object	3	0	wp-tools:Heavy equipment	Forklift	1392470104
 335	2	grinding machine	new			ConstructionTools.kif	no			unknown	3	0	wp-tools:Power tools;wp-tools:Welding and metal work	Grinding machine	1371207021
-336	2	caliper	new			ConstructionTools.kif	no		MeasuringDevice+	object	2	0	wp-tools:Measuring tools	Calipers	1386940311
+336	2	caliper	new	Caliper	MeasuringDevice	ConstructionTools.kif	yes	batch 14; not HandTool (digital calipers have a battery); purpose: knowing a length, width or diameter	MeasuringDevice+	object	2	0	wp-tools:Measuring tools	Calipers	1386940311
 337	2	drilling rig	new			ConstructionTools.kif	no		Device+	object	2	0	wp-tools:Heavy equipment	Drilling rig	1382607102
 338	2	grader	skip-abstract				no		SocialRole+	abstract	2	0	wp-tools:Heavy equipment	Grader	1390982992
 339	2	hacksaw	new	Hacksaw	Saw	ConstructionTools.kif	yes	batch 12; cuts metal; not under HandTool (power hacksaws exist)	Saw+	object	2	0	wp-tools:Hand tools;wp-tools:Welding and metal work	Hacksaw	1300376518
 340	2	hand saw	new	HandSaw	Saw	ConstructionTools.kif	yes	batch 12; also HandTool; cuts wood	Saw+	object	2	0	wp-tools:Hand tools	Hand saw	1389865491
 341	2	micrometer	skip-abstract	Micrometer			no		Device+	abstract	2	0	wp-tools:Measuring tools	Micrometer (device)	1383763912
-342	2	rasp	new			ConstructionTools.kif	no		FileDevice+	object	2	0	wp-tools:Hand tools	Rasp	1310441264
+342	2	rasp	new	Rasp	FileDevice	ConstructionTools.kif	yes	batch 14; also HandTool; a Steel part; purpose: shaping wood or metal	FileDevice+	object	2	0	wp-tools:Hand tools	Rasp	1310441264
 343	2	tire iron	new			ConstructionTools.kif	no		Lever+	object	2	0	wp-tools:Hand tools	Tire iron	1260496009
 344	2	trencher	new			ConstructionTools.kif	no		Device+	object	2	0	wp-tools:Heavy equipment	Trencher (machine)	1386210271
 345	2	trowel	new	Trowel	HandTool	ConstructionTools.kif	yes	batch 12; likely MasonryMortar, Plaster or Concrete in constructing	HandTool+	object	2	0	wp-tools:Concrete and masonry equipment	Trowel	1368361170
@@ -358,25 +358,25 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 357	2	paint roller	new	PaintRoller	PaintingDevice	ConstructionTools.kif	yes	batch 13; also HandTool; a rotating part; likely flat surfaces	Device+	object	1	0	wp-tools:Painting tools and equipment	Paint roller	1379564062
 358	2	paintbrush	new	Paintbrush	PaintingDevice	ConstructionTools.kif	yes	batch 13; also HandTool; has a Handle	PaintingDevice+	object	1	0	wp-tools:Painting tools and equipment	Paintbrush	1392113611
 359	2	pile driver	new			ConstructionTools.kif	no		Machine+	object	1	0	wp-tools:Heavy equipment	Pile driver	1340586135
-360	2	sander	new			ConstructionTools.kif	no		ElectricDevice+	object	1	0	wp-tools:Power tools	Sander	1382219791
+360	2	sander	new	Sander	PowerTool	ConstructionTools.kif	yes	batch 14; smoothing by moving Sandpaper against the surface	ElectricDevice+	object	1	0	wp-tools:Power tools	Sander	1382219791
 361	2	skidder	new			ConstructionTools.kif	no		PoweredVehicle+	object	1	0	wp-tools:Heavy equipment	Skidder	1369911884
 362	2	spreader	new			ConstructionTools.kif	no		Device+	object	1	0	wp-tools:Heavy equipment	Spreader (mining)	1383178574
-363	2	step ladder	new			ConstructionTools.kif	no		Device+	object	1	0	wp-tools:Miscellaneous	Ladder	1391368843
-364	2	table saw	new			ConstructionTools.kif	no		Device+	object	1	0	wp-tools:Power tools	Table saw	1393371275
+363	2	step ladder	new	Stepladder	Ladder	ConstructionTools.kif	yes	batch 14; two frames joined by a Hinge; stands without a wall; folds	Device+	object	1	0	wp-tools:Miscellaneous	Ladder	1391368843
+364	2	table saw	new	TableSaw	CircularSaw	ConstructionTools.kif	yes	batch 14; an ElectricMotor; the blade sticks up through a part that supports the work	Device+	object	1	0	wp-tools:Power tools	Table saw	1393371275
 365	2	tap and die	new			ConstructionTools.kif	no			unknown	1	0	wp-tools:Hand tools	Tap and die	1382708459
 366	2	tape measure	new	TapeMeasure	MeasuringDevice	ConstructionTools.kif	yes	batch 12; Pliable, so not a Ruler (Rigid)	MeasuringDevice+	object	1	0	wp-tools:Hand tools;wp-tools:Measuring tools	Tape measure	1391814074
-367	2	vise	new			ConstructionTools.kif	no		AttachingDevice+	object	1	0	wp-tools:Hand tools	Vise	1367469649
+367	2	vise	new	Vise	Clamp	ConstructionTools.kif	yes	batch 14; also Holder; two jaws and a Screw; likely fixed to a Workbench	AttachingDevice+	object	1	0	wp-tools:Hand tools	Vise	1367469649
 368	2	water pump	check-sense	WaterPump			no		EngineWaterPump=	object	1	0	wp-tools:Temporary site utilities	Pump	1393700817
 369	2	water tank	new			ConstructionTools.kif	no		FluidContainer+	object	1	0	wp-tools:Temporary site utilities	Water tank	1387769377
 370	2	yarder	skip-abstract				no		LengthMeasure+	abstract	1	0	wp-tools:Heavy equipment	Yarder	1325356003
 371	2	3d printer	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Miscellaneous	3D printing	1393720195
-372	2	adjustable wrench	new			ConstructionTools.kif	no		Wrench+	object	0	0	wp-tools:Hand tools;wp-tools:Plumbing tools and equipment	Adjustable spanner	1389081607
+372	2	adjustable wrench	new	AdjustableWrench	Wrench	ConstructionTools.kif	yes	batch 14; also HandTool; a moving jaw; possibly turns fasteners of different widths	Wrench+	object	0	0	wp-tools:Hand tools;wp-tools:Plumbing tools and equipment	Adjustable spanner	1389081607
 373	2	aerial crane	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Aerial crane	1386870675
 374	2	aerial work platform	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Aerial work platform	1385261501
 375	2	air compressor	new			ConstructionTools.kif	no		GasCompressor+	object	0	0	wp-tools:Power tools;wp-tools:Temporary site utilities	Air compressor	1385116956
 376	2	air hammer	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:Power tools	Air hammer (fabrication)	1312395028
 377	2	airbrush	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:Painting tools and equipment	Airbrush	1391914916
-378	2	allen wrench	new			ConstructionTools.kif	no		Wrench+	object	0	0	wp-tools:Hand tools	Hex key	1390646328
+378	2	allen wrench	new	HexKey	Wrench	ConstructionTools.kif	yes	batch 14; also HandTool; Steel; disjoint from AdjustableWrench	Wrench+	object	0	0	wp-tools:Hand tools	Hex key	1390646328
 379	2	alligator shear	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Alligator shear	1186315931
 380	2	altimeter	reuse	Altimeter			no		Altimeter=	object	0	0	wp-tools:Measuring tools	Altimeter	1385150984
 381	2	amphibious excavator	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Amphibious excavator	1391526828
@@ -402,7 +402,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 401	2	belt sander	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Belt sander	1384316843
 402	2	bench grinder	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Bench grinder	1347199509
 403	2	bench hook	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:Power tools	Bench hook	1392010102
-404	2	bench vise	new			ConstructionTools.kif	no		AttachingDevice+	object	0	0	wp-tools:Welding and metal work	Vise	1367469649
+404	2	bench vise	alias	Vise	Clamp	ConstructionTools.kif	yes	batch 14; termFormat of Vise	AttachingDevice+	object	0	0	wp-tools:Welding and metal work	Vise	1367469649
 405	2	bending machine	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Welding and metal work	Bending machine (manufacturing)	1393149013
 406	2	billhook	new			ConstructionTools.kif	no		Saw+	object	0	0	wp-tools:Hand tools	Billhook	1344676727
 407	2	biscuit joiner	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Biscuit joiner	1305817914
@@ -570,7 +570,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 569	2	miter box	new			ConstructionTools.kif	no		HandTool+	object	0	0	wp-tools:Hand tools	Miter box	1361329195
 570	2	miter saw	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Miter saw	1392232050
 571	2	mobile crane	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Mobile crane	1310607194
-572	2	monkey wrench	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:Hand tools	Monkey wrench	1382122939
+572	2	monkey wrench	alias	AdjustableWrench	Wrench	ConstructionTools.kif	yes	batch 14; termFormat; WordNet Device+ remapped to AdjustableWrench+	Device+	object	0	0	wp-tools:Hand tools	Monkey wrench	1382122939
 573	2	multi-tool	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Hand tools	Multi-tool	1390275175
 574	2	multimeter	reuse	Multimeter			no			object	0	0	wp-tools:HVAC tools and equipment;wp-tools:Measuring tools	Multimeter	1384382275
 575	2	nail gun	new	NailGun	PowerTool	ConstructionTools.kif	yes	batch 13; not under Hammer (a HandTool); likely drives into wood		unknown	0	0	wp-tools:Power tools	Nail gun	1393011528
@@ -592,7 +592,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 591	2	persian drill	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Hand tools	Persian drill	1203843020
 592	2	pincer	new			ConstructionTools.kif	no		BodyPart+	object	0	0	wp-tools:Hand tools	Pincers (tool)	1318508816
 593	2	pipe cutter	new			ConstructionTools.kif	no		CuttingDevice+	object	0	0	wp-tools:Plumbing tools and equipment	Pipecutter	1263298626
-594	2	pipe wrench	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:HVAC tools and equipment;wp-tools:Plumbing tools and equipment	Pipe wrench	1333346619
+594	2	pipe wrench	compositional	AdjustableWrench	Wrench	ConstructionTools.kif	yes	batch 14; WordNet Device+ remapped to AdjustableWrench+; no term of its own yet	Device+	object	0	0	wp-tools:HVAC tools and equipment;wp-tools:Plumbing tools and equipment	Pipe wrench	1333346619
 595	2	pipelayer	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Pipelayer (vehicle)	1304439425
 596	2	plasma cutting	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Welding and metal work	Plasma cutting	1384076540
 597	2	plier	skip-noise				no		Human+	noise	0	0	wp-tools:Hand tools;wp-tools:HVAC tools and equipment;wp-tools:Welding and metal work	Pliers	1358451293
@@ -1637,7 +1637,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 1636	3	stabilizer	new			BuildingComponents.kif	no		Device+	object	0	0	coverage-check:6		
 1637	3	stencil	deferred				yes	Office, IT, audio and electronics	Device+	object	0	0	coverage-check:1		
 1638	3	step stool	new			BuildingComponents.kif	no		Chair+	object	0	0	coverage-check:1		
-1639	3	stepladder	new			BuildingComponents.kif	no		Device+	object	0	0	coverage-check:1		
+1639	3	stepladder	alias	Stepladder	Ladder	ConstructionTools.kif	yes	batch 14; same as step ladder	Device+	object	0	0	coverage-check:1		
 1640	3	sterilizer	deferred				yes	Scientific and laboratory instruments	FluidContainer+	object	0	0	coverage-check:1		
 1641	3	stiffener	new			BuildingMaterials.kif	no		Substance+	substance	0	0	coverage-check:1		
 1642	3	stone breaker	skip-abstract				no		Position+	abstract	0	0	coverage-check:1		
