@@ -418,7 +418,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 417	2	broadaxe	new			ConstructionTools.kif	no		CuttingDevice+	object	0	0	wp-tools:Hand tools	Broadaxe	1216384725
 418	2	bucket-wheel excavator	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Bucket-wheel excavator	1375073893
 419	2	bulk-handling crane	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Bulk-handling crane	1310576888
-420	2	bull's eye level	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Surveying and layout tools	Bull's eye level	1381847618
+420	2	bull's eye level	new	BullsEyeLevel	SpiritLevel	ConstructionTools.kif	yes	batch 19; a DiskShaped Container part; possibly part of a Tripod		unknown	0	0	wp-tools:Surveying and layout tools	Bull's eye level	1381847618
 421	2	bulldozer	new	Bulldozer	PoweredVehicle	ConstructionTools.kif	yes	batch 13; also LandVehicle; disjoint from Excavator; likely ContinuousTrack (Military.kif)	PoweredVehicle+	object	0	0	wp-tools:Heavy equipment	Bulldozer	1390472108
 422	2	bungee cord	new			ConstructionTools.kif	no		Rope+	object	0	0	wp-tools:Miscellaneous	Bungee cord	1318177601
 423	2	burnisher	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Hand tools	Burnisher	1357799404
@@ -465,7 +465,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 464	2	crawler-transporter	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Crawler-transporter	1391592578
 465	2	crimping tool	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Electrician tools and equipment;wp-tools:HVAC tools and equipment	Crimp (joining)	1393529777
 466	2	cure rig	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Concrete	1393580753
-467	2	cut-resistant gloves	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Miscellaneous	Cut-resistant gloves	1391055348
+467	2	cut-resistant gloves	new	CutResistantGlove	Glove	ConstructionTools.kif	yes	batch 19; also SafetyDevice; purpose: no Cutting of the wearer's Hand; possibly Steel or Fabric		unknown	0	0	wp-tools:Miscellaneous	Cut-resistant gloves	1391055348
 468	2	cutting torch	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Hand tools;wp-tools:Welding and metal work	Oxy-fuel welding and cutting	1386465054
 469	2	dado plane	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:Hand tools	Plane (tool)	1378379297
 470	2	dead-blow hammer	new	DeadBlowHammer	Mallet	ConstructionTools.kif	yes	batch 18; purpose: Impacting without Damaging; head possibly holds Sand or Steel shot, possibly Rubber or Plastic		unknown	0	0	wp-tools:Hand tools	Dead-blow hammer	1389614303
@@ -486,19 +486,19 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 485	2	dry mortar production line	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Concrete and masonry equipment	Dry mortar production line	1376615963
 486	2	duct tape	new			ConstructionTools.kif	no		Tape+	object	0	0	wp-tools:Miscellaneous	Duct tape	1393253306
 487	2	dumper	new			ConstructionTools.kif	no		Truck+	object	0	0	wp-tools:Heavy equipment	Dumper	1391100916
-488	2	dust mask	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Painting tools and equipment;wp-tools:Safety and Personal Protective Equipment	Dust mask	1307684350
-489	2	ear protection	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Ear protection	1201056828
+488	2	dust mask	new	DustMask	Mask	ConstructionTools.kif	yes	batch 19; also SafetyDevice; covers the Nose and Mouth; purpose: no Inhaling of Powder; likely a Paper part; disjoint from Respirator		unknown	0	0	wp-tools:Painting tools and equipment;wp-tools:Safety and Personal Protective Equipment	Dust mask	1307684350
+489	2	ear protection	reuse	HearingProtection			yes	batch 19; SUMO already has HearingProtection (Cars.kif)		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Ear protection	1201056828
 490	2	earth auger	new	EarthAuger	Drill	ConstructionTools.kif	yes	batch 18; a Blade connected to a Rod; purpose: Digging Soil; digging turns the rod; possibly a PowerTool		unknown	0	0	wp-tools:Heavy equipment	Earth auger	1393620064
 491	2	electric overhead traveling crane	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Electric overhead traveling crane	1392805828
 492	2	electrical tape	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Electrician tools and equipment	Electrical tape	1386164311
 493	2	extension cord	new			ConstructionTools.kif	no		PowerCable+	object	0	0	wp-tools:Miscellaneous;wp-tools:Temporary site utilities	Extension cord	1389912860
-494	2	eye protection	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Eye protection	1345071291
-495	2	face shield	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Face shield	1391751741
-496	2	fall arrest system	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Fall arrest	1381286036
+494	2	eye protection	reuse	ProtectiveEyewear			yes	batch 19; SUMO already has ProtectiveEyewear (Cars.kif)		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Eye protection	1345071291
+495	2	face shield	new	FaceShield	SafetyDevice	ConstructionTools.kif	yes	batch 19; also WearableItem; covers the Face; purpose: no Injuring of the face		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Face shield	1391751741
+496	2	fall arrest system	reuse	SafetyHarness			yes	batch 19; SUMO already has SafetyHarness (Cars.kif)		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Fall arrest	1381286036
 497	2	fan heater	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Temporary site utilities	Fan heater	1309333897
 498	2	feller buncher	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Feller buncher	1390482273
 499	2	fire extinguisher	reuse	FireExtinguisher			no		FireExtinguisher=	object	0	0	wp-tools:Safety and Personal Protective Equipment	Fire extinguisher	1393399975
-500	2	first aid kit	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	First aid kit	1391054870
+500	2	first aid kit	new	FirstAidKit	Container	ConstructionTools.kif	yes	batch 19; purpose: TherapeuticProcess with what it contains; likely a Bandage		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	First aid kit	1391054870
 501	2	fish tape	new	FishTape	Device	ConstructionTools.kif	yes	batch 18; Thin, likely Steel and on a Reel; purpose: Pushing through a Wall or Pipe, then Pulling a String		unknown	0	0	wp-tools:Electrician tools and equipment	Fish tape	1391054886
 502	2	formwork	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Concrete and masonry equipment;wp-tools:Miscellaneous	Formwork	1339624524
 503	2	forwarder	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Forwarder	1385299864
@@ -526,9 +526,9 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 525	2	hard hat	new	HardHat	Helmet	ConstructionTools.kif	yes	batch 13; suspension rests on the head, shell does not	Helmet+	object	0	0	wp-tools:Safety and Personal Protective Equipment	Hard hat	1385402052
 526	2	haul truck	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Haul truck	1381619265
 527	2	headlamp	new			ConstructionTools.kif	no		Headlight+	object	0	0	wp-tools:Miscellaneous	Headlamp (outdoor)	1378527502
-528	2	hearing protection device	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Hearing protection device	1386010046
+528	2	hearing protection device	reuse	HearingProtection			yes	batch 19; SUMO already has HearingProtection (Cars.kif)		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Hearing protection device	1386010046
 529	2	heat gun	new	HeatGun	PowerTool	ConstructionTools.kif	yes	batch 16; a Handle; purpose: Heating an object with moving Air; possibly strips Paint; disjoint from HairDryer		unknown	0	0	wp-tools:Power tools;wp-tools:Painting tools and equipment	Heat gun	1327346358
-530	2	high-visibility clothing	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	High-visibility clothing	1392668127
+530	2	high-visibility clothing	reuse	SafetyVest			yes	batch 19; SUMO already has SafetyVest (Cars.kif)		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	High-visibility clothing	1392668127
 531	2	highway 10 yard rear dump	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Dump truck	1383682026
 532	2	highway bottom dump	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Dump truck	1383682026
 533	2	highway end dump	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Dump truck	1383682026
@@ -543,19 +543,19 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 542	2	hydraulic torque wrench	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Hydraulic torque wrench	1389201332
 543	2	impact driver	new	ImpactDriver	Device	ConstructionTools.kif	yes	batch 17; purpose: turning a Screw or Bolt; turning includes Impacting; possibly a PowerTool; disjoint from ImpactWrench		unknown	0	0	wp-tools:Power tools	Impact driver	1368773613
 544	2	impact wrench	new	ImpactWrench	Wrench	ConstructionTools.kif	yes	batch 16; also PowerTool; purpose: turning a Bolt or MechanicalNut; turning includes Impacting by a rotating part		unknown	0	0	wp-tools:Power tools	Impact wrench	1389191861
-545	2	infrared thermometer	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:HVAC tools and equipment	Infrared thermometer	1338506388
+545	2	infrared thermometer	new	InfraredThermometer	Thermometer	ConstructionTools.kif	yes	batch 19; measuring includes RadiatingInfrared from the object to it; purpose: measuring without touching		unknown	0	0	wp-tools:HVAC tools and equipment	Infrared thermometer	1338506388
 546	2	insulation resistance tester	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Electrician tools and equipment	Megohmmeter	1384812428
 547	2	jackhammer	new	Jackhammer	PowerTool	ConstructionTools.kif	yes	batch 13; breaks rock or concrete; related to Hammer	Device+	object	0	0	wp-tools:Power tools	Jackhammer	1360754282
 548	2	jigsaw	new	Jigsaw	Saw	ConstructionTools.kif	yes	batch 15; also PowerTool; an ElectricMotor; blade moves up and down as it cuts; disjoint from CircularSaw	Saw+	object	0	0	wp-tools:Power tools	Jigsaw (tool)	1369205687
 549	2	jointer	new			ConstructionTools.kif	no		Planer+	object	0	0	wp-tools:Power tools	Jointer	1388276781
-550	2	knee pad	new			ConstructionTools.kif	no		Clothing+	object	0	0	wp-tools:Safety and Personal Protective Equipment	Knee pad	1391390009
+550	2	knee pad	new	KneePad	SafetyDevice	ConstructionTools.kif	yes	batch 19; also WearableItem; covers the Knee; purpose: no Injuring of the knee; likely worn while Kneeling	Clothing+	object	0	0	wp-tools:Safety and Personal Protective Equipment	Knee pad	1391390009
 551	2	knuckleboom loader	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Crane (machine)	1391581157
 552	2	label maker	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Electrician tools and equipment	Label printer	1381707660
 553	2	laser cutting	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Welding and metal work	Laser cutting	1389712456
-554	2	laser distance measurer	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Measuring tools	Laser rangefinder	1390192961
-555	2	laser distance meter	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Electrician tools and equipment	Laser rangefinder	1390192961
+554	2	laser distance measurer	new	LaserRangefinder	MeasuringDevice	ConstructionTools.kif	yes	batch 19; see laser rangefinder		unknown	0	0	wp-tools:Measuring tools	Laser rangefinder	1390192961
+555	2	laser distance meter	new	LaserRangefinder	MeasuringDevice	ConstructionTools.kif	yes	batch 19; see laser rangefinder		unknown	0	0	wp-tools:Electrician tools and equipment	Laser rangefinder	1390192961
 556	2	laser level	new	LaserLevel	MeasuringDevice	ConstructionTools.kif	yes	batch 16; purposes: RadiatingLight and knowing whether an object is LevelShape; possibly on a Tripod; disjoint from SpiritLevel		unknown	0	0	wp-tools:Surveying and layout tools	Laser level	1379826539
-557	2	laser rangefinder	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Surveying and layout tools	Laser rangefinder	1390192961
+557	2	laser rangefinder	new	LaserRangefinder	MeasuringDevice	ConstructionTools.kif	yes	batch 19; measuring includes RadiatingLight to the object and Reflecting back; disjoint from TapeMeasure		unknown	0	0	wp-tools:Surveying and layout tools	Laser rangefinder	1390192961
 558	2	lesbian rule	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Concrete and masonry equipment	Lesbian rule	1383706348
 559	2	level luffing crane	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Level luffing crane	1273880543
 560	2	lift table	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Lift table	1339267637
@@ -565,7 +565,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 564	2	long reach excavator	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Long reach excavator	1343108231
 565	2	lowboy	new			ConstructionTools.kif	no		ChestOrCabinet+	object	0	0	wp-tools:Heavy equipment	Lowboy (trailer)	1383522578
 566	2	lug wrench	new	LugWrench	Wrench	ConstructionTools.kif	yes	batch 18; also HandTool; Metal; purpose: turning a MechanicalNut on a Wheel of an Automobile	Wrench+	object	0	0	wp-tools:Hand tools	Lug wrench	1361253479
-567	2	measuring wheel	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Measuring tools	Surveyor's wheel	1372871412
+567	2	measuring wheel	new	MeasuringWheel	MeasuringDevice	ConstructionTools.kif	yes	batch 19; a Wheel connected to a Handle; measuring turns the wheel; purpose: measuring a linearExtent; likely Aluminum		unknown	0	0	wp-tools:Measuring tools	Surveyor's wheel	1372871412
 568	2	military engineering vehicle	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Military engineering vehicle	1382604956
 569	2	miter box	new	MiterBox	Holder	ConstructionTools.kif	yes	batch 17; also HandTool; slots (hole) in two walls; purpose: guiding a HandSaw; likely Wood	HandTool+	object	0	0	wp-tools:Hand tools	Miter box	1361329195
 570	2	miter saw	new	MiterSaw	CircularSaw	ConstructionTools.kif	yes	batch 15; blade lowered onto work that a part supports; likely wood; disjoint from TableSaw		unknown	0	0	wp-tools:Power tools	Miter saw	1392232050
@@ -673,7 +673,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 672	2	staple gun	new			ConstructionTools.kif	no		Machine+	object	0	0	wp-tools:Hand tools	Staple gun	1145144961
 673	2	steel cut off saw	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Abrasive saw	1329978614
 674	2	steel wool	new			ConstructionTools.kif	no		Device+	object	0	0	wp-tools:Hand tools	Steel wool	1386943003
-675	2	steel-toe boots	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Steel-toe boot	1375699435
+675	2	steel-toe boots	new	SteelToeBoot	Boot	ConstructionTools.kif	yes	batch 19; also SafetyDevice; a Rigid part, likely Steel; purpose: no Injuring of the Foot caused by Falling		unknown	0	0	wp-tools:Safety and Personal Protective Equipment	Steel-toe boot	1375699435
 676	2	straddle carrier	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Straddle carrier	1346018686
 677	2	strap wrench	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Plumbing tools and equipment	Strap wrench	1379609324
 678	2	street sweep dozer	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Street sweeper	1388784920
@@ -722,7 +722,7 @@ rank	tier	phrase	action	term	parent	target_file	reviewed	note	wordnet_sense	kind
 721	2	wall chaser	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Power tools	Wall chaser	1393148521
 722	2	water metering	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Plumbing tools and equipment	Water metering	1368378698
 723	2	weighing scale	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Measuring tools	Weighing scale	1375249859
-724	2	welding helmet	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Welding and metal work	Welding helmet	1379093673
+724	2	welding helmet	new	WeldingHelmet	Helmet	ConstructionTools.kif	yes	batch 19; also ProtectiveEyewear; a Lens; covers the Face; purpose: no Injuring of an Eye caused by RadiatingLight; disjoint from HardHat		unknown	0	0	wp-tools:Welding and metal work	Welding helmet	1379093673
 725	2	welding power supply	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Welding and metal work	Welding power supply	1297021888
 726	2	welding table	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Welding and metal work	Welding table	1247333137
 727	2	wheel dozer	new			ConstructionTools.kif	no			unknown	0	0	wp-tools:Heavy equipment	Waste compaction	1345927079
