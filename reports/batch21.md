@@ -175,6 +175,20 @@ negative control was proved, and tq-batch found no proof without the
 conjecture. SUPr also proved 28 positive tests and Leo-III 26 (unchecked,
 since they print no proof).
 
+Run 20270102-085448, 08:54 to 09:03, tested the rewritten `ImpactDriver`
+and `EarthAuger` rules of finding 1.
+
+| Test | Tier | Expected | Proved by (checked proofs) |
+|---|---|---|---|
+| BLD406 an impact driver possibly has an electric motor | modality | Theorem | THA |
+| BLD406N an impact driver is a power tool | negative | not proved | none |
+| BLD407 an earth auger possibly has an engine or a motor | modality | Theorem | THA |
+| BLD407N an earth auger is a power tool | negative | not proved | none |
+
+THA proved BLD406 in 16.7 s and BLD407 in 12.5 s, using the conjecture.
+SUPr proved both and Leo-III proved BLD406 (unchecked). E found BLD406N
+counter-satisfiable.
+
 ## Findings
 
 1. **In THA's modal translation `instance` is rigid, so a `Likely` or
@@ -193,9 +207,13 @@ since they print no proof).
    documentation that they covered were removed, with their tests
    (BLD378, BLD378N, BLD393, BLD393N). The numbers are left unused, so
    that the logs of the run still match the test names. Two older rules
-   in the same PR have the same form: batch 17's `ImpactDriver` and
-   batch 18's `EarthAuger` are each possibly a `PowerTool`, which THA
-   reads as being one; no test covers them.
+   in the same PR had the same form: batch 17's `ImpactDriver` and
+   batch 18's `EarthAuger` were each possibly a `PowerTool`. They now
+   say that each possibly has an `ElectricMotor` (or, for the auger, an
+   `Engine`) as its `powerComponent`, which depends on the world, and
+   the documentation says the same. BLD406 and BLD407 test the new
+   rules, and the controls BLD406N and BLD407N, that each is a
+   `PowerTool`, are not proved.
 2. **The two remaining modal tests with `material` behave as intended.**
    BLD398 (a staple is likely metal) proves on THA in 6 s, and BLD375 (a
    wire cutter likely has a handle covered with plastic) in 20 s, since
@@ -216,5 +234,3 @@ since they print no proof).
   need Objects.kif's `Pliers`.
 - Rivets and rivet guns, glue sticks, and hammer tackers.
 - Punch-down tools, fish rods and cable pullers.
-- Rewriting the `ImpactDriver` and `EarthAuger` power tool rules of
-  batches 17 and 18 (finding 1).
